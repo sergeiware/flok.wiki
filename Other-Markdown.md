@@ -90,5 +90,6 @@
 - [windows launch mode label.fixed](changelog.d-windows-launch-mode-label.fixed) (`changelog.d/windows-launch-mode-label.fixed.md`)
 - [windows psmux native tmux.fixed](changelog.d-windows-psmux-native-tmux.fixed) (`changelog.d/windows-psmux-native-tmux.fixed.md`)
 - [windows worktree long paths.fixed](changelog.d-windows-worktree-long-paths.fixed) (`changelog.d/windows-worktree-long-paths.fixed.md`)
+- [worktree published branch sync.fixed](changelog.d-worktree-published-branch-sync.fixed) (`changelog.d/worktree-published-branch-sync.fixed.md`)
 - [worktree sync diagnostics.fixed](changelog.d-worktree-sync-diagnostics.fixed) (`changelog.d/worktree-sync-diagnostics.fixed.md`)
 - [Source Icon Logos](src-ai_cli-data-icons-README) (`src/ai_cli/data/icons/README.md`)
