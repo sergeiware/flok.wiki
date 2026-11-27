@@ -1,0 +1,17 @@
+# .env.example
+
+```text
+# Copy to .env and fill in values
+# .env is gitignored — never commit secrets
+
+# GitHub (for MCP server — uses gh CLI auth by default, only needed if not logged in)
+# GITHUB_PERSONAL_ACCESS_TOKEN=ghp_...
+
+# Jira / Confluence (if using mcp-atlassian)
+# JIRA_USERNAME=your@email.com
+# JIRA_API_TOKEN=your-api-token
+```
+
+---
+
+Source: [`.env.example`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/.env.example). Generated from the repository; edits made here are overwritten.

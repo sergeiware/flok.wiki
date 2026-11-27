@@ -1,0 +1,5 @@
+- A yes/no prompt that gets no answer because stdin is closed (another program or a script ran the command) now reads no, says so, and the command aborts with exit 1. Before, `ai migrate-session` and the other commands that catch runtime errors reported it as a failure with an empty reason and exit 2, and `--finish` labelled every row `skipped: preflight refused`. Ctrl+C at a prompt still interrupts.
+
+---
+
+Source: [`changelog.d/prompt-closed-stdin.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/prompt-closed-stdin.fixed.md). Generated from the repository; edits made here are overwritten.

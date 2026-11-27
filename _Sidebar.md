@@ -1,0 +1,31 @@
+**User guide**
+
+- [Home](Home)
+- [Installation](Installation)
+- [Quick Start](Quick-Start)
+- [Usage](Usage)
+- [Configuration](Configuration)
+- [CLI Reference](CLI-Reference)
+- [CLI Guide](CLI-Guide)
+- [iTerm2 Persistence](iTerm2-Persistence)
+- [Architecture](Architecture)
+- [Contributing](Contributing)
+- [Security](Security)
+- [Changelog](Changelog)
+- [License](License)
+- [Configuration Example](Configuration-Example)
+
+**Project records**
+
+- [Guides](Guides)
+- [Tools](Tools)
+- [Design documents](Design-documents)
+- [Plans](Plans)
+- [Research](Research)
+- [Audits](Audits)
+- [Bug write-ups](Bug-write-ups)
+- [Procedures](Procedures)
+- [Reference](Reference)
+- [Other documentation](Other-documentation)
+- [Other Markdown](Other-Markdown)
+- [Other documentation artifacts](Other-documentation-artifacts)

@@ -1,0 +1,15 @@
+# Audits
+
+- [Audits](docs-audits-README) (`docs/audits/README.md`)
+- [AI-CLI-118 daemon-restart Task* tool self-healing plan — audit](docs-audits-ai-cli-118-daemon-task-tool-self-healing-plan-audit) (`docs/audits/ai-cli-118-daemon-task-tool-self-healing-plan-audit.md`)
+- [AI-CLI-1wzz cross-session mosh/tmux kill fix — audit](docs-audits-ai-cli-1wzz-crosssession-mosh-kill-fix-audit) (`docs/audits/ai-cli-1wzz-crosssession-mosh-kill-fix-audit.md`)
+- [AI-CLI-203/AI-CLI-204 worktree launch fix — audit](docs-audits-ai-cli-203-204-worktree-launch-fix-audit) (`docs/audits/ai-cli-203-204-worktree-launch-fix-audit.md`)
+- [AI-CLI-208 — new session/worktree/CC-title lowercasing fix — audit](docs-audits-ai-cli-208-session-naming-casing-audit) (`docs/audits/ai-cli-208-session-naming-casing-audit.md`)
+- [AI-CLI-5abz design run — Run Ledger](docs-audits-ai-cli-5abz-design-run-ledger) (`docs/audits/ai-cli-5abz-design-run-ledger.md`)
+- [AI-CLI-lels single-source CLI docs run: Run Ledger](docs-audits-ai-cli-lels-cli-docs-run-ledger) (`docs/audits/ai-cli-lels-cli-docs-run-ledger.md`)
+- [Design and plan doc audit, 2026-11-14](docs-audits-design-plan-doc-audit-2026-11-14) (`docs/audits/design-plan-doc-audit-2026-11-14.md`)
+- [ai-cli-utils v0.8.0 Release-Readiness Audit](docs-audits-release-readiness-audit) (`docs/audits/release-readiness-audit.md`)
+- [single-source-cli-docs audit](docs-audits-single-source-cli-docs-audit) (`docs/audits/single-source-cli-docs-audit.md`)
+- [single-source-cli-docs audit](docs-audits-single-source-cli-docs-implementation-audit) (`docs/audits/single-source-cli-docs-implementation-audit.md`)
+- [Stale-Session Reaper Design Doc — Audit](docs-audits-stale-session-reaper-audit) (`docs/audits/stale-session-reaper-audit.md`)
+- [Stale-Session Reaper Phase 1 Implementation Audit](docs-audits-stale-session-reaper-implementation-audit) (`docs/audits/stale-session-reaper-implementation-audit.md`)
