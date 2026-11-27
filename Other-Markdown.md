@@ -16,6 +16,7 @@
 - [agy client cleanup.removed](changelog.d-agy-client-cleanup.removed) (`changelog.d/agy-client-cleanup.removed.md`)
 - [agy fenced marker respawn.fixed](changelog.d-agy-fenced-marker-respawn.fixed) (`changelog.d/agy-fenced-marker-respawn.fixed.md`)
 - [agy launcher.changed](changelog.d-agy-launcher.changed) (`changelog.d/agy-launcher.changed.md`)
+- [agy no worktree flag and nul guard.fixed](changelog.d-agy-no-worktree-flag-and-nul-guard.fixed) (`changelog.d/agy-no-worktree-flag-and-nul-guard.fixed.md`)
 - [agy once placeholder cleanup.fixed](changelog.d-agy-once-placeholder-cleanup.fixed) (`changelog.d/agy-once-placeholder-cleanup.fixed.md`)
 - [agy print indented code block.fixed](changelog.d-agy-print-indented-code-block.fixed) (`changelog.d/agy-print-indented-code-block.fixed.md`)
 - [agy print list item denial.fixed](changelog.d-agy-print-list-item-denial.fixed) (`changelog.d/agy-print-list-item-denial.fixed.md`)
