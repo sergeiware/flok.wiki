@@ -56,6 +56,7 @@
 - [macos terminal test group.fixed](changelog.d-macos-terminal-test-group.fixed) (`changelog.d/macos-terminal-test-group.fixed.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
+- [no countdown when restarts off.fixed](changelog.d-no-countdown-when-restarts-off.fixed) (`changelog.d/no-countdown-when-restarts-off.fixed.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
 - [promotion int baseline.fixed](changelog.d-promotion-int-baseline.fixed) (`changelog.d/promotion-int-baseline.fixed.md`)
 - [prompt closed stdin.fixed](changelog.d-prompt-closed-stdin.fixed) (`changelog.d/prompt-closed-stdin.fixed.md`)
