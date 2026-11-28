@@ -8,6 +8,7 @@
 - [\[AI-CLI-36nc\] A restarted session prints `3: bad file descriptor` when its supervisor predates the script's launch log](docs-bugs-ai-cli-36nc-child-body-bad-file-descriptor) (`docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md`)
 - [A sync watcher started by a session keeps running after the session's home is deleted](docs-bugs-ai-cli-54y8-sync-watch-outlives-session-home) (`docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md`)
 - [A set-but-empty base-directory variable resolves state paths relative to the cwd](docs-bugs-ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd) (`docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md`)
+- [Test setup failed parsing libtmux's new-session record on macOS](docs-bugs-ai-cli-5jcep-macos-libtmux-new-session-record) (`docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md`)
 - [Copier Update Dirty False Positive](docs-bugs-ai-cli-6j17-copier-update-dirty-false-positive) (`docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md`)
 - [ai adopt-session fails when target session ran in a worktree (wrong CC project slug)](docs-bugs-ai-cli-8s1-session-adopt-worktree-slug) (`docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md`)
 - [Machine facts baked in at authoring time: a lease hostname as durable identity, and a literal projects root](docs-bugs-ai-cli-987p-machine-facts-baked-in-at-authoring-time) (`docs/bugs/ai-cli-987p-machine-facts-baked-in-at-authoring-time.md`)
