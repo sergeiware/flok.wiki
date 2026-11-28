@@ -69,6 +69,7 @@
 - [restart needs one relaunch.changed](changelog.d-restart-needs-one-relaunch.changed) (`changelog.d/restart-needs-one-relaunch.changed.md`)
 - [restart stop window.added](changelog.d-restart-stop-window.added) (`changelog.d/restart-stop-window.added.md`)
 - [resume resolver no answer.fixed](changelog.d-resume-resolver-no-answer.fixed) (`changelog.d/resume-resolver-no-answer.fixed.md`)
+- [retire pruned probe.fixed](changelog.d-retire-pruned-probe.fixed) (`changelog.d/retire-pruned-probe.fixed.md`)
 - [retire session interrupted checkout.fixed](changelog.d-retire-session-interrupted-checkout.fixed) (`changelog.d/retire-session-interrupted-checkout.fixed.md`)
 - [retire session outside symlink.fixed](changelog.d-retire-session-outside-symlink.fixed) (`changelog.d/retire-session-outside-symlink.fixed.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
