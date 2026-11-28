@@ -65,6 +65,8 @@
 - [Migration name previews bypass refusal checks](docs-bugs-migration-name-preview) (`docs/bugs/migration-name-preview.md`)
 - [Migration targets bypass repository and host aliases](docs-bugs-migration-target-naming) (`docs/bugs/migration-target-naming.md`)
 - [Mosh hides a remote failure written outside the launch log](docs-bugs-mosh-stderr-before-launch-log) (`docs/bugs/mosh-stderr-before-launch-log.md`)
+- [\[AI-CLI-s8c6f\] An exited probe could not be retired: retire-session looked only in .worktrees/](docs-bugs-probe-cannot-be-retired) (`docs/bugs/probe-cannot-be-retired.md`)
+- [\[AI-CLI-4dil8\] A probe's boot policy never also stopped its restart after /exit](docs-bugs-probe-never-stops-clean-exit-restart) (`docs/bugs/probe-never-stops-clean-exit-restart.md`)
 - [\[BUG-002\] Automatic tmux injection triggers CC rewind conversation TUI](docs-bugs-prompt-injection-rewind-menu) (`docs/bugs/prompt-injection-rewind-menu.md`)
 - [\[BUG-005\] A private project name and two private repository names leak into this public package](docs-bugs-public-repo-private-names) (`docs/bugs/public-repo-private-names.md`)
 - [pyproject.toml is committed as CRLF and every `ai update` re-dirties it](docs-bugs-pyproject-crlf-round-trip) (`docs/bugs/pyproject-crlf-round-trip.md`)
