@@ -69,6 +69,7 @@
 - [restart needs one relaunch.changed](changelog.d-restart-needs-one-relaunch.changed) (`changelog.d/restart-needs-one-relaunch.changed.md`)
 - [restart stop window.added](changelog.d-restart-stop-window.added) (`changelog.d/restart-stop-window.added.md`)
 - [resume resolver no answer.fixed](changelog.d-resume-resolver-no-answer.fixed) (`changelog.d/resume-resolver-no-answer.fixed.md`)
+- [retire session interrupted checkout.fixed](changelog.d-retire-session-interrupted-checkout.fixed) (`changelog.d/retire-session-interrupted-checkout.fixed.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session slot linkage.fixed](changelog.d-session-slot-linkage.fixed) (`changelog.d/session-slot-linkage.fixed.md`)
