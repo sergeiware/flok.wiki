@@ -22,6 +22,7 @@
 - [ai cdp start never opens the CDP port on Linux when the launching process lacks a display environment](docs-bugs-ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env) (`docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md`)
 - [Pull requests wait on hosted macOS and Windows jobs when the account's concurrency cap fills](docs-bugs-ai-cli-kreio-hosted-ci-queue-demand) (`docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md`)
 - [A session with auto-restart on ends instead of restarting after the agent exits cleanly](docs-bugs-ai-cli-nz40-clean-exit-does-not-auto-restart) (`docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md`)
+- [retire-session could not remove a session home whose worktree creation was interrupted](docs-bugs-ai-cli-ojlp9-retire-session-interrupted-home) (`docs/bugs/ai-cli-ojlp9-retire-session-interrupted-home.md`)
 - [Reattaching to a live session rewrites its worktree's git state](docs-bugs-ai-cli-reattach-live-session-worktree-sync) (`docs/bugs/ai-cli-reattach-live-session-worktree-sync.md`)
 - [Remote reattach incorrectly requires a project directory](docs-bugs-ai-cli-remote-reattach-project-dir-ordering) (`docs/bugs/ai-cli-remote-reattach-project-dir-ordering.md`)
 - [A launch for a free slot attaches to, or kills, a longer-named live slot](docs-bugs-ai-cli-tmux-prefix-matched-session-targets) (`docs/bugs/ai-cli-tmux-prefix-matched-session-targets.md`)
