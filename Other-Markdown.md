@@ -85,6 +85,7 @@
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
 - [supervisor status regression.fixed](changelog.d-supervisor-status-regression.fixed) (`changelog.d/supervisor-status-regression.fixed.md`)
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
+- [test process tmux leak sweep.fixed](changelog.d-test-process-tmux-leak-sweep.fixed) (`changelog.d/test-process-tmux-leak-sweep.fixed.md`)
 - [tmux binary setting.added](changelog.d-tmux-binary-setting.added) (`changelog.d/tmux-binary-setting.added.md`)
 - [tmux exact pane target.fixed](changelog.d-tmux-exact-pane-target.fixed) (`changelog.d/tmux-exact-pane-target.fixed.md`)
 - [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
