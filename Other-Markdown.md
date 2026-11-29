@@ -87,6 +87,7 @@
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
 - [tmux binary setting.added](changelog.d-tmux-binary-setting.added) (`changelog.d/tmux-binary-setting.added.md`)
 - [tmux exact pane target.fixed](changelog.d-tmux-exact-pane-target.fixed) (`changelog.d/tmux-exact-pane-target.fixed.md`)
+- [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
 - [transport stderr in launch log.fixed](changelog.d-transport-stderr-in-launch-log.fixed) (`changelog.d/transport-stderr-in-launch-log.fixed.md`)
 - [windows agent pathext.fixed](changelog.d-windows-agent-pathext.fixed) (`changelog.d/windows-agent-pathext.fixed.md`)
 - [windows compact advisory.fixed](changelog.d-windows-compact-advisory.fixed) (`changelog.d/windows-compact-advisory.fixed.md`)
