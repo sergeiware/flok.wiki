@@ -44,6 +44,7 @@
 - [copier update mirror lock.fixed](changelog.d-copier-update-mirror-lock.fixed) (`changelog.d/copier-update-mirror-lock.fixed.md`)
 - [copier update pr route.added](changelog.d-copier-update-pr-route.added) (`changelog.d/copier-update-pr-route.added.md`)
 - [copier update root project only.fixed](changelog.d-copier-update-root-project-only.fixed) (`changelog.d/copier-update-root-project-only.fixed.md`)
+- [copier update skips archived repos.added](changelog.d-copier-update-skips-archived-repos.added) (`changelog.d/copier-update-skips-archived-repos.added.md`)
 - [docs check own source.fixed](changelog.d-docs-check-own-source.fixed) (`changelog.d/docs-check-own-source.fixed.md`)
 - [emit fallback configured zone.fixed](changelog.d-emit-fallback-configured-zone.fixed) (`changelog.d/emit-fallback-configured-zone.fixed.md`)
 - [envrc approval every start.fixed](changelog.d-envrc-approval-every-start.fixed) (`changelog.d/envrc-approval-every-start.fixed.md`)
