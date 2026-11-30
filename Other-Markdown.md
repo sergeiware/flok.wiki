@@ -27,6 +27,7 @@
 - [agy session adoption.added](changelog.d-agy-session-adoption.added) (`changelog.d/agy-session-adoption.added.md`)
 - [agy slot control bridge.added](changelog.d-agy-slot-control-bridge.added) (`changelog.d/agy-slot-control-bridge.added.md`)
 - [agy stopped no worktree resume.fixed](changelog.d-agy-stopped-no-worktree-resume.fixed) (`changelog.d/agy-stopped-no-worktree-resume.fixed.md`)
+- [alias lookup cleanup.fixed](changelog.d-alias-lookup-cleanup.fixed) (`changelog.d/alias-lookup-cleanup.fixed.md`)
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
