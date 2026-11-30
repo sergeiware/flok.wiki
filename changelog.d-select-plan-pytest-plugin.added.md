@@ -1,0 +1,5 @@
+- Add the `pytest_select_plan` pytest plugin: `pytest -p pytest_select_plan --select-plan=plan.json` (one token, since a separate path argument moves pytest's rootdir) collects only the test files a selection plan chose, fails the run when a chosen file collects no tests, and refuses a failed plan or one of another schema version before collection.
+
+---
+
+Source: [`changelog.d/select-plan-pytest-plugin.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/select-plan-pytest-plugin.added.md). Generated from the repository; edits made here are overwritten.
