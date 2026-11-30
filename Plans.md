@@ -4,6 +4,7 @@
 - [Detect and remediate CC daemon-restart Task* tool disconnects](docs-plans-ai-cli-118-daemon-task-tool-self-healing-plan) (`docs/plans/ai-cli-118-daemon-task-tool-self-healing-plan.md`)
 - [AI-CLI-46: Stabilize Programmatic API for companion Integration](docs-plans-ai-cli-46-programmatic-api-plan) (`docs/plans/ai-cli-46-programmatic-api-plan.md`)
 - [ai migrate-session carries every session-keyed artifact](docs-plans-ai-cli-6xyr-session-migrate-carries-every-artifact-plan) (`docs/plans/ai-cli-6xyr-session-migrate-carries-every-artifact-plan.md`)
+- [Selective testing for pull requests: a changed-file selection with a reason per test file](docs-plans-ai-cli-bzehj-selective-testing) (`docs/plans/ai-cli-bzehj-selective-testing.md`)
 - [ai sessions prints a grouped table with group and fleet views, and ai -h shows the whole command tree](docs-plans-ai-cli-k2r8-sessions-table-views-and-help-plan) (`docs/plans/ai-cli-k2r8-sessions-table-views-and-help-plan.md`)
 - [ai --restart-session: restart an idle Claude Code session safely, by hand or on a trigger](docs-plans-ai-cli-nyz8-restart-idle-sessions-plan) (`docs/plans/ai-cli-nyz8-restart-idle-sessions-plan.md`)
 - [ai migrate-session never calls a partial migration finished, and never launches one](docs-plans-ai-cli-ofp7-migrate-session-completeness-plan) (`docs/plans/ai-cli-ofp7-migrate-session-completeness-plan.md`)

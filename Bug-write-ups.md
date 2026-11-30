@@ -52,6 +52,7 @@
 - [\[BUG-007\] Seven LLM-merge tests skipped on every machine and in CI — the module they need was never a declared dependency](docs-bugs-genai-tests-skipped-everywhere) (`docs/bugs/genai-tests-skipped-everywhere.md`)
 - [Bare `uv` subprocess call crashes on Windows — shutil.which() result discarded, CreateProcess cannot resolve bare names](docs-bugs-historical-task-ai-cli-bare-uv-popen-windows-crash) (`docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md`)
 - [`ai ls` and `ai attach` crash on Windows — bare tmux calls, tmux unavailable on Windows](docs-bugs-historical-task-tmux-bare-call-windows-unsupported) (`docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md`)
+- [\[AI-CLI-maze, AI-CLI-mmgm4, AI-CLI-zzmbn\] Session-exit tests fail on a loaded host, and a stop press can wait out the restart window](docs-bugs-interrupt-shell-load-timing) (`docs/bugs/interrupt-shell-load-timing.md`)
 - [\[BUG-001\] iTerm2 tab title and color system — multiple bugs](docs-bugs-iterm2-title-color-system) (`docs/bugs/iterm2-title-color-system.md`)
 - [ai c NEW re-plans a verified migration, sits silent for minutes, then refuses](docs-bugs-launch-guard-replans-verified-migration) (`docs/bugs/launch-guard-replans-verified-migration.md`)
 - [Legacy supervisors relaunch after interrupted generation acquisition](docs-bugs-legacy-supervisor-generation-recovery) (`docs/bugs/legacy-supervisor-generation-recovery.md`)

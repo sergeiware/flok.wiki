@@ -7,6 +7,8 @@
 - [CC Statusline — Design Document](docs-designs-cc-statusline) (`docs/designs/cc-statusline.md`)
 - [CC Memory & History Sync Phase 2 — Bidirectional `ai sync` CLI](docs-designs-cc-sync-phase2) (`docs/designs/cc-sync-phase2.md`)
 - [Claude Usage Telemetry — Token Tracking and Quota Pacing](docs-designs-claude-usage-telemetry) (`docs/designs/claude-usage-telemetry.md`)
+- [Codex notification publisher, launcher side](docs-designs-codex-notification-publisher) (`docs/designs/codex-notification-publisher.md`)
+- [Codex session naming and resume by name](docs-designs-codex-session-naming) (`docs/designs/codex-session-naming.md`)
 - [Cross-Session Handoff v2 — durable queue, CC-native delivery](docs-designs-cross-session-handoff) (`docs/designs/cross-session-handoff.md`)
 - [Event-Driven Platform Architecture](docs-designs-event-driven-platform) (`docs/designs/event-driven-platform.md`)
 - [iTerm2 Cross-Machine VS Code File Routing](docs-designs-iterm2-cross-machine-vscode-routing) (`docs/designs/iterm2-cross-machine-vscode-routing.md`)
