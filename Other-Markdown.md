@@ -109,6 +109,7 @@
 - [test selection planner.added](changelog.d-test-selection-planner.added) (`changelog.d/test-selection-planner.added.md`)
 - [test selection symbol hubs.added](changelog.d-test-selection-symbol-hubs.added) (`changelog.d/test-selection-symbol-hubs.added.md`)
 - [tmux binary setting.added](changelog.d-tmux-binary-setting.added) (`changelog.d/tmux-binary-setting.added.md`)
+- [tmux clientless pane launch.fixed](changelog.d-tmux-clientless-pane-launch.fixed) (`changelog.d/tmux-clientless-pane-launch.fixed.md`)
 - [tmux exact pane target.fixed](changelog.d-tmux-exact-pane-target.fixed) (`changelog.d/tmux-exact-pane-target.fixed.md`)
 - [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
 - [transport stderr in launch log.fixed](changelog.d-transport-stderr-in-launch-log.fixed) (`changelog.d/transport-stderr-in-launch-log.fixed.md`)
