@@ -70,6 +70,7 @@
 - [mergify default admission.changed](changelog.d-mergify-default-admission.changed) (`changelog.d/mergify-default-admission.changed.md`)
 - [mergify one candidate at a time.changed](changelog.d-mergify-one-candidate-at-a-time.changed) (`changelog.d/mergify-one-candidate-at-a-time.changed.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
+- [migrate session keeps own name.fixed](changelog.d-migrate-session-keeps-own-name.fixed) (`changelog.d/migrate-session-keeps-own-name.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
 - [no countdown when restarts off.fixed](changelog.d-no-countdown-when-restarts-off.fixed) (`changelog.d/no-countdown-when-restarts-off.fixed.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
