@@ -1,0 +1,5 @@
+- `-A/--split` on every session launch (`ai c`, `ai g`, `ai p`, `ai cx`, and the chief through `ai cos`) starts the session detached and, on macOS inside iTerm2, attaches it in a vertical split of the launching pane, then selects the launching pane again so the focus stays there. A running chief the launch would attach to is split the same way. Outside iTerm2, off macOS, or when the split fails, the launch warns with the `ai attach` command and the session keeps running detached. It cannot be combined with `-R/--remote` or `-b/--bare`, and a launch that the config or a missing tmux turns bare warns that nothing is split.
+
+---
+
+Source: [`changelog.d/session-split-attach.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/session-split-attach.added.md). Generated from the repository; edits made here are overwritten.

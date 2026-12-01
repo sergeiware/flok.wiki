@@ -111,6 +111,7 @@
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session slot linkage.fixed](changelog.d-session-slot-linkage.fixed) (`changelog.d/session-slot-linkage.fixed.md`)
+- [session split attach.added](changelog.d-session-split-attach.added) (`changelog.d/session-split-attach.added.md`)
 - [session split pane survives.fixed](changelog.d-session-split-pane-survives.fixed) (`changelog.d/session-split-pane-survives.fixed.md`)
 - [session worktree private venv.fixed](changelog.d-session-worktree-private-venv.fixed) (`changelog.d/session-worktree-private-venv.fixed.md`)
 - [single process argv reads.fixed](changelog.d-single-process-argv-reads.fixed) (`changelog.d/single-process-argv-reads.fixed.md`)
