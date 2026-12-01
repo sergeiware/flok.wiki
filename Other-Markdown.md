@@ -98,6 +98,7 @@
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
 - [supervisor status regression.fixed](changelog.d-supervisor-status-regression.fixed) (`changelog.d/supervisor-status-regression.fixed.md`)
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
+- [terminal launch hygiene.fixed](changelog.d-terminal-launch-hygiene.fixed) (`changelog.d/terminal-launch-hygiene.fixed.md`)
 - [test process tmux leak sweep.fixed](changelog.d-test-process-tmux-leak-sweep.fixed) (`changelog.d/test-process-tmux-leak-sweep.fixed.md`)
 - [test selection caller walk.changed](changelog.d-test-selection-caller-walk.changed) (`changelog.d/test-selection-caller-walk.changed.md`)
 - [test selection import bindings.added](changelog.d-test-selection-import-bindings.added) (`changelog.d/test-selection-import-bindings.added.md`)

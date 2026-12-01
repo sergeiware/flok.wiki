@@ -1,0 +1,5 @@
+- Guard iTerm2 escape sequences (`SetProfile`, `SetColors`, `SetBadgeFormat`, tmux `allow-passthrough`) against non-iTerm2 terminals: reject leaked `LC_TERMINAL=iTerm2` under Windows Terminal, mintty, or VS Code outside tmux, override `LC_TERMINAL=` when launching new or nested cleared tmux sessions from non-iTerm2 terminals, and unset our pane-local `allow-passthrough` override (`set-option -p -u`) for non-iTerm2 launches so user `tmux.conf` settings apply (tmux has no per-client passthrough, so mixed or sequential non-iTerm2 reattaches to an iTerm2-created session on a host with `allow-passthrough on` in `tmux.conf` still follow the user's setting); avoid background macOS rename races on Linux/Windows; validate `#RRGGBB` hex colors and strip C0/C1 controls in `ai color`; and flush stale terminal input on both POSIX and Windows consoles at launch without discarding local transport teardown type-ahead.
+
+---
+
+Source: [`changelog.d/terminal-launch-hygiene.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/terminal-launch-hygiene.fixed.md). Generated from the repository; edits made here are overwritten.
