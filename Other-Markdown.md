@@ -90,6 +90,8 @@
 - [select plan pytest plugin.added](changelog.d-select-plan-pytest-plugin.added) (`changelog.d/select-plan-pytest-plugin.added.md`)
 - [select tests conftest edits.changed](changelog.d-select-tests-conftest-edits.changed) (`changelog.d/select-tests-conftest-edits.changed.md`)
 - [select tests conftest reach.changed](changelog.d-select-tests-conftest-reach.changed) (`changelog.d/select-tests-conftest-reach.changed.md`)
+- [select tests lock pyproject.changed](changelog.d-select-tests-lock-pyproject.changed) (`changelog.d/select-tests-lock-pyproject.changed.md`)
+- [select tests lock tool rows.changed](changelog.d-select-tests-lock-tool-rows.changed) (`changelog.d/select-tests-lock-tool-rows.changed.md`)
 - [select tests merge queue candidate own diff.fixed](changelog.d-select-tests-merge-queue-candidate-own-diff.fixed) (`changelog.d/select-tests-merge-queue-candidate-own-diff.fixed.md`)
 - [select tests no full suite on pull requests.changed](changelog.d-select-tests-no-full-suite-on-pull-requests.changed) (`changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md`)
 - [select tests queue diagnostics span.fixed](changelog.d-select-tests-queue-diagnostics-span.fixed) (`changelog.d/select-tests-queue-diagnostics-span.fixed.md`)
