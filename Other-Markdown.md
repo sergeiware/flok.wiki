@@ -71,6 +71,7 @@
 - [psutil argv systemerror.fixed](changelog.d-psutil-argv-systemerror.fixed) (`changelog.d/psutil-argv-systemerror.fixed.md`)
 - [quiet clean agent exit.fixed](changelog.d-quiet-clean-agent-exit.fixed) (`changelog.d/quiet-clean-agent-exit.fixed.md`)
 - [quota native publish.changed](changelog.d-quota-native-publish.changed) (`changelog.d/quota-native-publish.changed.md`)
+- [quota scrape ack.removed](changelog.d-quota-scrape-ack.removed) (`changelog.d/quota-scrape-ack.removed.md`)
 - [recovery shell test clock.fixed](changelog.d-recovery-shell-test-clock.fixed) (`changelog.d/recovery-shell-test-clock.fixed.md`)
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
 - [remote dial regression.fixed](changelog.d-remote-dial-regression.fixed) (`changelog.d/remote-dial-regression.fixed.md`)
