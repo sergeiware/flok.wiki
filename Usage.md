@@ -633,10 +633,12 @@ them on one machine:
 # name_with_label = "keep"  # or "drop"; AI_CLI_SESSION_NAME_WITH_LABEL overrides it
 # min_name_length = 3       # used only where no shared name registry exists
 # max_name_length = 4       # used only where no shared name registry exists
-# registry_fetch_timeout_seconds = 60  # one fetch of a shared registry
 # registry_push_timeout_seconds = 60   # one push to a shared registry
 # registry_clone_timeout_seconds = 60  # a host's first clone of a Dolt registry (300 on Windows)
 ```
+
+A fetch of a shared registry runs under the `[retry.registry_fetch]` policy instead
+(see [Retries](#retries)).
 
 An older release seeded these four keys active. The first `ai` command after an
 upgrade comments out each one that still holds its seeded value, says so on stderr,
@@ -1266,8 +1268,12 @@ goes stale while a change is being tested.
 When a reinstall is needed, the launch runs it quietly and prints one line:
 
 ```
-ai-cli-utils 0.8.0.post20260814190112 installed (cache-bypassing reinstall)
+ai-cli-utils 0.8.0.post20260814190112 installed (cache-bypassing reinstall) in 41.3s: pull 2.1s, install 37.9s, post-install 1.3s
 ```
+
+The times name the slow step: the pull from origin, the `uv` install, or the work after
+it (refreshing live session scripts, deploying bundled config files). Only this
+package is reinstalled (`--reinstall-package`); its dependencies are left as they are.
 
 The version carries a `.post<timestamp>` suffix so uv cannot serve a cached build
 of an already-seen version; the file on disk is restored to its base version
@@ -1277,14 +1283,16 @@ launch retries rather than remembering a failed install as done.
 
 Three escape hatches:
 
-- `AI_CLI_SKIP_AUTO_UPDATE=1` — skip launch-time auto-update checks, client
+- `AI_CLI_SKIP_AUTO_UPDATE=1`: skip launch-time auto-update checks, client
   checkout syncing, and background `uv tool upgrade` (useful for isolated
   canaries, review checkouts, and tests).
-- `AI_CLI_UPDATE_VERBOSE=1` — show the whole transcript at launch instead of the
+- `AI_CLI_UPDATE_VERBOSE=1`: show the whole transcript at launch instead of the
   one-line summary.
-- `ai update --force` — reinstall on demand, bypassing uv's cache and
-  reinstalling dependencies. It never consults the fingerprint, so it is the way
-  to force a refresh when the installed build is suspect.
+- `ai update --force`: reinstall on demand with uv's `--reinstall`, bypassing its
+  cache and reinstalling every dependency too, which repairs a damaged one. It
+  never consults the fingerprint, so it is the way to force a refresh when the
+  installed build is suspect. Only the launch's own automatic update narrows the
+  reinstall to this package.
 
 ### Launch extensions
 
