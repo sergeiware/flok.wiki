@@ -60,6 +60,7 @@
 - [macos terminal test group.fixed](changelog.d-macos-terminal-test-group.fixed) (`changelog.d/macos-terminal-test-group.fixed.md`)
 - [macos two shards.changed](changelog.d-macos-two-shards.changed) (`changelog.d/macos-two-shards.changed.md`)
 - [mergify default admission.changed](changelog.d-mergify-default-admission.changed) (`changelog.d/mergify-default-admission.changed.md`)
+- [mergify one candidate at a time.changed](changelog.d-mergify-one-candidate-at-a-time.changed) (`changelog.d/mergify-one-candidate-at-a-time.changed.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
 - [no countdown when restarts off.fixed](changelog.d-no-countdown-when-restarts-off.fixed) (`changelog.d/no-countdown-when-restarts-off.fixed.md`)
