@@ -33,6 +33,7 @@
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
 - [ci minutes summary.added](changelog.d-ci-minutes-summary.added) (`changelog.d/ci-minutes-summary.added.md`)
 - [clean exit auto restart.fixed](changelog.d-clean-exit-auto-restart.fixed) (`changelog.d/clean-exit-auto-restart.fixed.md`)
+- [cli prog name.fixed](changelog.d-cli-prog-name.fixed) (`changelog.d/cli-prog-name.fixed.md`)
 - [cmdline scans.fixed](changelog.d-cmdline-scans.fixed) (`changelog.d/cmdline-scans.fixed.md`)
 - [codex confirm rollback.fixed](changelog.d-codex-confirm-rollback.fixed) (`changelog.d/codex-confirm-rollback.fixed.md`)
 - [codex local display.added](changelog.d-codex-local-display.added) (`changelog.d/codex-local-display.added.md`)
