@@ -92,6 +92,7 @@
 - [select tests conftest reach.changed](changelog.d-select-tests-conftest-reach.changed) (`changelog.d/select-tests-conftest-reach.changed.md`)
 - [select tests merge queue candidate own diff.fixed](changelog.d-select-tests-merge-queue-candidate-own-diff.fixed) (`changelog.d/select-tests-merge-queue-candidate-own-diff.fixed.md`)
 - [select tests no full suite on pull requests.changed](changelog.d-select-tests-no-full-suite-on-pull-requests.changed) (`changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md`)
+- [select tests queue diagnostics span.fixed](changelog.d-select-tests-queue-diagnostics-span.fixed) (`changelog.d/select-tests-queue-diagnostics-span.fixed.md`)
 - [select tests session end hooks.changed](changelog.d-select-tests-session-end-hooks.changed) (`changelog.d/select-tests-session-end-hooks.changed.md`)
 - [selected tests pre push.added](changelog.d-selected-tests-pre-push.added) (`changelog.d/selected-tests-pre-push.added.md`)
 - [selection miss report.added](changelog.d-selection-miss-report.added) (`changelog.d/selection-miss-report.added.md`)
