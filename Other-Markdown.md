@@ -98,6 +98,7 @@
 - [stale prefix pull hint.fixed](changelog.d-stale-prefix-pull-hint.fixed) (`changelog.d/stale-prefix-pull-hint.fixed.md`)
 - [statusline refresh lock atomic.fixed](changelog.d-statusline-refresh-lock-atomic.fixed) (`changelog.d/statusline-refresh-lock-atomic.fixed.md`)
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
+- [stop press ends restart window.fixed](changelog.d-stop-press-ends-restart-window.fixed) (`changelog.d/stop-press-ends-restart-window.fixed.md`)
 - [supervisor status regression.fixed](changelog.d-supervisor-status-regression.fixed) (`changelog.d/supervisor-status-regression.fixed.md`)
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
 - [terminal launch hygiene.fixed](changelog.d-terminal-launch-hygiene.fixed) (`changelog.d/terminal-launch-hygiene.fixed.md`)
