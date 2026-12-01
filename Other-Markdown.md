@@ -85,6 +85,7 @@
 - [retire session outside symlink.fixed](changelog.d-retire-session-outside-symlink.fixed) (`changelog.d/retire-session-outside-symlink.fixed.md`)
 - [select plan module skip xdist.fixed](changelog.d-select-plan-module-skip-xdist.fixed) (`changelog.d/select-plan-module-skip-xdist.fixed.md`)
 - [select plan pytest plugin.added](changelog.d-select-plan-pytest-plugin.added) (`changelog.d/select-plan-pytest-plugin.added.md`)
+- [select tests conftest reach.changed](changelog.d-select-tests-conftest-reach.changed) (`changelog.d/select-tests-conftest-reach.changed.md`)
 - [select tests merge queue candidate own diff.fixed](changelog.d-select-tests-merge-queue-candidate-own-diff.fixed) (`changelog.d/select-tests-merge-queue-candidate-own-diff.fixed.md`)
 - [select tests no full suite on pull requests.changed](changelog.d-select-tests-no-full-suite-on-pull-requests.changed) (`changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md`)
 - [selected tests pre push.added](changelog.d-selected-tests-pre-push.added) (`changelog.d/selected-tests-pre-push.added.md`)
