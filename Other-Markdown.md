@@ -58,6 +58,7 @@
 - [launch reason not inherited.fixed](changelog.d-launch-reason-not-inherited.fixed) (`changelog.d/launch-reason-not-inherited.fixed.md`)
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
 - [macos terminal test group.fixed](changelog.d-macos-terminal-test-group.fixed) (`changelog.d/macos-terminal-test-group.fixed.md`)
+- [macos two shards.changed](changelog.d-macos-two-shards.changed) (`changelog.d/macos-two-shards.changed.md`)
 - [mergify default admission.changed](changelog.d-mergify-default-admission.changed) (`changelog.d/mergify-default-admission.changed.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
