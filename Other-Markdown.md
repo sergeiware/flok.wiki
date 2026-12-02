@@ -139,6 +139,7 @@
 - [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
 - [transport stderr in launch log.fixed](changelog.d-transport-stderr-in-launch-log.fixed) (`changelog.d/transport-stderr-in-launch-log.fixed.md`)
 - [windows agent pathext.fixed](changelog.d-windows-agent-pathext.fixed) (`changelog.d/windows-agent-pathext.fixed.md`)
+- [windows attach script lock.fixed](changelog.d-windows-attach-script-lock.fixed) (`changelog.d/windows-attach-script-lock.fixed.md`)
 - [windows compact advisory.fixed](changelog.d-windows-compact-advisory.fixed) (`changelog.d/windows-compact-advisory.fixed.md`)
 - [windows ctrl c leaves restart loop.fixed](changelog.d-windows-ctrl-c-leaves-restart-loop.fixed) (`changelog.d/windows-ctrl-c-leaves-restart-loop.fixed.md`)
 - [windows direnv agent path.fixed](changelog.d-windows-direnv-agent-path.fixed) (`changelog.d/windows-direnv-agent-path.fixed.md`)
