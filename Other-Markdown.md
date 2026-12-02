@@ -71,6 +71,7 @@
 - [mergify default admission.changed](changelog.d-mergify-default-admission.changed) (`changelog.d/mergify-default-admission.changed.md`)
 - [mergify one candidate at a time.changed](changelog.d-mergify-one-candidate-at-a-time.changed) (`changelog.d/mergify-one-candidate-at-a-time.changed.md`)
 - [mergify squash message from pr.changed](changelog.d-mergify-squash-message-from-pr.changed) (`changelog.d/mergify-squash-message-from-pr.changed.md`)
+- [mergify test engine junit upload.added](changelog.d-mergify-test-engine-junit-upload.added) (`changelog.d/mergify-test-engine-junit-upload.added.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
 - [migrate session keeps own name.fixed](changelog.d-migrate-session-keeps-own-name.fixed) (`changelog.d/migrate-session-keeps-own-name.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
