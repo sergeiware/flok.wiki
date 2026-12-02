@@ -6,6 +6,7 @@
 - [Exiting a session can leave its process stopped, not dead, so the launcher refuses to resume the name](docs-bugs-ai-cli-2139-session-exit-leaves-stopped-process) (`docs/bugs/ai-cli-2139-session-exit-leaves-stopped-process.md`)
 - [Unlimited pytest-xdist workers could exhaust a shared host](docs-bugs-ai-cli-2mwv-pytest-xdist-worker-oom) (`docs/bugs/ai-cli-2mwv-pytest-xdist-worker-oom.md`)
 - [\[AI-CLI-36nc\] A restarted session prints `3: bad file descriptor` when its supervisor predates the script's launch log](docs-bugs-ai-cli-36nc-child-body-bad-file-descriptor) (`docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md`)
+- [migrate-session leaves every resume lock in place on a Linux host without lsof](docs-bugs-ai-cli-4pcb0-migrate-lock-unprovable-without-lsof) (`docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md`)
 - [A sync watcher started by a session keeps running after the session's home is deleted](docs-bugs-ai-cli-54y8-sync-watch-outlives-session-home) (`docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md`)
 - [A set-but-empty base-directory variable resolves state paths relative to the cwd](docs-bugs-ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd) (`docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md`)
 - [Test setup failed parsing libtmux's new-session record on macOS](docs-bugs-ai-cli-5jcep-macos-libtmux-new-session-record) (`docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md`)
