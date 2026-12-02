@@ -39,6 +39,7 @@
 - [codex confirm rollback.fixed](changelog.d-codex-confirm-rollback.fixed) (`changelog.d/codex-confirm-rollback.fixed.md`)
 - [codex local display.added](changelog.d-codex-local-display.added) (`changelog.d/codex-local-display.added.md`)
 - [codex managed skill recovery.changed](changelog.d-codex-managed-skill-recovery.changed) (`changelog.d/codex-managed-skill-recovery.changed.md`)
+- [codex notification publisher.added](changelog.d-codex-notification-publisher.added) (`changelog.d/codex-notification-publisher.added.md`)
 - [codex pane binding.added](changelog.d-codex-pane-binding.added) (`changelog.d/codex-pane-binding.added.md`)
 - [codex recovery relaunch help.fixed](changelog.d-codex-recovery-relaunch-help.fixed) (`changelog.d/codex-recovery-relaunch-help.fixed.md`)
 - [codex session name resume.fixed](changelog.d-codex-session-name-resume.fixed) (`changelog.d/codex-session-name-resume.fixed.md`)

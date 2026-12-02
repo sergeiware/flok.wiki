@@ -115,6 +115,8 @@
 ## launcher's state directory).
 # background_hold_log = "/path/to/log"
 
+[codex.publisher]
+
 [agy]
 ## Command used to launch Antigravity (`ai g`). Override if the binary is not on PATH.
 ## Quote paths containing spaces.
