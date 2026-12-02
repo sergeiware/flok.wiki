@@ -9,6 +9,7 @@
 - [migrate-session leaves every resume lock in place on a Linux host without lsof](docs-bugs-ai-cli-4pcb0-migrate-lock-unprovable-without-lsof) (`docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md`)
 - [A sync watcher started by a session keeps running after the session's home is deleted](docs-bugs-ai-cli-54y8-sync-watch-outlives-session-home) (`docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md`)
 - [A set-but-empty base-directory variable resolves state paths relative to the cwd](docs-bugs-ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd) (`docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md`)
+- [A quick agent exit is restarted on a loaded host because the run clock counts the terminal reset](docs-bugs-ai-cli-5cbf5-quick-exit-clock-counts-terminal-reset) (`docs/bugs/ai-cli-5cbf5-quick-exit-clock-counts-terminal-reset.md`)
 - [Test setup failed parsing libtmux's new-session record on macOS](docs-bugs-ai-cli-5jcep-macos-libtmux-new-session-record) (`docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md`)
 - [Copier Update Dirty False Positive](docs-bugs-ai-cli-6j17-copier-update-dirty-false-positive) (`docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md`)
 - [ai adopt-session fails when target session ran in a worktree (wrong CC project slug)](docs-bugs-ai-cli-8s1-session-adopt-worktree-slug) (`docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md`)
