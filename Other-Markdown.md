@@ -147,6 +147,7 @@
 - [windows git bash session.fixed](changelog.d-windows-git-bash-session.fixed) (`changelog.d/windows-git-bash-session.fixed.md`)
 - [windows launch mode label.fixed](changelog.d-windows-launch-mode-label.fixed) (`changelog.d/windows-launch-mode-label.fixed.md`)
 - [windows psmux native tmux.fixed](changelog.d-windows-psmux-native-tmux.fixed) (`changelog.d/windows-psmux-native-tmux.fixed.md`)
+- [windows remote ssh transport.fixed](changelog.d-windows-remote-ssh-transport.fixed) (`changelog.d/windows-remote-ssh-transport.fixed.md`)
 - [windows worktree long paths.fixed](changelog.d-windows-worktree-long-paths.fixed) (`changelog.d/windows-worktree-long-paths.fixed.md`)
 - [worktree published branch sync.fixed](changelog.d-worktree-published-branch-sync.fixed) (`changelog.d/worktree-published-branch-sync.fixed.md`)
 - [worktree pull failure context.fixed](changelog.d-worktree-pull-failure-context.fixed) (`changelog.d/worktree-pull-failure-context.fixed.md`)
