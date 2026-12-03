@@ -91,6 +91,7 @@
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
 - [remote dial regression.fixed](changelog.d-remote-dial-regression.fixed) (`changelog.d/remote-dial-regression.fixed.md`)
 - [reserved session names.added](changelog.d-reserved-session-names.added) (`changelog.d/reserved-session-names.added.md`)
+- [resolve name.added](changelog.d-resolve-name.added) (`changelog.d/resolve-name.added.md`)
 - [restart failed replacement fails fast.fixed](changelog.d-restart-failed-replacement-fails-fast.fixed) (`changelog.d/restart-failed-replacement-fails-fast.fixed.md`)
 - [restart needs one relaunch.changed](changelog.d-restart-needs-one-relaunch.changed) (`changelog.d/restart-needs-one-relaunch.changed.md`)
 - [restart stop window.added](changelog.d-restart-stop-window.added) (`changelog.d/restart-stop-window.added.md`)
