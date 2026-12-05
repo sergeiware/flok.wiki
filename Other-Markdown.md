@@ -34,6 +34,7 @@
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
 - [ci minutes summary.added](changelog.d-ci-minutes-summary.added) (`changelog.d/ci-minutes-summary.added.md`)
+- [claude code unmanaged adoption.added](changelog.d-claude-code-unmanaged-adoption.added) (`changelog.d/claude-code-unmanaged-adoption.added.md`)
 - [clean exit auto restart.fixed](changelog.d-clean-exit-auto-restart.fixed) (`changelog.d/clean-exit-auto-restart.fixed.md`)
 - [cli prog name.fixed](changelog.d-cli-prog-name.fixed) (`changelog.d/cli-prog-name.fixed.md`)
 - [client fetch retry.fixed](changelog.d-client-fetch-retry.fixed) (`changelog.d/client-fetch-retry.fixed.md`)
