@@ -67,6 +67,7 @@
 - [envrc approval every start.fixed](changelog.d-envrc-approval-every-start.fixed) (`changelog.d/envrc-approval-every-start.fixed.md`)
 - [exit record run state.fixed](changelog.d-exit-record-run-state.fixed) (`changelog.d/exit-record-run-state.fixed.md`)
 - [gemini spend.removed](changelog.d-gemini-spend.removed) (`changelog.d/gemini-spend.removed.md`)
+- [go38s inbox watch descendant.fixed](changelog.d-go38s-inbox-watch-descendant.fixed) (`changelog.d/go38s-inbox-watch-descendant.fixed.md`)
 - [guard pytest circusd leaks.fixed](changelog.d-guard-pytest-circusd-leaks.fixed) (`changelog.d/guard-pytest-circusd-leaks.fixed.md`)
 - [harden pytest process leak sweep.fixed](changelog.d-harden-pytest-process-leak-sweep.fixed) (`changelog.d/harden-pytest-process-leak-sweep.fixed.md`)
 - [health pressure skip.added](changelog.d-health-pressure-skip.added) (`changelog.d/health-pressure-skip.added.md`)
