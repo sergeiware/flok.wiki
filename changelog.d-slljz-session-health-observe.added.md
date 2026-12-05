@@ -1,0 +1,5 @@
+- Session health sampling, observe only. With `[restart_session.health] mode = "observe"` (the default), each supervised session's process tree is sampled for RSS, swap, CPU, age and messaging-socket latency, and one line per evaluation goes to `restart-session/health.log` with what a recycle would have been and why the guarded check would refuse it. Nothing is signalled or restarted. Set `mode = "off"` to stop sampling.
+
+---
+
+Source: [`changelog.d/slljz-session-health-observe.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/slljz-session-health-observe.added.md). Generated from the repository; edits made here are overwritten.

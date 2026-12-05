@@ -125,6 +125,7 @@
 - [session worktree private venv.fixed](changelog.d-session-worktree-private-venv.fixed) (`changelog.d/session-worktree-private-venv.fixed.md`)
 - [single process argv reads.fixed](changelog.d-single-process-argv-reads.fixed) (`changelog.d/single-process-argv-reads.fixed.md`)
 - [skip auto update env.added](changelog.d-skip-auto-update-env.added) (`changelog.d/skip-auto-update-env.added.md`)
+- [slljz session health observe.added](changelog.d-slljz-session-health-observe.added) (`changelog.d/slljz-session-health-observe.added.md`)
 - [stale prefix pull hint.fixed](changelog.d-stale-prefix-pull-hint.fixed) (`changelog.d/stale-prefix-pull-hint.fixed.md`)
 - [statusline refresh lock atomic.fixed](changelog.d-statusline-refresh-lock-atomic.fixed) (`changelog.d/statusline-refresh-lock-atomic.fixed.md`)
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
