@@ -127,6 +127,7 @@
 - [session agent identity.added](changelog.d-session-agent-identity.added) (`changelog.d/session-agent-identity.added.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
+- [session slice stop.fixed](changelog.d-session-slice-stop.fixed) (`changelog.d/session-slice-stop.fixed.md`)
 - [session slot linkage.fixed](changelog.d-session-slot-linkage.fixed) (`changelog.d/session-slot-linkage.fixed.md`)
 - [session split attach.added](changelog.d-session-split-attach.added) (`changelog.d/session-split-attach.added.md`)
 - [session split pane survives.fixed](changelog.d-session-split-pane-survives.fixed) (`changelog.d/session-split-pane-survives.fixed.md`)
