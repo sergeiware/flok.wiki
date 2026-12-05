@@ -66,6 +66,7 @@
 - [dolt ensure bounded.fixed](changelog.d-dolt-ensure-bounded.fixed) (`changelog.d/dolt-ensure-bounded.fixed.md`)
 - [emit fallback configured zone.fixed](changelog.d-emit-fallback-configured-zone.fixed) (`changelog.d/emit-fallback-configured-zone.fixed.md`)
 - [envrc approval every start.fixed](changelog.d-envrc-approval-every-start.fixed) (`changelog.d/envrc-approval-every-start.fixed.md`)
+- [event bus seam.added](changelog.d-event-bus-seam.added) (`changelog.d/event-bus-seam.added.md`)
 - [exit record run state.fixed](changelog.d-exit-record-run-state.fixed) (`changelog.d/exit-record-run-state.fixed.md`)
 - [gemini spend.removed](changelog.d-gemini-spend.removed) (`changelog.d/gemini-spend.removed.md`)
 - [go38s inbox watch descendant.fixed](changelog.d-go38s-inbox-watch-descendant.fixed) (`changelog.d/go38s-inbox-watch-descendant.fixed.md`)
