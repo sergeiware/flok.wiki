@@ -52,6 +52,7 @@
 - [copier update mergify queue pr.fixed](changelog.d-copier-update-mergify-queue-pr.fixed) (`changelog.d/copier-update-mergify-queue-pr.fixed.md`)
 - [copier update mirror lock.fixed](changelog.d-copier-update-mirror-lock.fixed) (`changelog.d/copier-update-mirror-lock.fixed.md`)
 - [copier update pr branch cleanup.fixed](changelog.d-copier-update-pr-branch-cleanup.fixed) (`changelog.d/copier-update-pr-branch-cleanup.fixed.md`)
+- [copier update pr push diagnostics.fixed](changelog.d-copier-update-pr-push-diagnostics.fixed) (`changelog.d/copier-update-pr-push-diagnostics.fixed.md`)
 - [copier update pr route.added](changelog.d-copier-update-pr-route.added) (`changelog.d/copier-update-pr-route.added.md`)
 - [copier update root project only.fixed](changelog.d-copier-update-root-project-only.fixed) (`changelog.d/copier-update-root-project-only.fixed.md`)
 - [copier update skips archived repos.added](changelog.d-copier-update-skips-archived-repos.added) (`changelog.d/copier-update-skips-archived-repos.added.md`)

@@ -1,0 +1,5 @@
+- `ai copier-update` no longer loses the reason a template-update branch push is refused. The error and the alert now carry the last 20 lines of the push hooks' output with credentials removed, instead of only the exit code. The push gets its own timeout, 15 minutes by default and `pr_push_timeout_seconds` under `[copier]` in `config.toml` (read when the push runs), so a pre-push test gate is no longer cut off at two minutes. A project with a `uv.lock` has its environment synced with `uv sync --frozen` in the update worktree before the push, and a failing sync is reported as its own cause rather than as a push failure.
+
+---
+
+Source: [`changelog.d/copier-update-pr-push-diagnostics.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/copier-update-pr-push-diagnostics.fixed.md). Generated from the repository; edits made here are overwritten.
