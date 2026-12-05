@@ -64,6 +64,7 @@
 - [gemini spend.removed](changelog.d-gemini-spend.removed) (`changelog.d/gemini-spend.removed.md`)
 - [guard pytest circusd leaks.fixed](changelog.d-guard-pytest-circusd-leaks.fixed) (`changelog.d/guard-pytest-circusd-leaks.fixed.md`)
 - [harden pytest process leak sweep.fixed](changelog.d-harden-pytest-process-leak-sweep.fixed) (`changelog.d/harden-pytest-process-leak-sweep.fixed.md`)
+- [health pressure skip.added](changelog.d-health-pressure-skip.added) (`changelog.d/health-pressure-skip.added.md`)
 - [launch extensions.added](changelog.d-launch-extensions.added) (`changelog.d/launch-extensions.added.md`)
 - [launch reason not inherited.fixed](changelog.d-launch-reason-not-inherited.fixed) (`changelog.d/launch-reason-not-inherited.fixed.md`)
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
