@@ -144,6 +144,7 @@
 - [statusline refresh lock atomic.fixed](changelog.d-statusline-refresh-lock-atomic.fixed) (`changelog.d/statusline-refresh-lock-atomic.fixed.md`)
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
 - [stop press ends restart window.fixed](changelog.d-stop-press-ends-restart-window.fixed) (`changelog.d/stop-press-ends-restart-window.fixed.md`)
+- [supervisor signal at agent exit.fixed](changelog.d-supervisor-signal-at-agent-exit.fixed) (`changelog.d/supervisor-signal-at-agent-exit.fixed.md`)
 - [supervisor status regression.fixed](changelog.d-supervisor-status-regression.fixed) (`changelog.d/supervisor-status-regression.fixed.md`)
 - [sync names fetch retry.fixed](changelog.d-sync-names-fetch-retry.fixed) (`changelog.d/sync-names-fetch-retry.fixed.md`)
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
