@@ -168,6 +168,7 @@
 - [windows psmux native tmux.fixed](changelog.d-windows-psmux-native-tmux.fixed) (`changelog.d/windows-psmux-native-tmux.fixed.md`)
 - [windows remote ssh transport.fixed](changelog.d-windows-remote-ssh-transport.fixed) (`changelog.d/windows-remote-ssh-transport.fixed.md`)
 - [windows resume session id.fixed](changelog.d-windows-resume-session-id.fixed) (`changelog.d/windows-resume-session-id.fixed.md`)
+- [windows safe state replace.fixed](changelog.d-windows-safe-state-replace.fixed) (`changelog.d/windows-safe-state-replace.fixed.md`)
 - [windows toasts.changed](changelog.d-windows-toasts.changed) (`changelog.d/windows-toasts.changed.md`)
 - [windows worktree long paths.fixed](changelog.d-windows-worktree-long-paths.fixed) (`changelog.d/windows-worktree-long-paths.fixed.md`)
 - [worktree published branch sync.fixed](changelog.d-worktree-published-branch-sync.fixed) (`changelog.d/worktree-published-branch-sync.fixed.md`)
