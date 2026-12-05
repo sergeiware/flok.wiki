@@ -1,0 +1,5 @@
+- An edit to a suite-wide guard fixture in the root conftest, or to a name it reaches, now selects the tests declared for it under `[[conftest_guards]]` in `config/test-selection.toml` instead of failing the plan as global impact. An undeclared hook, autouse fixture or import-time statement still fails closed. The desktop-escape toast guard is the first declared row.
+
+---
+
+Source: [`changelog.d/select-tests-conftest-guards.changed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/select-tests-conftest-guards.changed.md). Generated from the repository; edits made here are overwritten.

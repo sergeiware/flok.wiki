@@ -113,6 +113,7 @@
 - [select plan module skip xdist.fixed](changelog.d-select-plan-module-skip-xdist.fixed) (`changelog.d/select-plan-module-skip-xdist.fixed.md`)
 - [select plan pytest plugin.added](changelog.d-select-plan-pytest-plugin.added) (`changelog.d/select-plan-pytest-plugin.added.md`)
 - [select tests conftest edits.changed](changelog.d-select-tests-conftest-edits.changed) (`changelog.d/select-tests-conftest-edits.changed.md`)
+- [select tests conftest guards.changed](changelog.d-select-tests-conftest-guards.changed) (`changelog.d/select-tests-conftest-guards.changed.md`)
 - [select tests conftest reach.changed](changelog.d-select-tests-conftest-reach.changed) (`changelog.d/select-tests-conftest-reach.changed.md`)
 - [select tests lock pyproject.changed](changelog.d-select-tests-lock-pyproject.changed) (`changelog.d/select-tests-lock-pyproject.changed.md`)
 - [select tests lock tool rows.changed](changelog.d-select-tests-lock-tool-rows.changed) (`changelog.d/select-tests-lock-tool-rows.changed.md`)
