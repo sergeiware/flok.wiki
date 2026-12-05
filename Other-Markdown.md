@@ -46,6 +46,7 @@
 - [codex notification publisher.added](changelog.d-codex-notification-publisher.added) (`changelog.d/codex-notification-publisher.added.md`)
 - [codex pane binding.added](changelog.d-codex-pane-binding.added) (`changelog.d/codex-pane-binding.added.md`)
 - [codex recovery relaunch help.fixed](changelog.d-codex-recovery-relaunch-help.fixed) (`changelog.d/codex-recovery-relaunch-help.fixed.md`)
+- [codex session adoption.added](changelog.d-codex-session-adoption.added) (`changelog.d/codex-session-adoption.added.md`)
 - [codex session name resume.fixed](changelog.d-codex-session-name-resume.fixed) (`changelog.d/codex-session-name-resume.fixed.md`)
 - [codex slot control bridge.added](changelog.d-codex-slot-control-bridge.added) (`changelog.d/codex-slot-control-bridge.added.md`)
 - [codex slot start fresh.fixed](changelog.d-codex-slot-start-fresh.fixed) (`changelog.d/codex-slot-start-fresh.fixed.md`)
