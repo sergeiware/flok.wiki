@@ -10,6 +10,7 @@
 - [lean config](CLAUDE) (`CLAUDE.md`)
 - [Legacy session context](GEMINI) (`GEMINI.md`)
 - [Assets](assets-README) (`assets/README.md`)
+- [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [agent startup diagnostics.fixed](changelog.d-agent-startup-diagnostics.fixed) (`changelog.d/agent-startup-diagnostics.fixed.md`)
 - [agy adopted resume registration.fixed](changelog.d-agy-adopted-resume-registration.fixed) (`changelog.d/agy-adopted-resume-registration.fixed.md`)
 - [agy attach live pane label.fixed](changelog.d-agy-attach-live-pane-label.fixed) (`changelog.d/agy-attach-live-pane-label.fixed.md`)

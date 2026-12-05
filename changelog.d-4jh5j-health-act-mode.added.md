@@ -1,0 +1,5 @@
+- `restart_session.health.mode = "act"` recycles a session whose metric proposes it and whose guarded check refuses nothing, through the same restart path as `-X`. Before the signal it checks `canary_sessions`, `health_cooldown_seconds`, the no-benefit window and a host-wide pacing ledger (`max_concurrent`, `min_gap_seconds`, `max_per_hour`), then reads host memory pressure again. Each attempt appends a `health.log` line with `action` and `reason`. The default stays `observe`.
+
+---
+
+Source: [`changelog.d/4jh5j-health-act-mode.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/4jh5j-health-act-mode.added.md). Generated from the repository; edits made here are overwritten.
