@@ -42,5 +42,6 @@
 - [Every output line carries a log type tag, enforced by design](docs-plans-tagged-output-enforcement-plan) (`docs/plans/tagged-output-enforcement-plan.md`)
 - [Test Quality Audit and Coverage Recovery — Implementation Plan](docs-plans-test-quality-coverage-plan) (`docs/plans/test-quality-coverage-plan.md`)
 - [Resilient SSH Tunnels via autossh](docs-plans-tunnel-plan) (`docs/plans/tunnel-plan.md`)
+- [Windows toasts with deep links, a local event bus in place of NATS, and Windows-safe session state](docs-plans-windows-notifications-and-local-event-bus-plan) (`docs/plans/windows-notifications-and-local-event-bus-plan.md`)
 - [Windows Out-of-Box Support — Implementation Plan](docs-plans-windows-support-plan) (`docs/plans/windows-support-plan.md`)
 - [ai ws — Workspace-wide git pull/rebase for all repos and worktrees](docs-plans-workspace-sync-plan) (`docs/plans/workspace-sync-plan.md`)

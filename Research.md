@@ -22,3 +22,4 @@
 - [Atomic tmux Session Fencing](docs-research-tmux-atomic-session-fencing) (`docs/research/tmux-atomic-session-fencing.md`)
 - [VS Code integrated-terminal tab naming under tmux](docs-research-vscode-integrated-terminal-tab-naming) (`docs/research/vscode-integrated-terminal-tab-naming.md`)
 - [Windows CI matrix test failures -- root cause and fix scoping](docs-research-windows-ci-matrix-test-failures) (`docs/research/windows-ci-matrix-test-failures.md`)
+- [Windows notifications with deep links, a NATS substitute on Windows, and Windows-safe session state](docs-research-windows-notifications-and-event-bus) (`docs/research/windows-notifications-and-event-bus.md`)

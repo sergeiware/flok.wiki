@@ -17,6 +17,10 @@ Only move to `archive/` if the plan is **superseded by a newer plan**, the **fea
 - External research informing the plan -> use `research/` instead
 - Rough unstructured ideas -> use `brainstorming/` instead
 
+## Windows plans
+- [Windows out-of-box support](docs-plans-windows-support-plan): paths, locking, process checks and CI on Windows (complete)
+- [Windows toasts with deep links, a local event bus in place of NATS, and Windows-safe session state](docs-plans-windows-notifications-and-local-event-bus-plan): draft; research in [windows-notifications-and-event-bus.md](docs-research-windows-notifications-and-event-bus)
+
 ---
 
 Source: [`docs/plans/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/README.md). Generated from the repository; edits made here are overwritten.

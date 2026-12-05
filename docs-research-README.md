@@ -14,6 +14,10 @@ External investigation with citations and sources.
 - Learning notes without external citations -> use `learn/` instead
 - Tradeoff analyses from discussions -> use `analysis/` instead
 
+## Windows research
+- [Windows CI matrix test failures](docs-research-windows-ci-matrix-test-failures): root cause and fix scoping
+- [Windows notifications, a NATS substitute on Windows, and Windows-safe session state](docs-research-windows-notifications-and-event-bus): toast libraries with deep links and event-bus options compared; plan in [windows-notifications-and-local-event-bus-plan.md](docs-plans-windows-notifications-and-local-event-bus-plan)
+
 ---
 
 Source: [`docs/research/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/README.md). Generated from the repository; edits made here are overwritten.
