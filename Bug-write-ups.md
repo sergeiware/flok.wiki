@@ -78,6 +78,7 @@
 - [pyproject.toml is committed as CRLF and every `ai update` re-dirties it](docs-bugs-pyproject-crlf-round-trip) (`docs/bugs/pyproject-crlf-round-trip.md`)
 - [A local full-suite run lost its live pytest base temp dir partway through](docs-bugs-pytest-basetemp-lost-mid-run) (`docs/bugs/pytest-basetemp-lost-mid-run.md`)
 - [Per-Test pytest Memory Guard Opt-Out](docs-bugs-pytest-memory-guard-unconstrained-memory) (`docs/bugs/pytest-memory-guard-unconstrained-memory.md`)
+- [A test's fresh tmp_path already held another test's files on a macOS CI worker](docs-bugs-pytest-tmp-path-reused-after-delete) (`docs/bugs/pytest-tmp-path-reused-after-delete.md`)
 - [The remote recovery-shell test could exercise automatic restart](docs-bugs-recovery-shell-test-clock) (`docs/bugs/recovery-shell-test-clock.md`)
 - [Name-registry tests error at setup on a host where one dolt push takes over 60 s](docs-bugs-registry-fixture-budgets-slow-host) (`docs/bugs/registry-fixture-budgets-slow-host.md`)
 - [Relaunch repeatedly holds on ambiguous background copies](docs-bugs-relaunch-background-copy-hold-loop) (`docs/bugs/relaunch-background-copy-hold-loop.md`)
