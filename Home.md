@@ -33,7 +33,7 @@ Run multiple AI coding sessions in parallel, each isolated in its own git worktr
 | **Git worktree isolation** | Each session gets its own worktree — parallel work without branch conflicts |
 | **Remote sessions** | `ai c -R -m <alias>` — run sessions on a configured remote server via mosh or SSH; `ai ssh [alias]` opens a matching shell |
 | **Cross-machine sync** | `ai sync push/pull` — sync Claude Code memory, conversations, and task lists between machines |
-| **Fleet messaging** | NATS-based heartbeats, events, and sync notifications |
+| **Fleet messaging** | Heartbeats, events, and sync notifications over NATS, or over a local SQLite event bus on Windows |
 | **Stale-session reaper** | `ai c` keeps an independent, heartbeat-corroborated watcher running in observe mode; set `mode = "reap"` explicitly to enable reaping |
 | **Session recovery** | `ai audit-sessions`, `ai adopt-session`, and `ai migrate-transcript` find, adopt, and move resumable Claude Code sessions safely |
 | **CC token tracking** | `ai cc-usage push/status` — scan CC session JSONL and push per-call token events to a usage-tracking backend |
