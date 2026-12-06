@@ -53,6 +53,9 @@ See [CONTRIBUTING.md](Contributing) for development setup, testing, and contribu
 
 [MIT](License) -- AI CLI Utils Contributors
 
+The vendored Claude registration digest and its fixture are distributed under
+[Apache-2.0](https://github.com/sergeiwallace/ai-cli-utils/blob/main/LICENSE-Apache-2.0). See [the upstream notice](https://github.com/sergeiwallace/ai-cli-utils/blob/main/NOTICE.upstream).
+
 ---
 
 Source: [`README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.

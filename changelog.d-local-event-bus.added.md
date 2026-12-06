@@ -1,0 +1,5 @@
+- `[messaging] backend = "local"` (the `auto` default on Windows) is a host-local event bus in one SQLite file under the state directory, with no server to run. Durable consumers resume where they stopped and receive each event at least once, plain subscribers receive only new events, subjects match NATS wildcards, and a key-value table stands in for the NATS key-value bucket. Subscribers wake on a file change, with `[messaging.local] poll_seconds` as the backstop, and publishing prunes events older than `retention_days` or beyond `max_events`. A network (UNC) path for the bus is refused.
+
+---
+
+Source: [`changelog.d/local-event-bus.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/local-event-bus.added.md). Generated from the repository; edits made here are overwritten.
