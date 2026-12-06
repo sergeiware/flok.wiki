@@ -74,6 +74,7 @@ after changing a command's help, never edit it by hand.
 | [`ai notifications`](CLI-Reference#ai-notifications) | Notification delivery and history |
 | [`ai notifications list`](CLI-Reference#ai-notifications-list) | List configured notification channels |
 | [`ai notifications log`](CLI-Reference#ai-notifications-log) | Show notification history |
+| [`ai notifications send`](CLI-Reference#ai-notifications-send) | Send a notification through the configured channels |
 | [`ai p`](CLI-Reference#ai-p) | Launch a Pi session |
 | [`ai probe-transcripts`](CLI-Reference#ai-probe-transcripts) | Session names: prove each installed client's transcript probe answers present, absent and unknown |
 | [`ai ps`](CLI-Reference#ai-ps) | Process hygiene — show/kill stale ai-cli processes. |
