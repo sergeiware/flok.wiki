@@ -19,6 +19,7 @@
 - [Circus-Managed signal-watch](docs-plans-circus-signal-watch-plan) (`docs/plans/circus-signal-watch-plan.md`)
 - [Claude Usage Quota Sync — hw-scheduling Integration Plan](docs-plans-claude-quota-sync-hw-scheduling) (`docs/plans/claude-quota-sync-hw-scheduling.md`)
 - [Cross-Session Signaling — Implementation Plan](docs-plans-cross-session-signaling-plan) (`docs/plans/cross-session-signaling-plan.md`)
+- [ai delete-session: remove every artifact of one session and free its name](docs-plans-delete-session-plan) (`docs/plans/delete-session-plan.md`)
 - [Terminal Demo Video — Implementation Plan](docs-plans-demo-video-plan) (`docs/plans/demo-video-plan.md`)
 - [Going Public — Repository Automation & Hardening Plan](docs-plans-going-public-plan) (`docs/plans/going-public-plan.md`)
 - [Handoff Reliability Testing](docs-plans-handoff-reliability-testing) (`docs/plans/handoff-reliability-testing.md`)
