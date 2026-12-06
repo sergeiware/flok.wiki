@@ -24,6 +24,7 @@
 - [Claude Code launch fails when stdin is reopened through /dev/tty](docs-bugs-ai-cli-if5u-kqueue-dev-tty-einval) (`docs/bugs/ai-cli-if5u-kqueue-dev-tty-einval.md`)
 - [ai cdp start never opens the CDP port on Linux when the launching process lacks a display environment](docs-bugs-ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env) (`docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md`)
 - [Pull requests wait on hosted macOS and Windows jobs when the account's concurrency cap fills](docs-bugs-ai-cli-kreio-hosted-ci-queue-demand) (`docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md`)
+- [A pane resized very narrow, or a failed clock read, ended a tmux session under its client](docs-bugs-ai-cli-lb8hs-narrow-pane-ends-session) (`docs/bugs/ai-cli-lb8hs-narrow-pane-ends-session.md`)
 - [A session with auto-restart on ends instead of restarting after the agent exits cleanly](docs-bugs-ai-cli-nz40-clean-exit-does-not-auto-restart) (`docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md`)
 - [retire-session could not remove a session home whose worktree creation was interrupted](docs-bugs-ai-cli-ojlp9-retire-session-interrupted-home) (`docs/bugs/ai-cli-ojlp9-retire-session-interrupted-home.md`)
 - [Reattaching to a live session rewrites its worktree's git state](docs-bugs-ai-cli-reattach-live-session-worktree-sync) (`docs/bugs/ai-cli-reattach-live-session-worktree-sync.md`)
