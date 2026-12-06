@@ -136,6 +136,7 @@
 - [select tests os scoped scanners.changed](changelog.d-select-tests-os-scoped-scanners.changed) (`changelog.d/select-tests-os-scoped-scanners.changed.md`)
 - [select tests queue diagnostics span.fixed](changelog.d-select-tests-queue-diagnostics-span.fixed) (`changelog.d/select-tests-queue-diagnostics-span.fixed.md`)
 - [select tests session end hooks.changed](changelog.d-select-tests-session-end-hooks.changed) (`changelog.d/select-tests-session-end-hooks.changed.md`)
+- [selected tests pre push stage.changed](changelog.d-selected-tests-pre-push-stage.changed) (`changelog.d/selected-tests-pre-push-stage.changed.md`)
 - [selected tests pre push.added](changelog.d-selected-tests-pre-push.added) (`changelog.d/selected-tests-pre-push.added.md`)
 - [selection miss report.added](changelog.d-selection-miss-report.added) (`changelog.d/selection-miss-report.added.md`)
 - [selective ci workflows.changed](changelog.d-selective-ci-workflows.changed) (`changelog.d/selective-ci-workflows.changed.md`)
