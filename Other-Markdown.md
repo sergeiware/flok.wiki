@@ -76,6 +76,7 @@
 - [harden pytest process leak sweep.fixed](changelog.d-harden-pytest-process-leak-sweep.fixed) (`changelog.d/harden-pytest-process-leak-sweep.fixed.md`)
 - [health pressure skip.added](changelog.d-health-pressure-skip.added) (`changelog.d/health-pressure-skip.added.md`)
 - [host id never hostname.fixed](changelog.d-host-id-never-hostname.fixed) (`changelog.d/host-id-never-hostname.fixed.md`)
+- [launch beads only migration part.fixed](changelog.d-launch-beads-only-migration-part.fixed) (`changelog.d/launch-beads-only-migration-part.fixed.md`)
 - [launch extensions.added](changelog.d-launch-extensions.added) (`changelog.d/launch-extensions.added.md`)
 - [launch reason not inherited.fixed](changelog.d-launch-reason-not-inherited.fixed) (`changelog.d/launch-reason-not-inherited.fixed.md`)
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
