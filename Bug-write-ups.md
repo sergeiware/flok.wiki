@@ -32,6 +32,7 @@
 - [\[AI-CLI-u86j\] A managed session cannot be stopped, so a migration cannot finish](docs-bugs-ai-cli-u86j-managed-session-cannot-be-stopped) (`docs/bugs/ai-cli-u86j-managed-session-cannot-be-stopped.md`)
 - [Parallel tests misidentify shared temporary Git marker](docs-bugs-ai-cli-un13-parallel-tests-shared-temporary-git-marker) (`docs/bugs/ai-cli-un13-parallel-tests-shared-temporary-git-marker.md`)
 - [Windows test suite unusable — pytest 0o700 protected DACL blocks git, and MAX_PATH overflows the slugified project dir](docs-bugs-ai-cli-windows-test-suite-failures-nvqt) (`docs/bugs/ai-cli-windows-test-suite-failures-nvqt.md`)
+- [A quick agent exit is restarted where every program start is slow, because the run clock counts the supervisor's own helpers](docs-bugs-ai-cli-x6soy-quick-exit-clock-counts-helper-starts) (`docs/bugs/ai-cli-x6soy-quick-exit-clock-counts-helper-starts.md`)
 - [AI-CLI-xg2o: Windows worktree symlink privilege error](docs-bugs-ai-cli-xg2o-windows-worktree-symlink-privilege) (`docs/bugs/ai-cli-xg2o-windows-worktree-symlink-privilege.md`)
 - [Ctrl+Z suspends an `ai c` session and no key typed into the pane resumes it](docs-bugs-ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back) (`docs/bugs/ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back.md`)
 - [A positional reattach refuses a session this machine recorded under a former host id](docs-bugs-ai-cli-zqda6-reattach-refuses-row-under-former-host-id) (`docs/bugs/ai-cli-zqda6-reattach-refuses-row-under-former-host-id.md`)

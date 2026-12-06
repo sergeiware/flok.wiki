@@ -184,4 +184,5 @@
 - [worktree published branch sync.fixed](changelog.d-worktree-published-branch-sync.fixed) (`changelog.d/worktree-published-branch-sync.fixed.md`)
 - [worktree pull failure context.fixed](changelog.d-worktree-pull-failure-context.fixed) (`changelog.d/worktree-pull-failure-context.fixed.md`)
 - [worktree sync diagnostics.fixed](changelog.d-worktree-sync-diagnostics.fixed) (`changelog.d/worktree-sync-diagnostics.fixed.md`)
+- [x6soy quick exit clock after fork.fixed](changelog.d-x6soy-quick-exit-clock-after-fork.fixed) (`changelog.d/x6soy-quick-exit-clock-after-fork.fixed.md`)
 - [Source Icon Logos](src-ai_cli-data-icons-README) (`src/ai_cli/data/icons/README.md`)
