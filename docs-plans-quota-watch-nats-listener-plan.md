@@ -6,15 +6,13 @@ status: superseded
 source: claude-sonnet-4-6
 ---
 
-> **Superseded 2026-11-16 (AI-CLI-pyaz):** the `/usage` scrape this plan built is retired. Quota now comes from Claude Code's native statusline `rate_limits`, published by `ai quota publish`; see [claude-usage-telemetry.md](docs-designs-claude-usage-telemetry) and [cc-statusline.md](docs-designs-cc-statusline). This plan is kept as history.
+> **Superseded 2026-11-16:** the `/usage` scrape this plan built is retired. Quota now comes from Claude Code's native statusline `rate_limits`, published by `ai quota publish`; see [claude-usage-telemetry.md](docs-designs-claude-usage-telemetry) and [cc-statusline.md](docs-designs-cc-statusline). This plan is kept as history.
 
 # quota_watch NATS Listener — Implementation Plan
 
 **Status:** SUPERSEDED 2026-11-16 (was: IMPLEMENTED)
 
 **Created:** 2026-04-29
-
-**Task:** `[AI-CLI-57]`
 
 **Design:** `docs/designs/claude-usage-telemetry.md`
 
