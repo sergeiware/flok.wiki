@@ -52,6 +52,7 @@
 - [Enrolled and recovered sessions default to relaunch never](docs-bugs-enrolled-sessions-default-to-relaunch-never) (`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`)
 - [AI-CLI-127: Fable statusline meter silently relabeled missing data](docs-bugs-fable-statusline-unavailable) (`docs/bugs/fable-statusline-unavailable.md`)
 - [\[BUG-007\] Seven LLM-merge tests skipped on every machine and in CI — the module they need was never a declared dependency](docs-bugs-genai-tests-skipped-everywhere) (`docs/bugs/genai-tests-skipped-everywhere.md`)
+- [A timed-out name-registry git call leaves git's children running](docs-bugs-git-timeout-leaves-children-running) (`docs/bugs/git-timeout-leaves-children-running.md`)
 - [Bare `uv` subprocess call crashes on Windows — shutil.which() result discarded, CreateProcess cannot resolve bare names](docs-bugs-historical-task-ai-cli-bare-uv-popen-windows-crash) (`docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md`)
 - [`ai ls` and `ai attach` crash on Windows — bare tmux calls, tmux unavailable on Windows](docs-bugs-historical-task-tmux-bare-call-windows-unsupported) (`docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md`)
 - [\[AI-CLI-maze, AI-CLI-mmgm4, AI-CLI-zzmbn\] Session-exit tests fail on a loaded host, and a stop press can wait out the restart window](docs-bugs-interrupt-shell-load-timing) (`docs/bugs/interrupt-shell-load-timing.md`)
