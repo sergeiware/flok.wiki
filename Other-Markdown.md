@@ -167,6 +167,7 @@
 - [unmanaged session adoption.added](changelog.d-unmanaged-session-adoption.added) (`changelog.d/unmanaged-session-adoption.added.md`)
 - [windows agent pathext.fixed](changelog.d-windows-agent-pathext.fixed) (`changelog.d/windows-agent-pathext.fixed.md`)
 - [windows attach script lock.fixed](changelog.d-windows-attach-script-lock.fixed) (`changelog.d/windows-attach-script-lock.fixed.md`)
+- [windows bus defaults.changed](changelog.d-windows-bus-defaults.changed) (`changelog.d/windows-bus-defaults.changed.md`)
 - [windows compact advisory.fixed](changelog.d-windows-compact-advisory.fixed) (`changelog.d/windows-compact-advisory.fixed.md`)
 - [windows ctrl c leaves restart loop.fixed](changelog.d-windows-ctrl-c-leaves-restart-loop.fixed) (`changelog.d/windows-ctrl-c-leaves-restart-loop.fixed.md`)
 - [windows direnv agent path.fixed](changelog.d-windows-direnv-agent-path.fixed) (`changelog.d/windows-direnv-agent-path.fixed.md`)
