@@ -83,6 +83,7 @@
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
 - [launch reinstall scope.fixed](changelog.d-launch-reinstall-scope.fixed) (`changelog.d/launch-reinstall-scope.fixed.md`)
 - [launch retry policy.added](changelog.d-launch-retry-policy.added) (`changelog.d/launch-retry-policy.added.md`)
+- [live codex sessions.added](changelog.d-live-codex-sessions.added) (`changelog.d/live-codex-sessions.added.md`)
 - [local event bus.added](changelog.d-local-event-bus.added) (`changelog.d/local-event-bus.added.md`)
 - [macos terminal test group.fixed](changelog.d-macos-terminal-test-group.fixed) (`changelog.d/macos-terminal-test-group.fixed.md`)
 - [macos two shards.changed](changelog.d-macos-two-shards.changed) (`changelog.d/macos-two-shards.changed.md`)

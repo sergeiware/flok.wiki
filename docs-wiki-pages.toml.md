@@ -35,7 +35,7 @@ sections = ["Quick Start"]
 [[page]]
 name = "Usage"
 source = "README.md"
-sections = ["Usage"]
+sections = ["Usage", "Python API"]
 
 [[page]]
 name = "Configuration"

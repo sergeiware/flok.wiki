@@ -1548,6 +1548,14 @@ outside the renderer (`click.style`, a Rich import, an ANSI escape literal). The
 same test fails any output call that passes no operation, or one outside the shipped
 vocabulary.
 
+## Python API
+
+`from ai_cli import live_codex_sessions` provides a read-only census of live interactive
+Codex sessions with a launcher pane binding and a matching local registry record. Each
+row has a `thread_id` and a `registry_record_id`, both strings. Dead or ambiguous sessions
+are omitted. An empty list means the census found no matches. `None` means a required
+source was unavailable.
+
 ---
 
 Source: [`README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
