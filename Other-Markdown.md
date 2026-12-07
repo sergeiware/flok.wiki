@@ -105,6 +105,7 @@
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
 - [per session scope.fixed](changelog.d-per-session-scope.fixed) (`changelog.d/per-session-scope.fixed.md`)
 - [process leak guard followup.fixed](changelog.d-process-leak-guard-followup.fixed) (`changelog.d/process-leak-guard-followup.fixed.md`)
+- [project alias symlinks.fixed](changelog.d-project-alias-symlinks.fixed) (`changelog.d/project-alias-symlinks.fixed.md`)
 - [promotion int baseline.fixed](changelog.d-promotion-int-baseline.fixed) (`changelog.d/promotion-int-baseline.fixed.md`)
 - [prompt closed stdin.fixed](changelog.d-prompt-closed-stdin.fixed) (`changelog.d/prompt-closed-stdin.fixed.md`)
 - [psutil argv systemerror.fixed](changelog.d-psutil-argv-systemerror.fixed) (`changelog.d/psutil-argv-systemerror.fixed.md`)
