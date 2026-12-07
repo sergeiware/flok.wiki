@@ -41,13 +41,11 @@ enabled = true                 # git worktree isolation per session
 [machine]
 # marker_file = "/etc/myenv/machine"  # host-id file, read when AI_HOST is unset
 
-[chief_of_staff]               # see "Chief-of-staff session"; required by `ai cos`
+[firstmate]               # see "Firstmate session"; required by `ai c -F`
 # project = "myenv"
 # session_name = "chief"
 # instance_key_prefix = "example-chief"
-# homes_dir = "myenv/chief-of-staff"
-# command_aliases = ["mychief"]
-# flag_aliases = ["mychief"]
+# homes_dir = "myenv/firstmate"
 
 [worktree_upstream]
 # Integration branch for session worktrees, keyed by repository directory name.
