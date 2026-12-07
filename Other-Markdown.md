@@ -155,6 +155,7 @@
 - [selector docstring only conftest edit.fixed](changelog.d-selector-docstring-only-conftest-edit.fixed) (`changelog.d/selector-docstring-only-conftest-edit.fixed.md`)
 - [session agent identity.added](changelog.d-session-agent-identity.added) (`changelog.d/session-agent-identity.added.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
+- [session list canonical.fixed](changelog.d-session-list-canonical.fixed) (`changelog.d/session-list-canonical.fixed.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session slice stop.fixed](changelog.d-session-slice-stop.fixed) (`changelog.d/session-slice-stop.fixed.md`)
 - [session slot linkage.fixed](changelog.d-session-slot-linkage.fixed) (`changelog.d/session-slot-linkage.fixed.md`)
