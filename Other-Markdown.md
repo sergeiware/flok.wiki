@@ -30,6 +30,7 @@
 - [agy session adoption.added](changelog.d-agy-session-adoption.added) (`changelog.d/agy-session-adoption.added.md`)
 - [agy slot control bridge.added](changelog.d-agy-slot-control-bridge.added) (`changelog.d/agy-slot-control-bridge.added.md`)
 - [agy stopped no worktree resume.fixed](changelog.d-agy-stopped-no-worktree-resume.fixed) (`changelog.d/agy-stopped-no-worktree-resume.fixed.md`)
+- [agy unconfined default.changed](changelog.d-agy-unconfined-default.changed) (`changelog.d/agy-unconfined-default.changed.md`)
 - [agy unmanaged adoption.added](changelog.d-agy-unmanaged-adoption.added) (`changelog.d/agy-unmanaged-adoption.added.md`)
 - [alias lookup cleanup.fixed](changelog.d-alias-lookup-cleanup.fixed) (`changelog.d/alias-lookup-cleanup.fixed.md`)
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
