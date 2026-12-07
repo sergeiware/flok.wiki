@@ -1,0 +1,5 @@
+- `ai sessions census` prints the live interactive Codex sessions as a JSON array of `{thread_id, registry_record_id}` rows (an empty array for none, `null` when a source cannot be read), so tools outside the launcher environment can read the census.
+
+---
+
+Source: [`changelog.d/sessions-census-command.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/sessions-census-command.added.md). Generated from the repository; edits made here are overwritten.
