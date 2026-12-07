@@ -56,6 +56,7 @@
 - [codex slot control bridge.added](changelog.d-codex-slot-control-bridge.added) (`changelog.d/codex-slot-control-bridge.added.md`)
 - [codex slot start fresh.fixed](changelog.d-codex-slot-start-fresh.fixed) (`changelog.d/codex-slot-start-fresh.fixed.md`)
 - [codex version independent launch.fixed](changelog.d-codex-version-independent-launch.fixed) (`changelog.d/codex-version-independent-launch.fixed.md`)
+- [commit identity guard.added](changelog.d-commit-identity-guard.added) (`changelog.d/commit-identity-guard.added.md`)
 - [copier recovery registry store.fixed](changelog.d-copier-recovery-registry-store.fixed) (`changelog.d/copier-recovery-registry-store.fixed.md`)
 - [copier update canonical mirrors.fixed](changelog.d-copier-update-canonical-mirrors.fixed) (`changelog.d/copier-update-canonical-mirrors.fixed.md`)
 - [copier update e2e install.fixed](changelog.d-copier-update-e2e-install.fixed) (`changelog.d/copier-update-e2e-install.fixed.md`)
