@@ -102,6 +102,7 @@ section of the [CLI reference](CLI-Reference).
 | [`ai copier-update`](CLI-Reference#ai-copier-update) | Propagate project-template changes to downstream projects |
 | [`ai cos`](CLI-Reference#ai-cos) | Attach to, resume or launch this machine's chief-of-staff Claude Code session, here or with -R on a remote machine (`ai c --chief`). |
 | [`ai cx`](CLI-Reference#ai-cx) | Launch a Codex session. |
+| [`ai delete-session`](CLI-Reference#ai-delete-session) | Delete every artifact of a session and free its name: stop it, retire its worktree, delete its merged branches, archive then remove its transcript, and release its name. |
 | [`ai deploy`](CLI-Reference#ai-deploy) | Alias for update (historical) |
 | [`ai doctor`](CLI-Reference#ai-doctor) | Check the native binaries ai-cli-utils needs, installing what it can |
 | [`ai exit-session`](CLI-Reference#ai-exit-session) | Persist a final exit and stop the exact recorded session processes. |

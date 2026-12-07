@@ -1,0 +1,5 @@
+- Session names are now freed with no manual `ai release-name`: `ai retire-session` ends with this host's reconcile for the retired title and prints whether the name was released or why it is held, and each `ai c` launch starts a background `ai reconcile-names` at most once an hour (its output in `<state>/name-reconcile-launch.log`). The launch never waits for it, and a failure to start it is logged, never raised.
+
+---
+
+Source: [`changelog.d/name-reconcile-triggers.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/name-reconcile-triggers.added.md). Generated from the repository; edits made here are overwritten.
