@@ -161,6 +161,7 @@
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session slice stop.fixed](changelog.d-session-slice-stop.fixed) (`changelog.d/session-slice-stop.fixed.md`)
 - [session slot linkage.fixed](changelog.d-session-slot-linkage.fixed) (`changelog.d/session-slot-linkage.fixed.md`)
+- [session snapshots and probes.fixed](changelog.d-session-snapshots-and-probes.fixed) (`changelog.d/session-snapshots-and-probes.fixed.md`)
 - [session split attach.added](changelog.d-session-split-attach.added) (`changelog.d/session-split-attach.added.md`)
 - [session split pane survives.fixed](changelog.d-session-split-pane-survives.fixed) (`changelog.d/session-split-pane-survives.fixed.md`)
 - [session worktree private venv.fixed](changelog.d-session-worktree-private-venv.fixed) (`changelog.d/session-worktree-private-venv.fixed.md`)
