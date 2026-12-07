@@ -24,6 +24,7 @@
 - [goal/riders/: amendment riders for reusable `/goal` templates](docs-prompts-goal-riders-README) (`docs/prompts/goal/riders/README.md`)
 - [Roadmap](docs-roadmap-README) (`docs/roadmap/README.md`)
 - [ai-cli-utils Roadmap](docs-roadmap-archive-master-roadmap.DO-NOT-EDIT) (`docs/roadmap/archive/master-roadmap.DO-NOT-EDIT.md`)
+- [Session restart settings](docs-session-restart) (`docs/session-restart.md`)
 - [Test](docs-test-README) (`docs/test/README.md`)
 - [UAT — iTerm2 Tab Title and Color System Redesign](docs-test-uat-iterm2-title-color-redesign) (`docs/test/uat-iterm2-title-color-redesign.md`)
 - [UAT — \[Feature Name\]](docs-test-uat-template) (`docs/test/uat-template.md`)
