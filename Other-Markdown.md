@@ -110,6 +110,7 @@
 - [notifications send command.added](changelog.d-notifications-send-command.added) (`changelog.d/notifications-send-command.added.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
 - [per session scope.fixed](changelog.d-per-session-scope.fixed) (`changelog.d/per-session-scope.fixed.md`)
+- [pi unmanaged adoption.added](changelog.d-pi-unmanaged-adoption.added) (`changelog.d/pi-unmanaged-adoption.added.md`)
 - [process leak guard followup.fixed](changelog.d-process-leak-guard-followup.fixed) (`changelog.d/process-leak-guard-followup.fixed.md`)
 - [project alias symlinks.fixed](changelog.d-project-alias-symlinks.fixed) (`changelog.d/project-alias-symlinks.fixed.md`)
 - [promotion int baseline.fixed](changelog.d-promotion-int-baseline.fixed) (`changelog.d/promotion-int-baseline.fixed.md`)
