@@ -87,6 +87,7 @@
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
 - [launch reinstall scope.fixed](changelog.d-launch-reinstall-scope.fixed) (`changelog.d/launch-reinstall-scope.fixed.md`)
 - [launch retry policy.added](changelog.d-launch-retry-policy.added) (`changelog.d/launch-retry-policy.added.md`)
+- [ledger saved on growing transcript.fixed](changelog.d-ledger-saved-on-growing-transcript.fixed) (`changelog.d/ledger-saved-on-growing-transcript.fixed.md`)
 - [live codex sessions.added](changelog.d-live-codex-sessions.added) (`changelog.d/live-codex-sessions.added.md`)
 - [local event bus.added](changelog.d-local-event-bus.added) (`changelog.d/local-event-bus.added.md`)
 - [machine profile session aliases.fixed](changelog.d-machine-profile-session-aliases.fixed) (`changelog.d/machine-profile-session-aliases.fixed.md`)
