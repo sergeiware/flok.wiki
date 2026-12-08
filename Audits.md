@@ -13,3 +13,4 @@
 - [single-source-cli-docs audit](docs-audits-single-source-cli-docs-implementation-audit) (`docs/audits/single-source-cli-docs-implementation-audit.md`)
 - [Stale-Session Reaper Design Doc — Audit](docs-audits-stale-session-reaper-audit) (`docs/audits/stale-session-reaper-audit.md`)
 - [Stale-Session Reaper Phase 1 Implementation Audit](docs-audits-stale-session-reaper-implementation-audit) (`docs/audits/stale-session-reaper-implementation-audit.md`)
+- [Test suite value audit](docs-audits-test-suite-value-audit) (`docs/audits/test-suite-value-audit.md`)
