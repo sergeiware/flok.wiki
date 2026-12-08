@@ -128,6 +128,7 @@
 - [quota native publish.changed](changelog.d-quota-native-publish.changed) (`changelog.d/quota-native-publish.changed.md`)
 - [quota scrape ack.removed](changelog.d-quota-scrape-ack.removed) (`changelog.d/quota-scrape-ack.removed.md`)
 - [quota statusline shared reading first render.fixed](changelog.d-quota-statusline-shared-reading-first-render.fixed) (`changelog.d/quota-statusline-shared-reading-first-render.fixed.md`)
+- [reconnect ladder reexec.added](changelog.d-reconnect-ladder-reexec.added) (`changelog.d/reconnect-ladder-reexec.added.md`)
 - [recovery shell test clock.fixed](changelog.d-recovery-shell-test-clock.fixed) (`changelog.d/recovery-shell-test-clock.fixed.md`)
 - [refused name prompt.added](changelog.d-refused-name-prompt.added) (`changelog.d/refused-name-prompt.added.md`)
 - [registry fetch retry.fixed](changelog.d-registry-fetch-retry.fixed) (`changelog.d/registry-fetch-retry.fixed.md`)
