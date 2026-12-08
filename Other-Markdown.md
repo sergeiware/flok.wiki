@@ -112,6 +112,7 @@
 - [notification url deep links.added](changelog.d-notification-url-deep-links.added) (`changelog.d/notification-url-deep-links.added.md`)
 - [notifications send command.added](changelog.d-notifications-send-command.added) (`changelog.d/notifications-send-command.added.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
+- [o0ks6 agy statusline parity.added](changelog.d-o0ks6-agy-statusline-parity.added) (`changelog.d/o0ks6-agy-statusline-parity.added.md`)
 - [per session scope.fixed](changelog.d-per-session-scope.fixed) (`changelog.d/per-session-scope.fixed.md`)
 - [pi unmanaged adoption.added](changelog.d-pi-unmanaged-adoption.added) (`changelog.d/pi-unmanaged-adoption.added.md`)
 - [pr task link gate.added](changelog.d-pr-task-link-gate.added) (`changelog.d/pr-task-link-gate.added.md`)
