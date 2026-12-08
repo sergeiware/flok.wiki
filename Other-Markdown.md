@@ -129,6 +129,7 @@
 - [quota scrape ack.removed](changelog.d-quota-scrape-ack.removed) (`changelog.d/quota-scrape-ack.removed.md`)
 - [quota statusline shared reading first render.fixed](changelog.d-quota-statusline-shared-reading-first-render.fixed) (`changelog.d/quota-statusline-shared-reading-first-render.fixed.md`)
 - [recovery shell test clock.fixed](changelog.d-recovery-shell-test-clock.fixed) (`changelog.d/recovery-shell-test-clock.fixed.md`)
+- [refused name prompt.added](changelog.d-refused-name-prompt.added) (`changelog.d/refused-name-prompt.added.md`)
 - [registry fetch retry.fixed](changelog.d-registry-fetch-retry.fixed) (`changelog.d/registry-fetch-retry.fixed.md`)
 - [remote allocation retry.fixed](changelog.d-remote-allocation-retry.fixed) (`changelog.d/remote-allocation-retry.fixed.md`)
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
