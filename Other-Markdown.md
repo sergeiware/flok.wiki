@@ -17,6 +17,7 @@
 - [agy adopted resume registration.fixed](changelog.d-agy-adopted-resume-registration.fixed) (`changelog.d/agy-adopted-resume-registration.fixed.md`)
 - [agy attach live pane label.fixed](changelog.d-agy-attach-live-pane-label.fixed) (`changelog.d/agy-attach-live-pane-label.fixed.md`)
 - [agy client cleanup.removed](changelog.d-agy-client-cleanup.removed) (`changelog.d/agy-client-cleanup.removed.md`)
+- [agy env allowlist.changed](changelog.d-agy-env-allowlist.changed) (`changelog.d/agy-env-allowlist.changed.md`)
 - [agy fenced marker respawn.fixed](changelog.d-agy-fenced-marker-respawn.fixed) (`changelog.d/agy-fenced-marker-respawn.fixed.md`)
 - [agy launcher.changed](changelog.d-agy-launcher.changed) (`changelog.d/agy-launcher.changed.md`)
 - [agy no worktree flag and nul guard.fixed](changelog.d-agy-no-worktree-flag-and-nul-guard.fixed) (`changelog.d/agy-no-worktree-flag-and-nul-guard.fixed.md`)
