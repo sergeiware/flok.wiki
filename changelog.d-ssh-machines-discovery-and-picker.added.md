@@ -1,0 +1,7 @@
+- Auto-discover concrete SSH `Host` entries (including `Include` directives, multi-name host blocks, and first-match-wins option inheritance) as remote machine aliases alongside explicit `[remote.machines]` entries and per-machine `aliases`, with explicit configuration taking precedence and alias conflicts reported rather than silently resolved.
+- Add `ai list-machines` (with `-j`/`--json`) to print configured and SSH-discovered machines grouped with their aliases, host, user, port, source, reachability, and conflicts; reuse the same grouped format in unknown-machine errors and record both the canonical machine name and typed alias on the launch host line.
+- Offer an interactive machine picker with close-match typo suggestions when an unknown `-m`/`--remote-machine` or `ai ssh` alias is passed on an interactive terminal, continuing the same launch after selection while keeping non-interactive runs non-prompting with the grouped list error.
+
+---
+
+Source: [`changelog.d/ssh-machines-discovery-and-picker.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/ssh-machines-discovery-and-picker.added.md). Generated from the repository; edits made here are overwritten.

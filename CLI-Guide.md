@@ -117,6 +117,7 @@ section of the [CLI reference](CLI-Reference).
 | [`ai layout profiles`](CLI-Reference#ai-layout-profiles) | Regenerate a layout's iTerm2 Dynamic Profiles without relaunching it |
 | [`ai layout validate`](CLI-Reference#ai-layout-validate) | Check a layout file against the layout schema without applying it |
 | [`ai list-capabilities`](CLI-Reference#ai-list-capabilities) | Print the optional behaviours this launcher has enabled, one per line |
+| [`ai list-machines`](CLI-Reference#ai-list-machines) | List configured and SSH-discovered remote machines grouped with their aliases |
 | [`ai list-migrations`](CLI-Reference#ai-list-migrations) | Session names: list every recorded rename with its state |
 | [`ai list-name-candidates`](CLI-Reference#ai-list-name-candidates) | Session names: count the free names per length and the letter tiers the picker would use |
 | [`ai list-names`](CLI-Reference#ai-list-names) | Session names: list every held name with its title, host, client, kind and general status |
