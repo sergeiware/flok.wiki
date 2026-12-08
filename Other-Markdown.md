@@ -166,6 +166,7 @@
 - [session agent identity.added](changelog.d-session-agent-identity.added) (`changelog.d/session-agent-identity.added.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session list canonical.fixed](changelog.d-session-list-canonical.fixed) (`changelog.d/session-list-canonical.fixed.md`)
+- [session model launch.added](changelog.d-session-model-launch.added) (`changelog.d/session-model-launch.added.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session restart settings.added](changelog.d-session-restart-settings.added) (`changelog.d/session-restart-settings.added.md`)
 - [session slice stop.fixed](changelog.d-session-slice-stop.fixed) (`changelog.d/session-slice-stop.fixed.md`)
