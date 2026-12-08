@@ -1,0 +1,5 @@
+- Start Claude Code, Antigravity (`agy`), and Codex sessions fully unlocked by default (`--dangerously-skip-permissions` / `--mode auto` / `--dangerously-bypass-approvals-and-sandbox`), configurable per machine profile via `[machine] permission_mode`, `[<engine>] permission_mode`, `[<engine>.hosts.<host_id>]`, and `[agy]` option tables, and overridable per launch with `-s`/`--sandbox`, `-U`/`--unlocked`, and `ai g` option flags (`-I`/`--skip-permissions`, `-M`/`--agent-mode`, `-C`/`--remote-control`, `-E`/`--effort`, `-L`/`--model`).
+
+---
+
+Source: [`changelog.d/unlocked-launch-defaults.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/unlocked-launch-defaults.added.md). Generated from the repository; edits made here are overwritten.

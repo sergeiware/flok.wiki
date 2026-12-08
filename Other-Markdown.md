@@ -197,6 +197,7 @@
 - [tmux exact pane target.fixed](changelog.d-tmux-exact-pane-target.fixed) (`changelog.d/tmux-exact-pane-target.fixed.md`)
 - [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
 - [transport stderr in launch log.fixed](changelog.d-transport-stderr-in-launch-log.fixed) (`changelog.d/transport-stderr-in-launch-log.fixed.md`)
+- [unlocked launch defaults.added](changelog.d-unlocked-launch-defaults.added) (`changelog.d/unlocked-launch-defaults.added.md`)
 - [unmanaged session adoption.added](changelog.d-unmanaged-session-adoption.added) (`changelog.d/unmanaged-session-adoption.added.md`)
 - [unrecognized ai host.fixed](changelog.d-unrecognized-ai-host.fixed) (`changelog.d/unrecognized-ai-host.fixed.md`)
 - [windows agent pathext.fixed](changelog.d-windows-agent-pathext.fixed) (`changelog.d/windows-agent-pathext.fixed.md`)
