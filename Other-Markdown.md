@@ -128,6 +128,7 @@
 - [promotion int baseline.fixed](changelog.d-promotion-int-baseline.fixed) (`changelog.d/promotion-int-baseline.fixed.md`)
 - [prompt closed stdin.fixed](changelog.d-prompt-closed-stdin.fixed) (`changelog.d/prompt-closed-stdin.fixed.md`)
 - [psutil argv systemerror.fixed](changelog.d-psutil-argv-systemerror.fixed) (`changelog.d/psutil-argv-systemerror.fixed.md`)
+- [public docs environment names.fixed](changelog.d-public-docs-environment-names.fixed) (`changelog.d/public-docs-environment-names.fixed.md`)
 - [pufbh session health observer cost.changed](changelog.d-pufbh-session-health-observer-cost.changed) (`changelog.d/pufbh-session-health-observer-cost.changed.md`)
 - [quick exit clock after terminal reset.fixed](changelog.d-quick-exit-clock-after-terminal-reset.fixed) (`changelog.d/quick-exit-clock-after-terminal-reset.fixed.md`)
 - [quiet clean agent exit.fixed](changelog.d-quiet-clean-agent-exit.fixed) (`changelog.d/quiet-clean-agent-exit.fixed.md`)
