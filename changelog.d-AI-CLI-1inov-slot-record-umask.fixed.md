@@ -1,0 +1,5 @@
+- Antigravity slot records (`*.agy.json`) and the rolled-back copy of an Antigravity or Codex record are now written owner-only (0600) whatever the umask, so a group-writable umask such as 0002 no longer leaves them group-writable.
+
+---
+
+Source: [`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md). Generated from the repository; edits made here are overwritten.
