@@ -39,6 +39,7 @@
 - [ai host source.fixed](changelog.d-ai-host-source.fixed) (`changelog.d/ai-host-source.fixed.md`)
 - [alias lookup cleanup.fixed](changelog.d-alias-lookup-cleanup.fixed) (`changelog.d/alias-lookup-cleanup.fixed.md`)
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
+- [bfgug remote control requirement config.added](changelog.d-bfgug-remote-control-requirement-config.added) (`changelog.d/bfgug-remote-control-requirement-config.added.md`)
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [census no pane bindings.fixed](changelog.d-census-no-pane-bindings.fixed) (`changelog.d/census-no-pane-bindings.fixed.md`)
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
