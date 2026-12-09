@@ -144,6 +144,7 @@
 - [remote allocation retry.fixed](changelog.d-remote-allocation-retry.fixed) (`changelog.d/remote-allocation-retry.fixed.md`)
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
 - [remote dial regression.fixed](changelog.d-remote-dial-regression.fixed) (`changelog.d/remote-dial-regression.fixed.md`)
+- [remote home take over.fixed](changelog.d-remote-home-take-over.fixed) (`changelog.d/remote-home-take-over.fixed.md`)
 - [remote launch prefix conflicts.fixed](changelog.d-remote-launch-prefix-conflicts.fixed) (`changelog.d/remote-launch-prefix-conflicts.fixed.md`)
 - [reserved session names.added](changelog.d-reserved-session-names.added) (`changelog.d/reserved-session-names.added.md`)
 - [resolve name.added](changelog.d-resolve-name.added) (`changelog.d/resolve-name.added.md`)
