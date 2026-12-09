@@ -95,6 +95,7 @@
 - [launch beads only migration part.fixed](changelog.d-launch-beads-only-migration-part.fixed) (`changelog.d/launch-beads-only-migration-part.fixed.md`)
 - [launch extensions.added](changelog.d-launch-extensions.added) (`changelog.d/launch-extensions.added.md`)
 - [launch install version check.fixed](changelog.d-launch-install-version-check.fixed) (`changelog.d/launch-install-version-check.fixed.md`)
+- [launch log caller.added](changelog.d-launch-log-caller.added) (`changelog.d/launch-log-caller.added.md`)
 - [launch reason not inherited.fixed](changelog.d-launch-reason-not-inherited.fixed) (`changelog.d/launch-reason-not-inherited.fixed.md`)
 - [launch reason rename.changed](changelog.d-launch-reason-rename.changed) (`changelog.d/launch-reason-rename.changed.md`)
 - [launch reinstall scope.fixed](changelog.d-launch-reinstall-scope.fixed) (`changelog.d/launch-reinstall-scope.fixed.md`)
