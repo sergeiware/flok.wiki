@@ -115,6 +115,7 @@
 - [A test run inside a managed session leaks its supervisor generation into fixture supervisors](docs-bugs-test-runner-supervisor-env-leak) (`docs/bugs/test-runner-supervisor-env-leak.md`)
 - [Session custom title and tmux name divergence investigation](docs-bugs-tmux-session-name-divergence) (`docs/bugs/tmux-session-name-divergence.md`)
 - [\[BUG-008\] Every `ai update` and auto-update prints hardlink-fallback warning when cache and tool dirs are on different filesystems](docs-bugs-uv-hardlink-fallback-warning) (`docs/bugs/uv-hardlink-fallback-warning.md`)
+- [The whole-tree test-selection plan reached its CPU bound on the CI runner](docs-bugs-whole-tree-plan-cpu-bound) (`docs/bugs/whole-tree-plan-cpu-bound.md`)
 - [On Windows, Ctrl+C cannot leave the ai c restart loop](docs-bugs-windows-ctrl-c-cannot-leave-restart-loop) (`docs/bugs/windows-ctrl-c-cannot-leave-restart-loop.md`)
 - [Windows: self-update destroys its own uv tool environment, then reports success-with-a-warning](docs-bugs-windows-self-update-destroys-tool-env) (`docs/bugs/windows-self-update-destroys-tool-env.md`)
 - [Windows: ai c hard-exits when tmux is absent instead of falling back to bare mode](docs-bugs-windows-tmux-bare-fallback) (`docs/bugs/windows-tmux-bare-fallback.md`)
