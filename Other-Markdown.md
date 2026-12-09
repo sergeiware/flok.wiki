@@ -188,6 +188,7 @@
 - [skip auto update env.added](changelog.d-skip-auto-update-env.added) (`changelog.d/skip-auto-update-env.added.md`)
 - [slljz session health observe.added](changelog.d-slljz-session-health-observe.added) (`changelog.d/slljz-session-health-observe.added.md`)
 - [ssh machines discovery and picker.added](changelog.d-ssh-machines-discovery-and-picker.added) (`changelog.d/ssh-machines-discovery-and-picker.added.md`)
+- [ssh reconnect network wait.fixed](changelog.d-ssh-reconnect-network-wait.fixed) (`changelog.d/ssh-reconnect-network-wait.fixed.md`)
 - [stale prefix pull hint.fixed](changelog.d-stale-prefix-pull-hint.fixed) (`changelog.d/stale-prefix-pull-hint.fixed.md`)
 - [stale worktree binding repair.added](changelog.d-stale-worktree-binding-repair.added) (`changelog.d/stale-worktree-binding-repair.added.md`)
 - [statusline quota record setting.fixed](changelog.d-statusline-quota-record-setting.fixed) (`changelog.d/statusline-quota-record-setting.fixed.md`)
