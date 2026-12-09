@@ -115,6 +115,7 @@
 - [name reconcile triggers.added](changelog.d-name-reconcile-triggers.added) (`changelog.d/name-reconcile-triggers.added.md`)
 - [narrow pane ends session.fixed](changelog.d-narrow-pane-ends-session.fixed) (`changelog.d/narrow-pane-ends-session.fixed.md`)
 - [no countdown when restarts off.fixed](changelog.d-no-countdown-when-restarts-off.fixed) (`changelog.d/no-countdown-when-restarts-off.fixed.md`)
+- [notification command.added](changelog.d-notification-command.added) (`changelog.d/notification-command.added.md`)
 - [notification url deep links.added](changelog.d-notification-url-deep-links.added) (`changelog.d/notification-url-deep-links.added.md`)
 - [notifications send command.added](changelog.d-notifications-send-command.added) (`changelog.d/notifications-send-command.added.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)

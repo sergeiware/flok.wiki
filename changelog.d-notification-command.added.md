@@ -1,0 +1,5 @@
+- `[notifications] command` names a program that posts desktop notifications instead of the native macOS or Linux banner. It receives the title and body as its last two arguments, and `{feature}` in any element becomes the caller's feature class (`ai notifications send -f/--feature`, `build` for sync conflicts). A configured command that is not installed posts nothing and is reported as a failure. The sync conflict banner now goes through the same path.
+
+---
+
+Source: [`changelog.d/notification-command.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/notification-command.added.md). Generated from the repository; edits made here are overwritten.
