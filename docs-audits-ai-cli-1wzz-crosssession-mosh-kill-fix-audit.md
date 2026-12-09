@@ -3255,7 +3255,6 @@ assertion, and is recorded here for human review.
 - [x] Closure Determination recorded above, attributed, with full evidence
 - [ ] The maintainer reviewed and approved sign-off -- **pending, this is a session-level
       determination, not a human ratification**
-```
 
 ---
 
