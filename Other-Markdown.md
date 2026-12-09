@@ -137,6 +137,7 @@
 - [recovery shell test clock.fixed](changelog.d-recovery-shell-test-clock.fixed) (`changelog.d/recovery-shell-test-clock.fixed.md`)
 - [refused name prompt.added](changelog.d-refused-name-prompt.added) (`changelog.d/refused-name-prompt.added.md`)
 - [registry fetch retry.fixed](changelog.d-registry-fetch-retry.fixed) (`changelog.d/registry-fetch-retry.fixed.md`)
+- [relaunch liveness all sockets.fixed](changelog.d-relaunch-liveness-all-sockets.fixed) (`changelog.d/relaunch-liveness-all-sockets.fixed.md`)
 - [remote allocation retry.fixed](changelog.d-remote-allocation-retry.fixed) (`changelog.d/remote-allocation-retry.fixed.md`)
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
 - [remote dial regression.fixed](changelog.d-remote-dial-regression.fixed) (`changelog.d/remote-dial-regression.fixed.md`)
