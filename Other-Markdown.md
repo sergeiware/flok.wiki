@@ -213,6 +213,7 @@
 - [unlocked launch defaults.added](changelog.d-unlocked-launch-defaults.added) (`changelog.d/unlocked-launch-defaults.added.md`)
 - [unmanaged session adoption.added](changelog.d-unmanaged-session-adoption.added) (`changelog.d/unmanaged-session-adoption.added.md`)
 - [unrecognized ai host.fixed](changelog.d-unrecognized-ai-host.fixed) (`changelog.d/unrecognized-ai-host.fixed.md`)
+- [untrack public docket.fixed](changelog.d-untrack-public-docket.fixed) (`changelog.d/untrack-public-docket.fixed.md`)
 - [windows agent pathext.fixed](changelog.d-windows-agent-pathext.fixed) (`changelog.d/windows-agent-pathext.fixed.md`)
 - [windows attach script lock.fixed](changelog.d-windows-attach-script-lock.fixed) (`changelog.d/windows-attach-script-lock.fixed.md`)
 - [windows bus defaults.changed](changelog.d-windows-bus-defaults.changed) (`changelog.d/windows-bus-defaults.changed.md`)

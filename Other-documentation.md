@@ -14,7 +14,6 @@
 - [0010. Audit risk tier values are calibrated policy](docs-adr-template-0010-audit-risk-tiers-are-calibrated) (`docs/adr/template/0010-audit-risk-tiers-are-calibrated.md`)
 - [0011. `setup.sh` constraints](docs-adr-template-0011-setup-script-portability) (`docs/adr/template/0011-setup-script-portability.md`)
 - [Decision records for template-managed files](docs-adr-template-README) (`docs/adr/template/README.md`)
-- [Docket](docs-ai-cli-docket) (`docs/ai-cli-docket.md`)
 - [ai-cli-1-v2 (session 3577752a) post-divergence catch-up](docs-analysis-2026-08-30-ai-cli-1-v2-post-divergence-catchup) (`docs/analysis/2026-08-30-ai-cli-1-v2-post-divergence-catchup.md`)
 - [Analysis Documents](docs-analysis-README) (`docs/analysis/README.md`)
 - [Codex managed skill recovery prerequisites](docs-analysis-codex-managed-skills) (`docs/analysis/codex-managed-skills.md`)
