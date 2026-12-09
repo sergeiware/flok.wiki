@@ -91,6 +91,7 @@
 - [host id unknown to registry.fixed](changelog.d-host-id-unknown-to-registry.fixed) (`changelog.d/host-id-unknown-to-registry.fixed.md`)
 - [host without alias title.fixed](changelog.d-host-without-alias-title.fixed) (`changelog.d/host-without-alias-title.fixed.md`)
 - [hygiene guard narrow private names.fixed](changelog.d-hygiene-guard-narrow-private-names.fixed) (`changelog.d/hygiene-guard-narrow-private-names.fixed.md`)
+- [iterm2 option key esc plus.added](changelog.d-iterm2-option-key-esc-plus.added) (`changelog.d/iterm2-option-key-esc-plus.added.md`)
 - [launch beads only migration part.fixed](changelog.d-launch-beads-only-migration-part.fixed) (`changelog.d/launch-beads-only-migration-part.fixed.md`)
 - [launch extensions.added](changelog.d-launch-extensions.added) (`changelog.d/launch-extensions.added.md`)
 - [launch install version check.fixed](changelog.d-launch-install-version-check.fixed) (`changelog.d/launch-install-version-check.fixed.md`)
