@@ -10,6 +10,7 @@
 - [lean config](CLAUDE) (`CLAUDE.md`)
 - [Legacy session context](GEMINI) (`GEMINI.md`)
 - [Assets](assets-README) (`assets/README.md`)
+- [38woc planned reset bound colour.fixed](changelog.d-38woc-planned-reset-bound-colour.fixed) (`changelog.d/38woc-planned-reset-bound-colour.fixed.md`)
 - [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
 - [4jh5j process start ledger.fixed](changelog.d-4jh5j-process-start-ledger.fixed) (`changelog.d/4jh5j-process-start-ledger.fixed.md`)
