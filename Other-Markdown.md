@@ -187,6 +187,7 @@
 - [slljz session health observe.added](changelog.d-slljz-session-health-observe.added) (`changelog.d/slljz-session-health-observe.added.md`)
 - [ssh machines discovery and picker.added](changelog.d-ssh-machines-discovery-and-picker.added) (`changelog.d/ssh-machines-discovery-and-picker.added.md`)
 - [stale prefix pull hint.fixed](changelog.d-stale-prefix-pull-hint.fixed) (`changelog.d/stale-prefix-pull-hint.fixed.md`)
+- [stale worktree binding repair.added](changelog.d-stale-worktree-binding-repair.added) (`changelog.d/stale-worktree-binding-repair.added.md`)
 - [statusline quota record setting.fixed](changelog.d-statusline-quota-record-setting.fixed) (`changelog.d/statusline-quota-record-setting.fixed.md`)
 - [statusline refresh lock atomic.fixed](changelog.d-statusline-refresh-lock-atomic.fixed) (`changelog.d/statusline-refresh-lock-atomic.fixed.md`)
 - [statusline tmux binary.fixed](changelog.d-statusline-tmux-binary.fixed) (`changelog.d/statusline-tmux-binary.fixed.md`)
