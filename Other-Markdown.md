@@ -65,6 +65,7 @@
 - [copier recovery registry store.fixed](changelog.d-copier-recovery-registry-store.fixed) (`changelog.d/copier-recovery-registry-store.fixed.md`)
 - [copier update canonical mirrors.fixed](changelog.d-copier-update-canonical-mirrors.fixed) (`changelog.d/copier-update-canonical-mirrors.fixed.md`)
 - [copier update e2e install.fixed](changelog.d-copier-update-e2e-install.fixed) (`changelog.d/copier-update-e2e-install.fixed.md`)
+- [copier update github archives.fixed](changelog.d-copier-update-github-archives.fixed) (`changelog.d/copier-update-github-archives.fixed.md`)
 - [copier update mergify queue pr.fixed](changelog.d-copier-update-mergify-queue-pr.fixed) (`changelog.d/copier-update-mergify-queue-pr.fixed.md`)
 - [copier update mirror lock.fixed](changelog.d-copier-update-mirror-lock.fixed) (`changelog.d/copier-update-mirror-lock.fixed.md`)
 - [copier update pr branch cleanup.fixed](changelog.d-copier-update-pr-branch-cleanup.fixed) (`changelog.d/copier-update-pr-branch-cleanup.fixed.md`)
