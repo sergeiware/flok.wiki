@@ -152,6 +152,7 @@
 - [remote dial regression.fixed](changelog.d-remote-dial-regression.fixed) (`changelog.d/remote-dial-regression.fixed.md`)
 - [remote home take over.fixed](changelog.d-remote-home-take-over.fixed) (`changelog.d/remote-home-take-over.fixed.md`)
 - [remote launch prefix conflicts.fixed](changelog.d-remote-launch-prefix-conflicts.fixed) (`changelog.d/remote-launch-prefix-conflicts.fixed.md`)
+- [renovate lock refresh off.changed](changelog.d-renovate-lock-refresh-off.changed) (`changelog.d/renovate-lock-refresh-off.changed.md`)
 - [reserved session names.added](changelog.d-reserved-session-names.added) (`changelog.d/reserved-session-names.added.md`)
 - [resolve name.added](changelog.d-resolve-name.added) (`changelog.d/resolve-name.added.md`)
 - [restart failed replacement fails fast.fixed](changelog.d-restart-failed-replacement-fails-fast.fixed) (`changelog.d/restart-failed-replacement-fails-fast.fixed.md`)
