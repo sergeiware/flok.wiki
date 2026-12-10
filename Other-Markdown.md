@@ -142,6 +142,7 @@
 - [reconnect ladder reexec.added](changelog.d-reconnect-ladder-reexec.added) (`changelog.d/reconnect-ladder-reexec.added.md`)
 - [recovery shell test clock.fixed](changelog.d-recovery-shell-test-clock.fixed) (`changelog.d/recovery-shell-test-clock.fixed.md`)
 - [refused name prompt.added](changelog.d-refused-name-prompt.added) (`changelog.d/refused-name-prompt.added.md`)
+- [registry fetch local contention.fixed](changelog.d-registry-fetch-local-contention.fixed) (`changelog.d/registry-fetch-local-contention.fixed.md`)
 - [registry fetch retry.fixed](changelog.d-registry-fetch-retry.fixed) (`changelog.d/registry-fetch-retry.fixed.md`)
 - [relaunch liveness all sockets.fixed](changelog.d-relaunch-liveness-all-sockets.fixed) (`changelog.d/relaunch-liveness-all-sockets.fixed.md`)
 - [remote allocation retry.fixed](changelog.d-remote-allocation-retry.fixed) (`changelog.d/remote-allocation-retry.fixed.md`)
