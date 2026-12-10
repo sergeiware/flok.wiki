@@ -208,6 +208,7 @@
 - [supervisor signal at agent exit.fixed](changelog.d-supervisor-signal-at-agent-exit.fixed) (`changelog.d/supervisor-signal-at-agent-exit.fixed.md`)
 - [supervisor status regression.fixed](changelog.d-supervisor-status-regression.fixed) (`changelog.d/supervisor-status-regression.fixed.md`)
 - [sync names fetch retry.fixed](changelog.d-sync-names-fetch-retry.fixed) (`changelog.d/sync-names-fetch-retry.fixed.md`)
+- [sync silent failures warn.fixed](changelog.d-sync-silent-failures-warn.fixed) (`changelog.d/sync-silent-failures-warn.fixed.md`)
 - [sync watch orphan.fixed](changelog.d-sync-watch-orphan.fixed) (`changelog.d/sync-watch-orphan.fixed.md`)
 - [terminal launch hygiene.fixed](changelog.d-terminal-launch-hygiene.fixed) (`changelog.d/terminal-launch-hygiene.fixed.md`)
 - [test process tmux leak sweep.fixed](changelog.d-test-process-tmux-leak-sweep.fixed) (`changelog.d/test-process-tmux-leak-sweep.fixed.md`)
