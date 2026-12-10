@@ -185,6 +185,8 @@
 - [selection miss report.added](changelog.d-selection-miss-report.added) (`changelog.d/selection-miss-report.added.md`)
 - [selective ci workflows.changed](changelog.d-selective-ci-workflows.changed) (`changelog.d/selective-ci-workflows.changed.md`)
 - [selector docstring only conftest edit.fixed](changelog.d-selector-docstring-only-conftest-edit.fixed) (`changelog.d/selector-docstring-only-conftest-edit.fixed.md`)
+- [selector moved hub symbol.fixed](changelog.d-selector-moved-hub-symbol.fixed) (`changelog.d/selector-moved-hub-symbol.fixed.md`)
+- [self update module.changed](changelog.d-self-update-module.changed) (`changelog.d/self-update-module.changed.md`)
 - [session agent identity.added](changelog.d-session-agent-identity.added) (`changelog.d/session-agent-identity.added.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session list canonical.fixed](changelog.d-session-list-canonical.fixed) (`changelog.d/session-list-canonical.fixed.md`)
