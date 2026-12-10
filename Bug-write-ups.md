@@ -67,6 +67,7 @@
 - [Migrated session resumes under its old name](docs-bugs-migrate-session-agent-name-not-retitled) (`docs/bugs/migrate-session-agent-name-not-retitled.md`)
 - [Migrated session renamed back to its old name by its Claude Code job record](docs-bugs-migrate-session-job-record-restores-old-name) (`docs/bugs/migrate-session-job-record-restores-old-name.md`)
 - [A migration ends NOT converged when a peer files on the old name mid-run](docs-bugs-migrate-session-peer-filing-not-converged) (`docs/bugs/migrate-session-peer-filing-not-converged.md`)
+- [A writing migration plans the pair twice in a row before its first write](docs-bugs-migrate-session-plans-twice-before-writing) (`docs/bugs/migrate-session-plans-twice-before-writing.md`)
 - [A migration preview does not show what happens to the agent containers](docs-bugs-migrate-session-preview-skips-agent-containers) (`docs/bugs/migrate-session-preview-skips-agent-containers.md`)
 - [Session Migration Leaves Links Naming the Old Agents Directory](docs-bugs-migrate-session-stale-links) (`docs/bugs/migrate-session-stale-links.md`)
 - [Session Migration Leaves a Stored Venv's Back-Pointer Naming the Old Checkout](docs-bugs-migrate-session-venv-back-pointer-stale) (`docs/bugs/migrate-session-venv-back-pointer-stale.md`)
