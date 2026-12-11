@@ -121,6 +121,7 @@
 - [mergify test engine junit upload.added](changelog.d-mergify-test-engine-junit-upload.added) (`changelog.d/mergify-test-engine-junit-upload.added.md`)
 - [migrate finish merges disjoint project dirs.fixed](changelog.d-migrate-finish-merges-disjoint-project-dirs.fixed) (`changelog.d/migrate-finish-merges-disjoint-project-dirs.fixed.md`)
 - [migrate finish stale launch state.fixed](changelog.d-migrate-finish-stale-launch-state.fixed) (`changelog.d/migrate-finish-stale-launch-state.fixed.md`)
+- [migrate finish wrapper attestation.fixed](changelog.d-migrate-finish-wrapper-attestation.fixed) (`changelog.d/migrate-finish-wrapper-attestation.fixed.md`)
 - [migrate plan batched git.fixed](changelog.d-migrate-plan-batched-git.fixed) (`changelog.d/migrate-plan-batched-git.fixed.md`)
 - [migrate session keeps own name.fixed](changelog.d-migrate-session-keeps-own-name.fixed) (`changelog.d/migrate-session-keeps-own-name.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
