@@ -205,6 +205,7 @@
 - [session full exit.added](changelog.d-session-full-exit.added) (`changelog.d/session-full-exit.added.md`)
 - [session launch package.changed](changelog.d-session-launch-package.changed) (`changelog.d/session-launch-package.changed.md`)
 - [session list canonical.fixed](changelog.d-session-list-canonical.fixed) (`changelog.d/session-list-canonical.fixed.md`)
+- [session migrate cli module.changed](changelog.d-session-migrate-cli-module.changed) (`changelog.d/session-migrate-cli-module.changed.md`)
 - [session model launch.added](changelog.d-session-model-launch.added) (`changelog.d/session-model-launch.added.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
 - [session restart settings.added](changelog.d-session-restart-settings.added) (`changelog.d/session-restart-settings.added.md`)
