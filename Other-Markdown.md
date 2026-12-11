@@ -262,6 +262,7 @@
 - [windows safe state replace.fixed](changelog.d-windows-safe-state-replace.fixed) (`changelog.d/windows-safe-state-replace.fixed.md`)
 - [windows toasts.changed](changelog.d-windows-toasts.changed) (`changelog.d/windows-toasts.changed.md`)
 - [windows worktree long paths.fixed](changelog.d-windows-worktree-long-paths.fixed) (`changelog.d/windows-worktree-long-paths.fixed.md`)
+- [worktree move click.changed](changelog.d-worktree-move-click.changed) (`changelog.d/worktree-move-click.changed.md`)
 - [worktree published branch sync.fixed](changelog.d-worktree-published-branch-sync.fixed) (`changelog.d/worktree-published-branch-sync.fixed.md`)
 - [worktree pull failure context.fixed](changelog.d-worktree-pull-failure-context.fixed) (`changelog.d/worktree-pull-failure-context.fixed.md`)
 - [worktree sync diagnostics.fixed](changelog.d-worktree-sync-diagnostics.fixed) (`changelog.d/worktree-sync-diagnostics.fixed.md`)

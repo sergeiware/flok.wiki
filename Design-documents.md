@@ -7,6 +7,7 @@
 - [CC Statusline — Design Document](docs-designs-cc-statusline) (`docs/designs/cc-statusline.md`)
 - [CC Memory & History Sync Phase 2 — Bidirectional `ai sync` CLI](docs-designs-cc-sync-phase2) (`docs/designs/cc-sync-phase2.md`)
 - [Claude Usage Telemetry — Token Tracking and Quota Pacing](docs-designs-claude-usage-telemetry) (`docs/designs/claude-usage-telemetry.md`)
+- [Command-line framework for the ai CLI](docs-designs-cli-framework) (`docs/designs/cli-framework.md`)
 - [Codex notification publisher, launcher side](docs-designs-codex-notification-publisher) (`docs/designs/codex-notification-publisher.md`)
 - [Codex session naming and resume by name](docs-designs-codex-session-naming) (`docs/designs/codex-session-naming.md`)
 - [Cross-Session Handoff v2 — durable queue, CC-native delivery](docs-designs-cross-session-handoff) (`docs/designs/cross-session-handoff.md`)
