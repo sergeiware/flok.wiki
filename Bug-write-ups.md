@@ -74,6 +74,7 @@
 - [Session Migration Leaves a Stored Venv's Back-Pointer Naming the Old Checkout](docs-bugs-migrate-session-venv-back-pointer-stale) (`docs/bugs/migrate-session-venv-back-pointer-stale.md`)
 - [A launch can recreate an integer slot after migration](docs-bugs-migrated-index-reallocated) (`docs/bugs/migrated-index-reallocated.md`)
 - [Migration name previews bypass refusal checks](docs-bugs-migration-name-preview) (`docs/bugs/migration-name-preview.md`)
+- [Issue-store publication leaves session migration unfinished](docs-bugs-migration-store-publish) (`docs/bugs/migration-store-publish.md`)
 - [Migration targets bypass repository and host aliases](docs-bugs-migration-target-naming) (`docs/bugs/migration-target-naming.md`)
 - [Mosh hides a remote failure written outside the launch log](docs-bugs-mosh-stderr-before-launch-log) (`docs/bugs/mosh-stderr-before-launch-log.md`)
 - [A registry git failure said only 'failed:' when git died without stderr](docs-bugs-name-registry-git-failure-drops-exit-status) (`docs/bugs/name-registry-git-failure-drops-exit-status.md`)
