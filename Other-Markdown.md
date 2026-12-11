@@ -114,6 +114,7 @@
 - [ledger saved on growing transcript.fixed](changelog.d-ledger-saved-on-growing-transcript.fixed) (`changelog.d/ledger-saved-on-growing-transcript.fixed.md`)
 - [live codex sessions.added](changelog.d-live-codex-sessions.added) (`changelog.d/live-codex-sessions.added.md`)
 - [local event bus.added](changelog.d-local-event-bus.added) (`changelog.d/local-event-bus.added.md`)
+- [local host ssh fault wait.fixed](changelog.d-local-host-ssh-fault-wait.fixed) (`changelog.d/local-host-ssh-fault-wait.fixed.md`)
 - [machine profile session aliases.fixed](changelog.d-machine-profile-session-aliases.fixed) (`changelog.d/machine-profile-session-aliases.fixed.md`)
 - [macos terminal test group.fixed](changelog.d-macos-terminal-test-group.fixed) (`changelog.d/macos-terminal-test-group.fixed.md`)
 - [macos two shards.changed](changelog.d-macos-two-shards.changed) (`changelog.d/macos-two-shards.changed.md`)
