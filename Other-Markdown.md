@@ -201,6 +201,7 @@
 - [selector moved hub symbol.fixed](changelog.d-selector-moved-hub-symbol.fixed) (`changelog.d/selector-moved-hub-symbol.fixed.md`)
 - [self update module.changed](changelog.d-self-update-module.changed) (`changelog.d/self-update-module.changed.md`)
 - [session agent identity.added](changelog.d-session-agent-identity.added) (`changelog.d/session-agent-identity.added.md`)
+- [session cli module.changed](changelog.d-session-cli-module.changed) (`changelog.d/session-cli-module.changed.md`)
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session full exit.added](changelog.d-session-full-exit.added) (`changelog.d/session-full-exit.added.md`)
 - [session launch package.changed](changelog.d-session-launch-package.changed) (`changelog.d/session-launch-package.changed.md`)
