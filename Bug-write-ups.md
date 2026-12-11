@@ -64,6 +64,7 @@
 - [A pending migrate-session finish warns on every launch and never completes while NEW runs](docs-bugs-migrate-finish-blocked-by-live-new-session) (`docs/bugs/migrate-finish-blocked-by-live-new-session.md`)
 - [Launch-time migration refuses disjoint project directories](docs-bugs-migrate-finish-disjoint-project-directories) (`docs/bugs/migrate-finish-disjoint-project-directories.md`)
 - [migrate-session --finish fails when a poller marker exists under both names](docs-bugs-migrate-finish-notified-marker-under-both-names) (`docs/bugs/migrate-finish-notified-marker-under-both-names.md`)
+- [Session rename finish refuses stale launcher files](docs-bugs-migrate-finish-stale-launch-state) (`docs/bugs/migrate-finish-stale-launch-state.md`)
 - [migrate-session --finish stops when one hook refuses its preflight](docs-bugs-migrate-finish-stops-on-hook-refusal) (`docs/bugs/migrate-finish-stops-on-hook-refusal.md`)
 - [Migrated session resumes under its old name](docs-bugs-migrate-session-agent-name-not-retitled) (`docs/bugs/migrate-session-agent-name-not-retitled.md`)
 - [Migrated session renamed back to its old name by its Claude Code job record](docs-bugs-migrate-session-job-record-restores-old-name) (`docs/bugs/migrate-session-job-record-restores-old-name.md`)
