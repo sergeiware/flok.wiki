@@ -41,6 +41,7 @@
 - [alias lookup cleanup.fixed](changelog.d-alias-lookup-cleanup.fixed) (`changelog.d/alias-lookup-cleanup.fixed.md`)
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
 - [bfgug remote control requirement config.added](changelog.d-bfgug-remote-control-requirement-config.added) (`changelog.d/bfgug-remote-control-requirement-config.added.md`)
+- [bkdh doctor alias conflicts.added](changelog.d-bkdh-doctor-alias-conflicts.added) (`changelog.d/bkdh-doctor-alias-conflicts.added.md`)
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [cdp launch profile attestation.added](changelog.d-cdp-launch-profile-attestation.added) (`changelog.d/cdp-launch-profile-attestation.added.md`)
 - [census no pane bindings.fixed](changelog.d-census-no-pane-bindings.fixed) (`changelog.d/census-no-pane-bindings.fixed.md`)
