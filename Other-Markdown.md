@@ -97,6 +97,7 @@
 - [health pressure skip.added](changelog.d-health-pressure-skip.added) (`changelog.d/health-pressure-skip.added.md`)
 - [host id never hostname.fixed](changelog.d-host-id-never-hostname.fixed) (`changelog.d/host-id-never-hostname.fixed.md`)
 - [host id unknown to registry.fixed](changelog.d-host-id-unknown-to-registry.fixed) (`changelog.d/host-id-unknown-to-registry.fixed.md`)
+- [host launch fence.added](changelog.d-host-launch-fence.added) (`changelog.d/host-launch-fence.added.md`)
 - [host without alias title.fixed](changelog.d-host-without-alias-title.fixed) (`changelog.d/host-without-alias-title.fixed.md`)
 - [hygiene guard narrow private names.fixed](changelog.d-hygiene-guard-narrow-private-names.fixed) (`changelog.d/hygiene-guard-narrow-private-names.fixed.md`)
 - [internal fast path module.changed](changelog.d-internal-fast-path-module.changed) (`changelog.d/internal-fast-path-module.changed.md`)
