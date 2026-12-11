@@ -62,6 +62,7 @@
 - [ai c NEW re-plans a verified migration, sits silent for minutes, then refuses](docs-bugs-launch-guard-replans-verified-migration) (`docs/bugs/launch-guard-replans-verified-migration.md`)
 - [Legacy supervisors relaunch after interrupted generation acquisition](docs-bugs-legacy-supervisor-generation-recovery) (`docs/bugs/legacy-supervisor-generation-recovery.md`)
 - [A pending migrate-session finish warns on every launch and never completes while NEW runs](docs-bugs-migrate-finish-blocked-by-live-new-session) (`docs/bugs/migrate-finish-blocked-by-live-new-session.md`)
+- [Launch-time migration refuses disjoint project directories](docs-bugs-migrate-finish-disjoint-project-directories) (`docs/bugs/migrate-finish-disjoint-project-directories.md`)
 - [migrate-session --finish fails when a poller marker exists under both names](docs-bugs-migrate-finish-notified-marker-under-both-names) (`docs/bugs/migrate-finish-notified-marker-under-both-names.md`)
 - [migrate-session --finish stops when one hook refuses its preflight](docs-bugs-migrate-finish-stops-on-hook-refusal) (`docs/bugs/migrate-finish-stops-on-hook-refusal.md`)
 - [Migrated session resumes under its old name](docs-bugs-migrate-session-agent-name-not-retitled) (`docs/bugs/migrate-session-agent-name-not-retitled.md`)
