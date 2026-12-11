@@ -15,6 +15,7 @@
 - [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
 - [4jh5j process start ledger.fixed](changelog.d-4jh5j-process-start-ledger.fixed) (`changelog.d/4jh5j-process-start-ledger.fixed.md`)
+- [6koip restore timeout tree kill.fixed](changelog.d-6koip-restore-timeout-tree-kill.fixed) (`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`)
 - [AI CLI 1inov slot record umask.fixed](changelog.d-AI-CLI-1inov-slot-record-umask.fixed) (`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`)
 - [agent startup diagnostics.fixed](changelog.d-agent-startup-diagnostics.fixed) (`changelog.d/agent-startup-diagnostics.fixed.md`)
 - [agy adopted resume registration.fixed](changelog.d-agy-adopted-resume-registration.fixed) (`changelog.d/agy-adopted-resume-registration.fixed.md`)
