@@ -45,6 +45,7 @@
 - [bkdh doctor alias conflicts.added](changelog.d-bkdh-doctor-alias-conflicts.added) (`changelog.d/bkdh-doctor-alias-conflicts.added.md`)
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [cdp launch profile attestation.added](changelog.d-cdp-launch-profile-attestation.added) (`changelog.d/cdp-launch-profile-attestation.added.md`)
+- [cdp named profiles.added](changelog.d-cdp-named-profiles.added) (`changelog.d/cdp-named-profiles.added.md`)
 - [census no pane bindings.fixed](changelog.d-census-no-pane-bindings.fixed) (`changelog.d/census-no-pane-bindings.fixed.md`)
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
 - [chief resume advice.fixed](changelog.d-chief-resume-advice.fixed) (`changelog.d/chief-resume-advice.fixed.md`)
