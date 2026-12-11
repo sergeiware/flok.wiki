@@ -170,6 +170,7 @@
 - [restart stop window.added](changelog.d-restart-stop-window.added) (`changelog.d/restart-stop-window.added.md`)
 - [resume resolver no answer.fixed](changelog.d-resume-resolver-no-answer.fixed) (`changelog.d/resume-resolver-no-answer.fixed.md`)
 - [retire cos command.changed](changelog.d-retire-cos-command.changed) (`changelog.d/retire-cos-command.changed.md`)
+- [retire identity.added](changelog.d-retire-identity.added) (`changelog.d/retire-identity.added.md`)
 - [retire index session names.changed](changelog.d-retire-index-session-names.changed) (`changelog.d/retire-index-session-names.changed.md`)
 - [retire index session names.removed](changelog.d-retire-index-session-names.removed) (`changelog.d/retire-index-session-names.removed.md`)
 - [retire pruned probe.fixed](changelog.d-retire-pruned-probe.fixed) (`changelog.d/retire-pruned-probe.fixed.md`)
