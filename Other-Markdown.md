@@ -51,6 +51,7 @@
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
 - [chief resume advice.fixed](changelog.d-chief-resume-advice.fixed) (`changelog.d/chief-resume-advice.fixed.md`)
 - [ci minutes summary.added](changelog.d-ci-minutes-summary.added) (`changelog.d/ci-minutes-summary.added.md`)
+- [claude append system prompt file.added](changelog.d-claude-append-system-prompt-file.added) (`changelog.d/claude-append-system-prompt-file.added.md`)
 - [claude code unmanaged adoption.added](changelog.d-claude-code-unmanaged-adoption.added) (`changelog.d/claude-code-unmanaged-adoption.added.md`)
 - [clean exit auto restart.fixed](changelog.d-clean-exit-auto-restart.fixed) (`changelog.d/clean-exit-auto-restart.fixed.md`)
 - [cli prog name.fixed](changelog.d-cli-prog-name.fixed) (`changelog.d/cli-prog-name.fixed.md`)
