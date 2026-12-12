@@ -8,6 +8,7 @@
 - [CLI Reference](CLI-Reference)
 - [CLI Guide](CLI-Guide)
 - [iTerm2 Persistence](iTerm2-Persistence)
+- [How It Works](How-It-Works)
 - [Architecture](Architecture)
 - [Contributing](Contributing)
 - [Security](Security)

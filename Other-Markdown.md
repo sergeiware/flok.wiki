@@ -40,6 +40,7 @@
 - [agy unmanaged adoption.added](changelog.d-agy-unmanaged-adoption.added) (`changelog.d/agy-unmanaged-adoption.added.md`)
 - [ai host source.fixed](changelog.d-ai-host-source.fixed) (`changelog.d/ai-host-source.fixed.md`)
 - [alias lookup cleanup.fixed](changelog.d-alias-lookup-cleanup.fixed) (`changelog.d/alias-lookup-cleanup.fixed.md`)
+- [architecture overview.added](changelog.d-architecture-overview.added) (`changelog.d/architecture-overview.added.md`)
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
 - [bfgug remote control requirement config.added](changelog.d-bfgug-remote-control-requirement-config.added) (`changelog.d/bfgug-remote-control-requirement-config.added.md`)
 - [bkdh doctor alias conflicts.added](changelog.d-bkdh-doctor-alias-conflicts.added) (`changelog.d/bkdh-doctor-alias-conflicts.added.md`)
