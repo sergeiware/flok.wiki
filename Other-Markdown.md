@@ -83,6 +83,7 @@
 - [credential helper transient marker.added](changelog.d-credential-helper-transient-marker.added) (`changelog.d/credential-helper-transient-marker.added.md`)
 - [delete session.added](changelog.d-delete-session.added) (`changelog.d/delete-session.added.md`)
 - [dependabot config removed.removed](changelog.d-dependabot-config-removed.removed) (`changelog.d/dependabot-config-removed.removed.md`)
+- [design record refresh.changed](changelog.d-design-record-refresh.changed) (`changelog.d/design-record-refresh.changed.md`)
 - [docs check own source.fixed](changelog.d-docs-check-own-source.fixed) (`changelog.d/docs-check-own-source.fixed.md`)
 - [dolt ensure bounded.fixed](changelog.d-dolt-ensure-bounded.fixed) (`changelog.d/dolt-ensure-bounded.fixed.md`)
 - [emit fallback configured zone.fixed](changelog.d-emit-fallback-configured-zone.fixed) (`changelog.d/emit-fallback-configured-zone.fixed.md`)
