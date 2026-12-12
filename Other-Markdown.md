@@ -105,6 +105,7 @@
 - [hygiene guard narrow private names.fixed](changelog.d-hygiene-guard-narrow-private-names.fixed) (`changelog.d/hygiene-guard-narrow-private-names.fixed.md`)
 - [internal fast path module.changed](changelog.d-internal-fast-path-module.changed) (`changelog.d/internal-fast-path-module.changed.md`)
 - [iterm2 option key esc plus.added](changelog.d-iterm2-option-key-esc-plus.added) (`changelog.d/iterm2-option-key-esc-plus.added.md`)
+- [j74t2 private machine names.fixed](changelog.d-j74t2-private-machine-names.fixed) (`changelog.d/j74t2-private-machine-names.fixed.md`)
 - [launch beads only migration part.fixed](changelog.d-launch-beads-only-migration-part.fixed) (`changelog.d/launch-beads-only-migration-part.fixed.md`)
 - [launch extensions.added](changelog.d-launch-extensions.added) (`changelog.d/launch-extensions.added.md`)
 - [launch install version check.fixed](changelog.d-launch-install-version-check.fixed) (`changelog.d/launch-install-version-check.fixed.md`)
