@@ -3,6 +3,7 @@
 - [Research](docs-research-README) (`docs/research/README.md`)
 - [Cross-session handoff for interactive AI coding agents](docs-research-ai-session-cross-terminal-handoff) (`docs/research/ai-session-cross-terminal-handoff.md`)
 - [Research Doc Validation Report](docs-research-citation-validation-validation-report_manual__2026-04-29T03-01-16_00-00) (`docs/research/citation-validation/validation-report_manual__2026-04-29T03-01-16_00-00.md`)
+- [Research Doc Validation Report](docs-research-citation-validation-validation-report_manual__2026-12-12) (`docs/research/citation-validation/validation-report_manual__2026-12-12.md`)
 - [How Claude Code identifies a session to Remote Control and ListAgents, and how to probe true reachability](docs-research-claude-code-session-identity-and-reachability) (`docs/research/claude-code-session-identity-and-reachability.md`)
 - [Claude Code subscription quota surfaces (2026) — statusline rate_limits vs /usage scraping](docs-research-claude-quota-statusline-rate-limits-2026) (`docs/research/claude-quota-statusline-rate-limits-2026.md`)
 - [Generating CLI help, CLI reference docs and wiki pages from one source](docs-research-cli-docs-generation-tools) (`docs/research/cli-docs-generation-tools.md`)
