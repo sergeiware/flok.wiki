@@ -7,7 +7,7 @@ This repo ships two Claude Code session config files:
 - **`CLAUDE.md`** — lean config for users with a shared `~/projects/CLAUDE.md` (managed platform setup), where global AI orchestration rules are inherited from there.
 - **`CLAUDE-full.md`** — standalone config with all rules included, for everyone else.
 
-After installing, run `ai setup` once to automatically detect your environment and configure the right file:
+In a clone of this repository, run `ai setup` once. It installs the native tools sessions use (direnv, tmux and zsh), then detects your environment and configures the right file:
 
 ```bash
 ai setup

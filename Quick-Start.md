@@ -4,6 +4,9 @@
 # Verify install
 ai --version
 
+# Check the native tools sessions need (tmux, zsh, the agent CLIs) and install what it can
+ai doctor
+
 # Launch Claude Code session 1
 ai c 1
 
