@@ -7,6 +7,9 @@ ai --version
 # Check the native tools sessions need (tmux, zsh, the agent CLIs) and install what it can
 ai doctor
 
+# Register the current repository once with a short session/task prefix
+ai register -p . -x myproj
+
 # Launch Claude Code session 1
 ai c 1
 

@@ -8,7 +8,7 @@
 - [VS Code terminal tab naming design run — Run Ledger](docs-audits-ai-cli-5abz-design-run-ledger) (`docs/audits/ai-cli-5abz-design-run-ledger.md`)
 - [Single-source CLI docs run: Run Ledger](docs-audits-ai-cli-lels-cli-docs-run-ledger) (`docs/audits/ai-cli-lels-cli-docs-run-ledger.md`)
 - [Design and plan doc audit, 2026-11-14](docs-audits-design-plan-doc-audit-2026-11-14) (`docs/audits/design-plan-doc-audit-2026-11-14.md`)
-- [First-run UX audit: Linux](docs-audits-first-run-ux-audit) (`docs/audits/first-run-ux-audit.md`)
+- [First-run UX audit: Linux and macOS](docs-audits-first-run-ux-audit) (`docs/audits/first-run-ux-audit.md`)
 - [ai-cli-utils v0.8.0 Release-Readiness Audit](docs-audits-release-readiness-audit) (`docs/audits/release-readiness-audit.md`)
 - [single-source-cli-docs audit](docs-audits-single-source-cli-docs-audit) (`docs/audits/single-source-cli-docs-audit.md`)
 - [single-source-cli-docs audit](docs-audits-single-source-cli-docs-implementation-audit) (`docs/audits/single-source-cli-docs-implementation-audit.md`)

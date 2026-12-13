@@ -25,6 +25,8 @@ Or with pipx:
 pipx install ai-cli-utils
 ```
 
+If `ai` is not on your `PATH` after installing (common on a fresh macOS shell), run `uv tool update-shell` (or `pipx ensurepath`) and open a new terminal.
+
 ### Windows (experimental)
 
 Windows use via [MSYS2](https://www.msys2.org/) + Git Bash is experimental. The
