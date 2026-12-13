@@ -221,6 +221,7 @@
 - [session name cutover quarantine.added](changelog.d-session-name-cutover-quarantine.added) (`changelog.d/session-name-cutover-quarantine.added.md`)
 - [session name freeze.added](changelog.d-session-name-freeze.added) (`changelog.d/session-name-freeze.added.md`)
 - [session name rollback.added](changelog.d-session-name-rollback.added) (`changelog.d/session-name-rollback.added.md`)
+- [session name seed denylist.fixed](changelog.d-session-name-seed-denylist.fixed) (`changelog.d/session-name-seed-denylist.fixed.md`)
 - [session name spool policy.fixed](changelog.d-session-name-spool-policy.fixed) (`changelog.d/session-name-spool-policy.fixed.md`)
 - [session name writes gate.added](changelog.d-session-name-writes-gate.added) (`changelog.d/session-name-writes-gate.added.md`)
 - [session register hook.added](changelog.d-session-register-hook.added) (`changelog.d/session-register-hook.added.md`)
