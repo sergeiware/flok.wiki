@@ -156,6 +156,7 @@
 - [pufbh session health observer cost.changed](changelog.d-pufbh-session-health-observer-cost.changed) (`changelog.d/pufbh-session-health-observer-cost.changed.md`)
 - [quick exit clock after terminal reset.fixed](changelog.d-quick-exit-clock-after-terminal-reset.fixed) (`changelog.d/quick-exit-clock-after-terminal-reset.fixed.md`)
 - [quiet clean agent exit.fixed](changelog.d-quiet-clean-agent-exit.fixed) (`changelog.d/quiet-clean-agent-exit.fixed.md`)
+- [quota kv core state.changed](changelog.d-quota-kv-core-state.changed) (`changelog.d/quota-kv-core-state.changed.md`)
 - [quota native publish.changed](changelog.d-quota-native-publish.changed) (`changelog.d/quota-native-publish.changed.md`)
 - [quota scrape ack.removed](changelog.d-quota-scrape-ack.removed) (`changelog.d/quota-scrape-ack.removed.md`)
 - [quota statusline shared reading first render.fixed](changelog.d-quota-statusline-shared-reading-first-render.fixed) (`changelog.d/quota-statusline-shared-reading-first-render.fixed.md`)
