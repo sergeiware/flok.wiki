@@ -117,6 +117,7 @@
 - [launch reinstall scope.fixed](changelog.d-launch-reinstall-scope.fixed) (`changelog.d/launch-reinstall-scope.fixed.md`)
 - [launch retry policy.added](changelog.d-launch-retry-policy.added) (`changelog.d/launch-retry-policy.added.md`)
 - [ledger saved on growing transcript.fixed](changelog.d-ledger-saved-on-growing-transcript.fixed) (`changelog.d/ledger-saved-on-growing-transcript.fixed.md`)
+- [linked worktree prefix.fixed](changelog.d-linked-worktree-prefix.fixed) (`changelog.d/linked-worktree-prefix.fixed.md`)
 - [live codex sessions.added](changelog.d-live-codex-sessions.added) (`changelog.d/live-codex-sessions.added.md`)
 - [local event bus.added](changelog.d-local-event-bus.added) (`changelog.d/local-event-bus.added.md`)
 - [local host ssh fault wait.fixed](changelog.d-local-host-ssh-fault-wait.fixed) (`changelog.d/local-host-ssh-fault-wait.fixed.md`)
