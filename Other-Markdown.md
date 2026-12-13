@@ -192,6 +192,7 @@
 - [select tests conftest guards.changed](changelog.d-select-tests-conftest-guards.changed) (`changelog.d/select-tests-conftest-guards.changed.md`)
 - [select tests conftest reach.changed](changelog.d-select-tests-conftest-reach.changed) (`changelog.d/select-tests-conftest-reach.changed.md`)
 - [select tests deleted conftest import.changed](changelog.d-select-tests-deleted-conftest-import.changed) (`changelog.d/select-tests-deleted-conftest-import.changed.md`)
+- [select tests load check.added](changelog.d-select-tests-load-check.added) (`changelog.d/select-tests-load-check.added.md`)
 - [select tests lock pyproject.changed](changelog.d-select-tests-lock-pyproject.changed) (`changelog.d/select-tests-lock-pyproject.changed.md`)
 - [select tests lock tool rows.changed](changelog.d-select-tests-lock-tool-rows.changed) (`changelog.d/select-tests-lock-tool-rows.changed.md`)
 - [select tests merge queue candidate own diff.fixed](changelog.d-select-tests-merge-queue-candidate-own-diff.fixed) (`changelog.d/select-tests-merge-queue-candidate-own-diff.fixed.md`)
