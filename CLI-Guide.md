@@ -154,7 +154,7 @@ section of the [CLI reference](CLI-Reference).
 | [`ai resolve-name`](CLI-Reference#ai-resolve-name) | Session names: print the current title of a session title, following every recorded rename |
 | [`ai retire-identity`](CLI-Reference#ai-retire-identity) | Retire a registered Claude Code, Codex, or Antigravity session by its title. |
 | [`ai retire-session`](CLI-Reference#ai-retire-session) | Retire a dead session's worktree (its home slot `.worktrees/NAME`, or a probe's): anchor its branch tips, then remove the checkout and its registry entry. |
-| [`ai rollback-names`](CLI-Reference#ai-rollback-names) | Session names: copy every hold and rename the fleet's Dolt database has and the frozen old tree lacks back onto the old tree in one commit, with Dolt writes off; refuses, writing nothing, if one cannot be kept there |
+| [`ai rollback-names`](CLI-Reference#ai-rollback-names) | Session names: copy every hold and rename the fleet's Dolt database has and the frozen old tree lacks back onto the old tree in one commit, with Dolt writes off, restoring its schema-1 policy once the policy file names the git tree again; refuses, writing nothing, if one cannot be kept there |
 | [`ai seed-name-verdicts`](CLI-Reference#ai-seed-name-verdicts) | Session names: apply the owner's approvals from a seed file, after checking it part by part against the owner-approved oracle the cutover record pins |
 | [`ai session-reaper`](CLI-Reference#ai-session-reaper) | Independently managed stale-session reaper |
 | [`ai session-reaper start`](CLI-Reference#ai-session-reaper-start) | Register the stale-session reaper with Circus |
