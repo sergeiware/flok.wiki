@@ -187,6 +187,7 @@
 - [restart needs one relaunch.changed](changelog.d-restart-needs-one-relaunch.changed) (`changelog.d/restart-needs-one-relaunch.changed.md`)
 - [restart stop window.added](changelog.d-restart-stop-window.added) (`changelog.d/restart-stop-window.added.md`)
 - [restart transcript ledger malformed row.fixed](changelog.d-restart-transcript-ledger-malformed-row.fixed) (`changelog.d/restart-transcript-ledger-malformed-row.fixed.md`)
+- [resume paste waits for empty input.fixed](changelog.d-resume-paste-waits-for-empty-input.fixed) (`changelog.d/resume-paste-waits-for-empty-input.fixed.md`)
 - [resume resolver no answer.fixed](changelog.d-resume-resolver-no-answer.fixed) (`changelog.d/resume-resolver-no-answer.fixed.md`)
 - [retire cos command.changed](changelog.d-retire-cos-command.changed) (`changelog.d/retire-cos-command.changed.md`)
 - [retire identity.added](changelog.d-retire-identity.added) (`changelog.d/retire-identity.added.md`)
