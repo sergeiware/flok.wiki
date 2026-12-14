@@ -69,6 +69,7 @@
 - [Session rename finish refuses stale launcher files](docs-bugs-migrate-finish-stale-launch-state) (`docs/bugs/migrate-finish-stale-launch-state.md`)
 - [migrate-session --finish stops when one hook refuses its preflight](docs-bugs-migrate-finish-stops-on-hook-refusal) (`docs/bugs/migrate-finish-stops-on-hook-refusal.md`)
 - [Migrated session resumes under its old name](docs-bugs-migrate-session-agent-name-not-retitled) (`docs/bugs/migrate-session-agent-name-not-retitled.md`)
+- [migrate-session recreated the legacy <host>--<session>-agents container name](docs-bugs-migrate-session-host-prefixed-agents-container) (`docs/bugs/migrate-session-host-prefixed-agents-container.md`)
 - [Migrated session renamed back to its old name by its Claude Code job record](docs-bugs-migrate-session-job-record-restores-old-name) (`docs/bugs/migrate-session-job-record-restores-old-name.md`)
 - [A migration ends NOT converged when a peer files on the old name mid-run](docs-bugs-migrate-session-peer-filing-not-converged) (`docs/bugs/migrate-session-peer-filing-not-converged.md`)
 - [A writing migration plans the pair twice in a row before its first write](docs-bugs-migrate-session-plans-twice-before-writing) (`docs/bugs/migrate-session-plans-twice-before-writing.md`)

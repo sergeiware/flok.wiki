@@ -16,6 +16,7 @@
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
 - [4jh5j process start ledger.fixed](changelog.d-4jh5j-process-start-ledger.fixed) (`changelog.d/4jh5j-process-start-ledger.fixed.md`)
 - [6koip restore timeout tree kill.fixed](changelog.d-6koip-restore-timeout-tree-kill.fixed) (`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`)
+- [6odm host container canonical.fixed](changelog.d-6odm-host-container-canonical.fixed) (`changelog.d/6odm-host-container-canonical.fixed.md`)
 - [AI CLI 1inov slot record umask.fixed](changelog.d-AI-CLI-1inov-slot-record-umask.fixed) (`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`)
 - [agent startup diagnostics.fixed](changelog.d-agent-startup-diagnostics.fixed) (`changelog.d/agent-startup-diagnostics.fixed.md`)
 - [agent wake ensure shape.fixed](changelog.d-agent-wake-ensure-shape.fixed) (`changelog.d/agent-wake-ensure-shape.fixed.md`)
