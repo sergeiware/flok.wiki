@@ -1,0 +1,20 @@
+# docs/designs/sessions-list-filters-evidence/03-status-inactive.txt
+
+```text
+$ ai sessions list --status inactive
+HOST     CLIENT        SESSION          STATUS    CAUSE         CHANGED                RELAUNCH
+───────────────────────────────────────────────────────────────────────────────────────────────
+host-a   Claude Code   c-myproject-4    exited    manual_exit   2026-12-13T23:00:00Z   auto
+         Claude Code   c-myproject-5    stopped
+         Codex         cx-myproject-1   exited    crash         2026-12-13T19:00:00Z   auto
+         Pi            p-myproject-1    exited    manual_exit   2026-12-14T00:00:00Z   auto
+
+host-b   Antigravity   g-webapp-1       exited    manual_exit   2026-01-04T00:00:00Z   auto
+         Pi            p-webapp-1       exited    crash         2026-01-04T00:00:00Z   auto
+2026-12-13 20:08:03 EST [sessions] list: host-b: published snapshot from 2026-01-04T00:00:00Z (344 days old; stale)
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/03-status-inactive.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/03-status-inactive.txt). Generated from the repository; edits made here are overwritten.

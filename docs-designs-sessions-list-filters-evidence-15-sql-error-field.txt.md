@@ -1,0 +1,13 @@
+# docs/designs/sessions-list-filters-evidence/15-sql-error-field.txt
+
+```text
+$ ai sessions list -F "colour = 'red'"
+2026-12-13 20:08:09 EST [cli] usage: Usage: ai sessions list [OPTIONS]
+2026-12-13 20:08:09 EST [cli] usage: Try 'ai sessions list -h' for help.
+2026-12-13 20:08:09 EST [cli] usage: Error: -F/--sql-filter: unknown field 'colour' at position 1; fields: host, client, name, status, cause, changed, relaunch, session
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/15-sql-error-field.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/15-sql-error-field.txt). Generated from the repository; edits made here are overwritten.

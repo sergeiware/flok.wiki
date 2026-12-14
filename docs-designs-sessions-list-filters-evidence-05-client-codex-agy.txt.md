@@ -1,0 +1,19 @@
+# docs/designs/sessions-list-filters-evidence/05-client-codex-agy.txt
+
+```text
+$ ai sessions list -c codex,agy
+HOST     CLIENT        SESSION          STATUS    CAUSE         CHANGED                RELAUNCH
+───────────────────────────────────────────────────────────────────────────────────────────────
+host-a   Codex         cx-myproject-2   running                 2026-12-13T21:00:00Z   auto
+         Antigravity   g-myproject-1    running                 2026-12-13T22:00:00Z   auto
+         Codex         cx-myproject-1   exited    crash         2026-12-13T19:00:00Z   auto
+
+host-b   Codex         cx-webapp-1      running                 2026-01-04T00:00:00Z   auto
+         Antigravity   g-webapp-1       exited    manual_exit   2026-01-04T00:00:00Z   auto
+2026-12-13 20:08:04 EST [sessions] list: host-b: published snapshot from 2026-01-04T00:00:00Z (344 days old; stale)
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/05-client-codex-agy.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/05-client-codex-agy.txt). Generated from the repository; edits made here are overwritten.

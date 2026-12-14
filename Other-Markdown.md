@@ -234,6 +234,7 @@
 - [session split pane survives.fixed](changelog.d-session-split-pane-survives.fixed) (`changelog.d/session-split-pane-survives.fixed.md`)
 - [session worktree private venv.fixed](changelog.d-session-worktree-private-venv.fixed) (`changelog.d/session-worktree-private-venv.fixed.md`)
 - [sessions census command.added](changelog.d-sessions-census-command.added) (`changelog.d/sessions-census-command.added.md`)
+- [sessions list filters columns.added](changelog.d-sessions-list-filters-columns.added) (`changelog.d/sessions-list-filters-columns.added.md`)
 - [setup anywhere.changed](changelog.d-setup-anywhere.changed) (`changelog.d/setup-anywhere.changed.md`)
 - [single process argv reads.fixed](changelog.d-single-process-argv-reads.fixed) (`changelog.d/single-process-argv-reads.fixed.md`)
 - [skip auto update env.added](changelog.d-skip-auto-update-env.added) (`changelog.d/skip-auto-update-env.added.md`)

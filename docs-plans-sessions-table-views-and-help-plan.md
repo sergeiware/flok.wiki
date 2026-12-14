@@ -93,7 +93,9 @@ override config. An invalid value is refused naming the key and the file. Docume
 first use; a test holds all three equal.
 
 **D-6. Running sessions only by default.** `-a/--all` adds every other row. "Active" means `running`
-or `relaunched`; an `unknown` row is not proved running, so it is hidden by default.
+or `relaunched`; an `unknown` row is not proved running, so it is hidden by default. Superseded by
+D-1 of [the sessions list filters design](docs-designs-sessions-list-filters-and-columns): every
+row is listed by default, `show_all` is retired, and `filter = "status = 'active'"` restores this behaviour.
 
 **D-7. Bare `ai sessions` runs `ai sessions list` with the config defaults.** The group takes no list
 options of its own, so `ai sessions -h` still prints the group's help; options go on `ai sessions list`.
@@ -169,4 +171,4 @@ a real bare Git remote for snapshots. Each is red on 81b73854 and green on the b
 
 ---
 
-Source: [`docs/plans/ai-cli-k2r8-sessions-table-views-and-help-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/ai-cli-k2r8-sessions-table-views-and-help-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/sessions-table-views-and-help-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/sessions-table-views-and-help-plan.md). Generated from the repository; edits made here are overwritten.

@@ -1,0 +1,27 @@
+# docs/designs/sessions-list-filters-evidence/20-columns-omit-group.txt
+
+```text
+$ ai sessions list -C name,status
+SESSION          STATUS
+────────────────────────
+HOST: host-a
+c-myproject-1    running
+cx-myproject-2   running
+g-myproject-1    running
+c-myproject-4    exited
+c-myproject-5    stopped
+cx-myproject-1   exited
+p-myproject-1    exited
+
+HOST: host-b
+c-webapp-1       running
+cx-webapp-1      running
+g-webapp-1       exited
+p-webapp-1       exited
+2026-12-13 20:08:11 EST [sessions] list: host-b: published snapshot from 2026-01-04T00:00:00Z (344 days old; stale)
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/20-columns-omit-group.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/20-columns-omit-group.txt). Generated from the repository; edits made here are overwritten.

@@ -1,0 +1,16 @@
+# docs/designs/sessions-list-filters-evidence/09-sql-filter-in-and.txt
+
+```text
+$ ai sessions list -F "client IN ('codex', 'agy') AND status = 'inactive'"
+HOST     CLIENT        SESSION          STATUS   CAUSE         CHANGED                RELAUNCH
+──────────────────────────────────────────────────────────────────────────────────────────────
+host-a   Codex         cx-myproject-1   exited   crash         2026-12-13T19:00:00Z   auto
+
+host-b   Antigravity   g-webapp-1       exited   manual_exit   2026-01-04T00:00:00Z   auto
+2026-12-13 20:08:06 EST [sessions] list: host-b: published snapshot from 2026-01-04T00:00:00Z (344 days old; stale)
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/09-sql-filter-in-and.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/09-sql-filter-in-and.txt). Generated from the repository; edits made here are overwritten.

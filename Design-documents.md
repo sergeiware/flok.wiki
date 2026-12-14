@@ -21,6 +21,8 @@
 - [Pre-Resume Transcript Restore: Design Document](docs-designs-resume-restore-hook) (`docs/designs/resume-restore-hook.md`)
 - [Session-name registry on Dolt](docs-designs-session-name-registry-dolt) (`docs/designs/session-name-registry-dolt.md`)
 - [Resuming a Session by Name: Design Document](docs-designs-session-resume-by-name) (`docs/designs/session-resume-by-name.md`)
+- [ai sessions list: filters, a CLIENT column, configurable columns and pandas-style overflow](docs-designs-sessions-list-filters-and-columns) (`docs/designs/sessions-list-filters-and-columns.md`)
+- [ai sessions list: captured states](docs-designs-sessions-list-filters-evidence-README) (`docs/designs/sessions-list-filters-evidence/README.md`)
 - [Single-source CLI help, CLI reference and wiki pages](docs-designs-single-source-cli-docs) (`docs/designs/single-source-cli-docs.md`)
 - [Safe Out-of-Band Stale-Session Reaper — Design Document](docs-designs-stale-session-reaper) (`docs/designs/stale-session-reaper.md`)
 - [User Behavior Telemetry — Design Document](docs-designs-user-behavior-telemetry) (`docs/designs/user-behavior-telemetry.md`)

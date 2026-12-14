@@ -1,0 +1,17 @@
+# docs/designs/sessions-list-filters-evidence/33-config-invalid-columns.txt
+
+```text
+$ sessions-config
+[sessions_list]
+columns = ["name", "colour"]
+$ ai sessions list
+2026-12-13 20:08:18 EST [cli] usage: Usage: ai sessions list [OPTIONS]
+2026-12-13 20:08:18 EST [cli] usage: Try 'ai sessions list -h' for help.
+2026-12-13 20:08:18 EST [cli] usage: Error: [sessions_list] in /tmp/example.yb8XgN/main/config/ai-cli-utils/config.toml: columns: columns must be one or more distinct keys of host, client, name, statu
+s, cause, changed, relaunch, session; got ['name', 'colour']
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/33-config-invalid-columns.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/33-config-invalid-columns.txt). Generated from the repository; edits made here are overwritten.

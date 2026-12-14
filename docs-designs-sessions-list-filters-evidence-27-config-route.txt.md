@@ -1,0 +1,26 @@
+# docs/designs/sessions-list-filters-evidence/27-config-route.txt
+
+```text
+$ sessions-config
+[sessions_list]
+columns = ["name", "client", "status", "changed"]
+sort_by = ["changed:desc"]
+group_by = "client"
+filter = "status = 'active'"
+$ ai sessions list
+SESSION          CLIENT        STATUS    CHANGED
+─────────────────────────────────────────────────────────────
+g-myproject-1    Antigravity   running   2026-12-13T22:00:00Z
+
+c-myproject-1    Claude Code   running   2026-12-13T20:00:00Z
+c-webapp-1                     running   2026-01-04T00:00:00Z
+
+cx-myproject-2   Codex         running   2026-12-13T21:00:00Z
+cx-webapp-1                    running   2026-01-04T00:00:00Z
+2026-12-13 20:08:15 EST [sessions] list: host-b: published snapshot from 2026-01-04T00:00:00Z (344 days old; stale)
+$
+```
+
+---
+
+Source: [`docs/designs/sessions-list-filters-evidence/27-config-route.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/27-config-route.txt). Generated from the repository; edits made here are overwritten.
