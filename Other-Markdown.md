@@ -18,6 +18,8 @@
 - [6koip restore timeout tree kill.fixed](changelog.d-6koip-restore-timeout-tree-kill.fixed) (`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`)
 - [AI CLI 1inov slot record umask.fixed](changelog.d-AI-CLI-1inov-slot-record-umask.fixed) (`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`)
 - [agent startup diagnostics.fixed](changelog.d-agent-startup-diagnostics.fixed) (`changelog.d/agent-startup-diagnostics.fixed.md`)
+- [agent wake ensure shape.fixed](changelog.d-agent-wake-ensure-shape.fixed) (`changelog.d/agent-wake-ensure-shape.fixed.md`)
+- [agent wake install tag.changed](changelog.d-agent-wake-install-tag.changed) (`changelog.d/agent-wake-install-tag.changed.md`)
 - [agy adopted resume registration.fixed](changelog.d-agy-adopted-resume-registration.fixed) (`changelog.d/agy-adopted-resume-registration.fixed.md`)
 - [agy attach live pane label.fixed](changelog.d-agy-attach-live-pane-label.fixed) (`changelog.d/agy-attach-live-pane-label.fixed.md`)
 - [agy client cleanup.removed](changelog.d-agy-client-cleanup.removed) (`changelog.d/agy-client-cleanup.removed.md`)
