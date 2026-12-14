@@ -271,6 +271,7 @@
 - [tmux exact pane target.fixed](changelog.d-tmux-exact-pane-target.fixed) (`changelog.d/tmux-exact-pane-target.fixed.md`)
 - [tmux ls attach error reporting.fixed](changelog.d-tmux-ls-attach-error-reporting.fixed) (`changelog.d/tmux-ls-attach-error-reporting.fixed.md`)
 - [transport stderr in launch log.fixed](changelog.d-transport-stderr-in-launch-log.fixed) (`changelog.d/transport-stderr-in-launch-log.fixed.md`)
+- [tunnel ipv4 loopback.fixed](changelog.d-tunnel-ipv4-loopback.fixed) (`changelog.d/tunnel-ipv4-loopback.fixed.md`)
 - [unlocked launch defaults.added](changelog.d-unlocked-launch-defaults.added) (`changelog.d/unlocked-launch-defaults.added.md`)
 - [unmanaged session adoption.added](changelog.d-unmanaged-session-adoption.added) (`changelog.d/unmanaged-session-adoption.added.md`)
 - [unrecognized ai host.fixed](changelog.d-unrecognized-ai-host.fixed) (`changelog.d/unrecognized-ai-host.fixed.md`)
