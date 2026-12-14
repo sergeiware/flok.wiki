@@ -11,6 +11,7 @@
 - [Legacy session context](GEMINI) (`GEMINI.md`)
 - [Assets](assets-README) (`assets/README.md`)
 - [0e3nx exit session exited registration.fixed](changelog.d-0e3nx-exit-session-exited-registration.fixed) (`changelog.d/0e3nx-exit-session-exited-registration.fixed.md`)
+- [2f6lq retry warning and sideband.fixed](changelog.d-2f6lq-retry-warning-and-sideband.fixed) (`changelog.d/2f6lq-retry-warning-and-sideband.fixed.md`)
 - [38woc planned reset bound colour.fixed](changelog.d-38woc-planned-reset-bound-colour.fixed) (`changelog.d/38woc-planned-reset-bound-colour.fixed.md`)
 - [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
