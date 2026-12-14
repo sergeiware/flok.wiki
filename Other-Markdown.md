@@ -152,6 +152,7 @@
 - [notifications send command.added](changelog.d-notifications-send-command.added) (`changelog.d/notifications-send-command.added.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
 - [o0ks6 agy statusline parity.added](changelog.d-o0ks6-agy-statusline-parity.added) (`changelog.d/o0ks6-agy-statusline-parity.added.md`)
+- [ofp7 16 status all rekey note.fixed](changelog.d-ofp7-16-status-all-rekey-note.fixed) (`changelog.d/ofp7-16-status-all-rekey-note.fixed.md`)
 - [one launch per session.fixed](changelog.d-one-launch-per-session.fixed) (`changelog.d/one-launch-per-session.fixed.md`)
 - [partial migration way back.fixed](changelog.d-partial-migration-way-back.fixed) (`changelog.d/partial-migration-way-back.fixed.md`)
 - [per session scope.fixed](changelog.d-per-session-scope.fixed) (`changelog.d/per-session-scope.fixed.md`)
