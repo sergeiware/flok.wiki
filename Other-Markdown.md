@@ -15,6 +15,7 @@
 - [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
 - [4jh5j process start ledger.fixed](changelog.d-4jh5j-process-start-ledger.fixed) (`changelog.d/4jh5j-process-start-ledger.fixed.md`)
+- [5tg9 hook timeout.fixed](changelog.d-5tg9-hook-timeout.fixed) (`changelog.d/5tg9-hook-timeout.fixed.md`)
 - [6koip restore timeout tree kill.fixed](changelog.d-6koip-restore-timeout-tree-kill.fixed) (`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`)
 - [6odm host container canonical.fixed](changelog.d-6odm-host-container-canonical.fixed) (`changelog.d/6odm-host-container-canonical.fixed.md`)
 - [AI CLI 1inov slot record umask.fixed](changelog.d-AI-CLI-1inov-slot-record-umask.fixed) (`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`)
