@@ -286,4 +286,6 @@
 - [worktree pull failure context.fixed](changelog.d-worktree-pull-failure-context.fixed) (`changelog.d/worktree-pull-failure-context.fixed.md`)
 - [worktree sync diagnostics.fixed](changelog.d-worktree-sync-diagnostics.fixed) (`changelog.d/worktree-sync-diagnostics.fixed.md`)
 - [x6soy quick exit clock after fork.fixed](changelog.d-x6soy-quick-exit-clock-after-fork.fixed) (`changelog.d/x6soy-quick-exit-clock-after-fork.fixed.md`)
+- [zf1ln agent wake service.changed](changelog.d-zf1ln-agent-wake-service.changed) (`changelog.d/zf1ln-agent-wake-service.changed.md`)
 - [Source Icon Logos](src-ai_cli-data-icons-README) (`src/ai_cli/data/icons/README.md`)
+- [agent-wake service port cases](tests-fixtures-agent_wake_service-README) (`tests/fixtures/agent_wake_service/README.md`)
