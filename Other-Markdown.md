@@ -137,6 +137,7 @@
 - [mergify one candidate at a time.changed](changelog.d-mergify-one-candidate-at-a-time.changed) (`changelog.d/mergify-one-candidate-at-a-time.changed.md`)
 - [mergify squash message from pr.changed](changelog.d-mergify-squash-message-from-pr.changed) (`changelog.d/mergify-squash-message-from-pr.changed.md`)
 - [mergify test engine junit upload.added](changelog.d-mergify-test-engine-junit-upload.added) (`changelog.d/mergify-test-engine-junit-upload.added.md`)
+- [mgoym copier update verify cleanup.fixed](changelog.d-mgoym-copier-update-verify-cleanup.fixed) (`changelog.d/mgoym-copier-update-verify-cleanup.fixed.md`)
 - [migrate finish merges disjoint project dirs.fixed](changelog.d-migrate-finish-merges-disjoint-project-dirs.fixed) (`changelog.d/migrate-finish-merges-disjoint-project-dirs.fixed.md`)
 - [migrate finish stale launch state.fixed](changelog.d-migrate-finish-stale-launch-state.fixed) (`changelog.d/migrate-finish-stale-launch-state.fixed.md`)
 - [migrate finish wrapper attestation.fixed](changelog.d-migrate-finish-wrapper-attestation.fixed) (`changelog.d/migrate-finish-wrapper-attestation.fixed.md`)
