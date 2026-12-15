@@ -305,6 +305,7 @@
 - [worktree sync diagnostics.fixed](changelog.d-worktree-sync-diagnostics.fixed) (`changelog.d/worktree-sync-diagnostics.fixed.md`)
 - [x6soy quick exit clock after fork.fixed](changelog.d-x6soy-quick-exit-clock-after-fork.fixed) (`changelog.d/x6soy-quick-exit-clock-after-fork.fixed.md`)
 - [x7g3z timeout leaves no git lock.fixed](changelog.d-x7g3z-timeout-leaves-no-git-lock.fixed) (`changelog.d/x7g3z-timeout-leaves-no-git-lock.fixed.md`)
+- [y2bz4 restart stop endings.fixed](changelog.d-y2bz4-restart-stop-endings.fixed) (`changelog.d/y2bz4-restart-stop-endings.fixed.md`)
 - [zf1ln agent wake service.changed](changelog.d-zf1ln-agent-wake-service.changed) (`changelog.d/zf1ln-agent-wake-service.changed.md`)
 - [Source Icon Logos](src-ai_cli-data-icons-README) (`src/ai_cli/data/icons/README.md`)
 - [agent-wake service port cases](tests-fixtures-agent_wake_service-README) (`tests/fixtures/agent_wake_service/README.md`)
