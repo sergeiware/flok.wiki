@@ -208,6 +208,7 @@ section of the [CLI reference](CLI-Reference).
 | [`ai tunnel start`](CLI-Reference#ai-tunnel-start) | Start an SSH tunnel |
 | [`ai tunnel status`](CLI-Reference#ai-tunnel-status) | Show running SSH tunnels |
 | [`ai tunnel stop`](CLI-Reference#ai-tunnel-stop) | Stop an SSH tunnel |
+| [`ai unretire-identity`](CLI-Reference#ai-unretire-identity) | Restore a retired session name on its owning machine. |
 | [`ai update`](CLI-Reference#ai-update) | Update a local-clone install (git pull + uv tool install); PyPI: ai upgrade |
 | [`ai upgrade`](CLI-Reference#ai-upgrade) | Upgrade a PyPI install (uv tool upgrade); local clone: ai update |
 | [`ai watch-vpn`](CLI-Reference#ai-watch-vpn) | Run the VPN watch daemon |
