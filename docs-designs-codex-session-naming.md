@@ -316,4 +316,4 @@ script's path writes a record; a `--once` or bare launch does not yet.
 
 ---
 
-Source: [`docs/designs/codex-session-naming.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/codex-session-naming.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/codex-session-naming.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/codex-session-naming.md). Generated from the repository; edits made here are overwritten.

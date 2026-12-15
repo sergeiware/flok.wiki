@@ -272,4 +272,4 @@ refuses to report from a dirty tree or from the wrong operating system.
 
 ---
 
-Source: [`docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-kreio-hosted-ci-queue-demand.md). Generated from the repository; edits made here are overwritten.

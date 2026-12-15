@@ -238,4 +238,4 @@ Each decision lists what was chosen, why, and the rejected alternative.
 
 ---
 
-Source: [`docs/procedures/comment-ratchet.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/procedures/comment-ratchet.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/procedures/comment-ratchet.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/procedures/comment-ratchet.md). Generated from the repository; edits made here are overwritten.

@@ -148,4 +148,4 @@ Antigravity sessions such as `g-session-1` and `g-r-myproject-2` follow the same
 
 ---
 
-Source: [`docs/plans/iterm2-smart-titles-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/iterm2-smart-titles-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/iterm2-smart-titles-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/iterm2-smart-titles-plan.md). Generated from the repository; edits made here are overwritten.

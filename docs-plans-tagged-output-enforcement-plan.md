@@ -187,4 +187,4 @@ their own heading lines instead.
 
 ---
 
-Source: [`docs/plans/tagged-output-enforcement-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/tagged-output-enforcement-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/tagged-output-enforcement-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/tagged-output-enforcement-plan.md). Generated from the repository; edits made here are overwritten.

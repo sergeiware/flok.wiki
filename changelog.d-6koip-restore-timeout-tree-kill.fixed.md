@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/6koip-restore-timeout-tree-kill.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/6koip-restore-timeout-tree-kill.fixed.md). Generated from the repository; edits made here are overwritten.

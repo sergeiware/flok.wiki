@@ -81,4 +81,4 @@ printed by that restart.
 
 ---
 
-Source: [`docs/bugs/relaunch-pane-stamp-eight-days-off.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/relaunch-pane-stamp-eight-days-off.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/relaunch-pane-stamp-eight-days-off.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/relaunch-pane-stamp-eight-days-off.md). Generated from the repository; edits made here are overwritten.

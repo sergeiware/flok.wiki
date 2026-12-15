@@ -18,7 +18,7 @@ rider new` and `start_goal.py rider check` consume it.
 
 ## Which copy to read
 
-The harness copies of this README, [`TEMPLATE.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/prompts/goal/riders/TEMPLATE.md) and [`STUB.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/prompts/goal/riders/STUB.md) are
+The harness copies of this README, [`TEMPLATE.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/prompts/goal/riders/TEMPLATE.md) and [`STUB.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/prompts/goal/riders/STUB.md) are
 canonical. A consumer repo carries this README as a pointer copy and resolves STUB and TEMPLATE in
 this order:
 
@@ -78,4 +78,4 @@ toward SUCCESS and TERMINATION exactly like the template's own text.
 
 ---
 
-Source: [`docs/prompts/goal/riders/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/prompts/goal/riders/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/prompts/goal/riders/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/prompts/goal/riders/README.md). Generated from the repository; edits made here are overwritten.

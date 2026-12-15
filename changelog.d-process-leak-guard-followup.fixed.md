@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/process-leak-guard-followup.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/process-leak-guard-followup.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/process-leak-guard-followup.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/process-leak-guard-followup.fixed.md). Generated from the repository; edits made here are overwritten.

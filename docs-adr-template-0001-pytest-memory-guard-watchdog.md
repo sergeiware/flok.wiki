@@ -38,4 +38,4 @@ resident memory and kills it when over the limit. It is not enforced with `RLIMI
 
 ---
 
-Source: [`docs/adr/template/0001-pytest-memory-guard-watchdog.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/adr/template/0001-pytest-memory-guard-watchdog.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0001-pytest-memory-guard-watchdog.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/0001-pytest-memory-guard-watchdog.md). Generated from the repository; edits made here are overwritten.

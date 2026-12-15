@@ -252,4 +252,4 @@ From the Beads issue:
 
 ---
 
-Source: [`docs/bugs/ai-cli-xg2o-windows-worktree-symlink-privilege.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-xg2o-windows-worktree-symlink-privilege.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-xg2o-windows-worktree-symlink-privilege.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-xg2o-windows-worktree-symlink-privilege.md). Generated from the repository; edits made here are overwritten.

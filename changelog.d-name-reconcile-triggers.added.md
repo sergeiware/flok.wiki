@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/name-reconcile-triggers.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/name-reconcile-triggers.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/name-reconcile-triggers.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/name-reconcile-triggers.added.md). Generated from the repository; edits made here are overwritten.

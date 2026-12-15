@@ -422,4 +422,4 @@ A probe launch (`ai c -t`) is the one exception to `.worktrees/`: its worktree i
 
 ---
 
-Source: [`docs/designs/architecture.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/architecture.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/architecture.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/architecture.md). Generated from the repository; edits made here are overwritten.

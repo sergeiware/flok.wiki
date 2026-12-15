@@ -643,4 +643,4 @@ All tests mock `_is_vpn_active()`, `subprocess.Popen`, NATS client, and Circus c
 
 ---
 
-Source: [`docs/designs/vpn-transport-switching.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/vpn-transport-switching.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/vpn-transport-switching.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/vpn-transport-switching.md). Generated from the repository; edits made here are overwritten.

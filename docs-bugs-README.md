@@ -15,4 +15,4 @@ Bug investigations, reproduction steps, and root cause analysis.
 
 ---
 
-Source: [`docs/bugs/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/README.md). Generated from the repository; edits made here are overwritten.

@@ -747,4 +747,4 @@ Counts are collected tests at `11fec8e1`, before batch 1. "Saving" is the measur
 
 ---
 
-Source: [`docs/audits/test-suite-value-audit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/audits/test-suite-value-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/test-suite-value-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/test-suite-value-audit.md). Generated from the repository; edits made here are overwritten.

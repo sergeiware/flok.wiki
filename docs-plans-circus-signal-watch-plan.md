@@ -189,4 +189,4 @@ New `TestSignalWatchCircus` class in `tests/test_main.py`:
 
 ---
 
-Source: [`docs/plans/circus-signal-watch-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/circus-signal-watch-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/circus-signal-watch-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/circus-signal-watch-plan.md). Generated from the repository; edits made here are overwritten.

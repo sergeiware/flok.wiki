@@ -314,4 +314,4 @@ another session's running process or registry ownership.
 
 ---
 
-Source: [`docs/bugs/remote-session-double-interrupt-exit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/remote-session-double-interrupt-exit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/remote-session-double-interrupt-exit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/remote-session-double-interrupt-exit.md). Generated from the repository; edits made here are overwritten.

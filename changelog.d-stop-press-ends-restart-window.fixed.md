@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/stop-press-ends-restart-window.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/stop-press-ends-restart-window.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/stop-press-ends-restart-window.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/stop-press-ends-restart-window.fixed.md). Generated from the repository; edits made here are overwritten.

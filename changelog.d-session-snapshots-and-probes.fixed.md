@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/session-snapshots-and-probes.fixed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/session-snapshots-and-probes.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/session-snapshots-and-probes.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/session-snapshots-and-probes.fixed.md). Generated from the repository; edits made here are overwritten.

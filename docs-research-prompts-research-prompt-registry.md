@@ -411,4 +411,4 @@ mode." Adjust the window for the research domain.]
 
 ---
 
-Source: [`docs/research/prompts/research-prompt-registry.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/prompts/research-prompt-registry.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/prompts/research-prompt-registry.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/prompts/research-prompt-registry.md). Generated from the repository; edits made here are overwritten.

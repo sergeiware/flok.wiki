@@ -356,4 +356,4 @@ Fatigue = 0.4 * dismiss_rate + 0.3 * speed_dismiss_rate + 0.3 * negative_action_
 
 ---
 
-Source: [`docs/designs/user-behavior-telemetry.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/user-behavior-telemetry.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/user-behavior-telemetry.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/user-behavior-telemetry.md). Generated from the repository; edits made here are overwritten.

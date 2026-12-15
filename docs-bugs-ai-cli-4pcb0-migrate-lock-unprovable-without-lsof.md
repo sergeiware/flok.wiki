@@ -130,4 +130,4 @@ a file open in the calling process as held, the same files as stale once release
 
 ---
 
-Source: [`docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-4pcb0-migrate-lock-unprovable-without-lsof.md). Generated from the repository; edits made here are overwritten.

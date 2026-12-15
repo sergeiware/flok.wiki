@@ -37,4 +37,4 @@ sequenceDiagram
 
 ---
 
-Source: [`docs/images/architecture/launch-sequence.mmd`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/images/architecture/launch-sequence.mmd). Generated from the repository; edits made here are overwritten.
+Source: [`docs/images/architecture/launch-sequence.mmd`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/images/architecture/launch-sequence.mmd). Generated from the repository; edits made here are overwritten.

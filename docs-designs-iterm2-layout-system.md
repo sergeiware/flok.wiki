@@ -369,4 +369,4 @@ The `ai c N` → layout integration would live in `main.py`'s session launch pat
 
 ---
 
-Source: [`docs/designs/iterm2-layout-system.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/iterm2-layout-system.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/iterm2-layout-system.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/iterm2-layout-system.md). Generated from the repository; edits made here are overwritten.

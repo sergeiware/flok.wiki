@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/retire-index-session-names.changed.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/retire-index-session-names.changed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/retire-index-session-names.changed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/retire-index-session-names.changed.md). Generated from the repository; edits made here are overwritten.

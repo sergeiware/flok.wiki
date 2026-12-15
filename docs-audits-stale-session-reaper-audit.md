@@ -2430,4 +2430,4 @@ file:line for every claim.
 
 ---
 
-Source: [`docs/audits/stale-session-reaper-audit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/audits/stale-session-reaper-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/stale-session-reaper-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/stale-session-reaper-audit.md). Generated from the repository; edits made here are overwritten.

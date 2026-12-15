@@ -213,4 +213,4 @@ That full run passed: 7,383 passed, 23 skipped (nine deprecation warnings).
 
 ---
 
-Source: [`docs/bugs/ai-cli-u86j-managed-session-cannot-be-stopped.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-u86j-managed-session-cannot-be-stopped.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-u86j-managed-session-cannot-be-stopped.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-u86j-managed-session-cannot-be-stopped.md). Generated from the repository; edits made here are overwritten.

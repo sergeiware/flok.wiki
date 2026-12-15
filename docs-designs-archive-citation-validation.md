@@ -593,4 +593,4 @@ dependencies = [
 
 ---
 
-Source: [`docs/designs/archive/citation-validation.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/archive/citation-validation.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/archive/citation-validation.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/archive/citation-validation.md). Generated from the repository; edits made here are overwritten.

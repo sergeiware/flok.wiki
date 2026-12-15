@@ -8,7 +8,7 @@ template_version: "plan-1.0.0"
 stub: false
 ---
 
-<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/relative-path>)
+<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/relative-path>)
      with plain link text, NO backticks. Cross-repo links carry a local relative link AND a GitHub URL.
      Never use the vscode://file scheme. -->
 
@@ -553,4 +553,4 @@ None open.
 
 ---
 
-Source: [`docs/plans/ai-cli-ofp7-migrate-session-completeness-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/ai-cli-ofp7-migrate-session-completeness-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/ai-cli-ofp7-migrate-session-completeness-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/ai-cli-ofp7-migrate-session-completeness-plan.md). Generated from the repository; edits made here are overwritten.

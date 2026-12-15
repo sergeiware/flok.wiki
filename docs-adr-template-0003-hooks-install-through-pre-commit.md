@@ -27,4 +27,4 @@ pre-commit framework, and exits non-zero when it cannot.
 
 ---
 
-Source: [`docs/adr/template/0003-hooks-install-through-pre-commit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/adr/template/0003-hooks-install-through-pre-commit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0003-hooks-install-through-pre-commit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/0003-hooks-install-through-pre-commit.md). Generated from the repository; edits made here are overwritten.

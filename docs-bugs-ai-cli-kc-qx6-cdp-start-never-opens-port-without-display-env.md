@@ -140,4 +140,4 @@ documented risk rather than re-investigated here.
 
 ---
 
-Source: [`docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-kc-qx6-cdp-start-never-opens-port-without-display-env.md). Generated from the repository; edits made here are overwritten.

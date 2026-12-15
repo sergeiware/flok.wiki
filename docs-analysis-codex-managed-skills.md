@@ -13,8 +13,8 @@ template_version: analysis-1.0.0
 Numbered Codex sessions currently hand the terminal directly to the client. The
 launcher records the exact conversation through a native `SessionStart` hook.
 Its control bridge exposes the confirmed thread identity. See
-[`codex_session.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/codex_session.py) and
-[`codex_control.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/codex_control.py).
+[`codex_session.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/codex_session.py) and
+[`codex_control.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/codex_control.py).
 
 ## Package verification
 
@@ -45,4 +45,4 @@ verification and safe recovery are established.
 
 ---
 
-Source: [`docs/analysis/codex-managed-skills.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/analysis/codex-managed-skills.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/analysis/codex-managed-skills.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/analysis/codex-managed-skills.md). Generated from the repository; edits made here are overwritten.

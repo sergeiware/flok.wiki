@@ -2532,4 +2532,4 @@ Machine-to-machine actions the session scripts, hooks and remote launches run. T
 
 ---
 
-Source: [`docs/reference/cli.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/reference/cli.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/reference/cli.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/reference/cli.md). Generated from the repository; edits made here are overwritten.

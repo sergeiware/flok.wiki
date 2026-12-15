@@ -98,4 +98,4 @@ the single variable, so a failure never prints the whole environment.
 
 ---
 
-Source: [`docs/bugs/test-runner-supervisor-env-leak.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/test-runner-supervisor-env-leak.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/test-runner-supervisor-env-leak.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/test-runner-supervisor-env-leak.md). Generated from the repository; edits made here are overwritten.

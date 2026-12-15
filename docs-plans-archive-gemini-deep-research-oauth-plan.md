@@ -181,4 +181,4 @@ will work — OAuth first, paid key fallback if OAuth hits limits.
 
 ---
 
-Source: [`docs/plans/archive/gemini-deep-research-oauth-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/archive/gemini-deep-research-oauth-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/gemini-deep-research-oauth-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/archive/gemini-deep-research-oauth-plan.md). Generated from the repository; edits made here are overwritten.

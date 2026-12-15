@@ -223,4 +223,4 @@ Tasks 1-3 can be done from Hetzner. Tasks 4-5 require Mac. Task 6 is optional Ph
 
 ---
 
-Source: [`docs/plans/iterm2-ntfy-session-status-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/iterm2-ntfy-session-status-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/iterm2-ntfy-session-status-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/iterm2-ntfy-session-status-plan.md). Generated from the repository; edits made here are overwritten.

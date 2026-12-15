@@ -226,4 +226,4 @@ first turn. The app-server ran the configured `SessionStart` hook on that turn.
 
 ---
 
-Source: [`docs/designs/codex-notification-publisher.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/codex-notification-publisher.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/codex-notification-publisher.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/codex-notification-publisher.md). Generated from the repository; edits made here are overwritten.

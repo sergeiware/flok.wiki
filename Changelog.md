@@ -2205,4 +2205,4 @@ Note: the Gemini CLI was deprecated; `ai g` now launches the Antigravity CLI (ag
 
 ---
 
-Source: [`CHANGELOG.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/CHANGELOG.md). Generated from the repository; edits made here are overwritten.
+Source: [`CHANGELOG.md`](https://github.com/iconosys/ai-cli-utils/blob/main/CHANGELOG.md). Generated from the repository; edits made here are overwritten.

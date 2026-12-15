@@ -3,4 +3,4 @@
 
 ---
 
-Source: [`changelog.d/host-launch-fence.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/host-launch-fence.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/host-launch-fence.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/host-launch-fence.added.md). Generated from the repository; edits made here are overwritten.

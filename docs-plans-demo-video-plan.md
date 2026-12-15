@@ -133,4 +133,4 @@ Full details: `~/projects/myproject/docs/plans/mcp-config-hygiene-cleanup.md`
 
 ---
 
-Source: [`docs/plans/demo-video-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/demo-video-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/demo-video-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/demo-video-plan.md). Generated from the repository; edits made here are overwritten.

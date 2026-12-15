@@ -117,4 +117,4 @@ and replaces the existing watcher.
 
 ---
 
-Source: [`docs/bugs/stale-session-reaper-not-auto-started.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/stale-session-reaper-not-auto-started.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/stale-session-reaper-not-auto-started.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/stale-session-reaper-not-auto-started.md). Generated from the repository; edits made here are overwritten.

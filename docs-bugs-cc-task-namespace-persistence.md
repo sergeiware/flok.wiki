@@ -260,4 +260,4 @@ because it converts "I don't know which namespace is mine" into false confidence
 
 ---
 
-Source: [`docs/bugs/cc-task-namespace-persistence.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/cc-task-namespace-persistence.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/cc-task-namespace-persistence.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/cc-task-namespace-persistence.md). Generated from the repository; edits made here are overwritten.

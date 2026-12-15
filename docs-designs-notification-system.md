@@ -535,4 +535,4 @@ The `notification_log` table provides a persistent record so duplicates are visi
 
 ---
 
-Source: [`docs/designs/notification-system.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/notification-system.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/notification-system.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/notification-system.md). Generated from the repository; edits made here are overwritten.

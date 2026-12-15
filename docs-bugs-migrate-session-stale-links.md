@@ -101,4 +101,4 @@ pair.
 
 ---
 
-Source: [`docs/bugs/migrate-session-stale-links.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrate-session-stale-links.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-stale-links.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-session-stale-links.md). Generated from the repository; edits made here are overwritten.

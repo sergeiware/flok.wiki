@@ -199,4 +199,4 @@ machine's bootstrap has run — re-baseline first, since the bootstrap may resol
 
 ---
 
-Source: [`docs/bugs/ai-cli-git-credential-prompt-blocks-session-launch.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-git-credential-prompt-blocks-session-launch.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-git-credential-prompt-blocks-session-launch.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-git-credential-prompt-blocks-session-launch.md). Generated from the repository; edits made here are overwritten.

@@ -147,4 +147,4 @@ both paths visible when the evidence is incomplete.
 
 ---
 
-Source: [`docs/bugs/migrate-finish-stale-launch-state.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrate-finish-stale-launch-state.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-finish-stale-launch-state.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-finish-stale-launch-state.md). Generated from the repository; edits made here are overwritten.

@@ -98,4 +98,4 @@ guarantee serialization equality.
 
 ---
 
-Source: [`docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-6j17-copier-update-dirty-false-positive.md). Generated from the repository; edits made here are overwritten.

@@ -1273,4 +1273,4 @@ file:line for every claim.
 
 ---
 
-Source: [`docs/audits/ai-cli-203-204-worktree-launch-fix-audit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/audits/ai-cli-203-204-worktree-launch-fix-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/ai-cli-203-204-worktree-launch-fix-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/ai-cli-203-204-worktree-launch-fix-audit.md). Generated from the repository; edits made here are overwritten.

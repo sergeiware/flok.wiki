@@ -154,4 +154,4 @@ All on the affected host, one pytest process at a time:
 
 ---
 
-Source: [`docs/bugs/ai-cli-x6soy-quick-exit-clock-counts-helper-starts.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-x6soy-quick-exit-clock-counts-helper-starts.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-x6soy-quick-exit-clock-counts-helper-starts.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-x6soy-quick-exit-clock-counts-helper-starts.md). Generated from the repository; edits made here are overwritten.

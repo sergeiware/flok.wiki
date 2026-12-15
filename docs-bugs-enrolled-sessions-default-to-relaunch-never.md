@@ -192,4 +192,4 @@ default and the old `changed_at` write were updated to the new contract.
 
 ---
 
-Source: [`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/enrolled-sessions-default-to-relaunch-never.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/enrolled-sessions-default-to-relaunch-never.md). Generated from the repository; edits made here are overwritten.

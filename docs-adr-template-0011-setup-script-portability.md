@@ -16,4 +16,4 @@ Governs: `setup.sh`.
 
 ---
 
-Source: [`docs/adr/template/0011-setup-script-portability.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/adr/template/0011-setup-script-portability.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0011-setup-script-portability.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/0011-setup-script-portability.md). Generated from the repository; edits made here are overwritten.

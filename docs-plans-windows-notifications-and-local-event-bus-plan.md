@@ -139,15 +139,15 @@ These were measured on commit `217f4c3c` and are not redone here
 ([research section 5](docs-research-windows-notifications-and-event-bus#5-session-state-on-windows-what-is-done-and-what-is-left)):
 
 - Config, state, cache and data directories resolve under `%APPDATA%` and `%LOCALAPPDATA%` on
-  Windows ([config.py:329](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/config.py), [config.py:494](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/config.py)).
+  Windows ([config.py:329](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/config.py), [config.py:494](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/config.py)).
 - Locks use portalocker, process checks use psutil, and `fcntl` and `os.kill(pid, 0)` are gone
   ([windows-support-plan.md](docs-plans-windows-support-plan), T-02 and T-04).
 - The registry writer skips the POSIX directory `fsync` on Windows
-  ([session_registry.py:169](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)).
-- The session-script writer survives a refused replace ([main.py:2101](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/main.py)).
+  ([session_registry.py:169](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)).
+- The session-script writer survives a refused replace ([main.py:2101](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)).
   D-9 generalises that pattern and leaves that writer as it is.
 - Windows CI runs the suite on `windows-latest` with Python 3.14
-  ([ci-windows.yml](https://github.com/sergeiwallace/ai-cli-utils/blob/main/.github/workflows/ci-windows.yml)).
+  ([ci-windows.yml](https://github.com/iconosys/ai-cli-utils/blob/main/.github/workflows/ci-windows.yml)).
 
 ### Components
 
@@ -699,7 +699,7 @@ two-way door contained in one function). Confidence: high.
 **Pros:**
 
 - Windows users get working toasts with a plain install; Linux and macOS install nothing extra.
-- Same pattern as `tzdata` in [pyproject.toml](https://github.com/sergeiwallace/ai-cli-utils/blob/main/pyproject.toml).
+- Same pattern as `tzdata` in [pyproject.toml](https://github.com/iconosys/ai-cli-utils/blob/main/pyproject.toml).
 
 **Cons:**
 
@@ -1325,4 +1325,4 @@ bus-to-toast subscriber, were reducible to options and are resolved as D-12 and 
 
 ---
 
-Source: [`docs/plans/windows-notifications-and-local-event-bus-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/windows-notifications-and-local-event-bus-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/windows-notifications-and-local-event-bus-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/windows-notifications-and-local-event-bus-plan.md). Generated from the repository; edits made here are overwritten.

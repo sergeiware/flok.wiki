@@ -145,7 +145,7 @@ necessary cause of the bug. [INFERENCE]
 ### Local code audit
 
 The generated wrapper in
-[`session_script.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/session_script.py) was read in full.
+[`session_script.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_script.py) was read in full.
 
 - It does not call `stty`, use Python `termios`, enable or disable DEC mouse modes, or negotiate
   xterm/Kitty extended-key modes.
@@ -157,7 +157,7 @@ The generated wrapper in
   reset protocol modes between children. No evidence shows that a hot reload or child replacement
   occurred during this incident; the reported trigger was an in-process view transition.
 
-The launcher in [`main.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/main.py) explicitly sets `mouse on` for each new
+The launcher in [`main.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py) explicitly sets `mouse on` for each new
 managed tmux session. The repository's
 [`iterm2-setup.md`](docs-tools-iterm2-setup) also documents enabling tmux extended keys. Those
 settings make the two captured protocol families available, but they are not anomalous by
@@ -165,11 +165,11 @@ themselves: Claude Code's official fullscreen guidance tells tmux users to enabl
 wheel forwarding. [VERIFIABLE][^4]
 
 The generated iTerm2 profile in
-[`icon_generator.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/icon_generator.py) maps only Shift+Enter to `CSI 13;2u`; it
+[`icon_generator.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/icon_generator.py) maps only Shift+Enter to `CSI 13;2u`; it
 does not map Ctrl+C. The remote transport loop starts mosh or SSH subprocesses but emits no keyboard
 or mouse mode sequences.
 
-For an existing live tmux pane, [`main.py`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/main.py) runs `tmux attach-session -d`
+For an existing live tmux pane, [`main.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py) runs `tmux attach-session -d`
 after `tmux has-session`; it creates a session only when the named session is absent or every pane
 is dead. The launcher therefore did not fork a second tmux session merely because the user left and
 returned to Claude Code's agents view. Claude Code may internally background or reattach a
@@ -382,17 +382,17 @@ stacks. Which program left the flags pushed in that terminal tab was not recorde
 
 ## Sources
 
-[^1]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/OpenBSD. (2026). [tmux(1) manual](https://man.openbsd.org/tmux.1). OpenBSD Manual Pages. Verified accessible (HTTP 200) 2026-09-02. (Extended-key modes and xterm/CSI-u formats.)
-[^2]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Kitty project. (2026). [Comprehensive keyboard handling in terminals](https://sw.kovidgoyal.net/kitty/keyboard-protocol/). Kitty Documentation. Verified accessible (HTTP 200) 2026-09-02. (Modifier encoding, Ctrl+C semantics, and keyboard-mode stack.)
-[^3]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/XTerm project. (2026). [XTerm Control Sequences](https://invisible-island.net/xterm/ctlseqs/ctlseqs.pdf). Invisible Island. Verified accessible (HTTP 200) 2026-09-02. (Mouse tracking modes and SGR encoding.)
-[^4]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Fullscreen rendering](https://code.claude.com/docs/en/fullscreen). Claude Code Documentation. Verified accessible (HTTP 200) 2026-09-02. (Mouse capture, tmux configuration, opt-outs, and renderer behavior.)
-[^5]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Mouse-tracking escape sequences leak into prompt input from new agent view](https://github.com/anthropics/claude-code/issues/58653). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Public user report with reproduction.)
-[^6]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Left arrow navigates to agents screen and breaks main session view on return](https://github.com/anthropics/claude-code/issues/75899). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Maintainer-reproduced public bug report.)
-[^7]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Mouse escape sequences leak into input prompt in tmux with SGR mouse mode](https://github.com/anthropics/claude-code/issues/30644). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Public tmux reproduction and workaround.)
-[^8]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Crash leaves the terminal in mouse-tracking mode](https://github.com/anthropics/claude-code/issues/84029). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Open, maintainer-reproduced report on abnormal-exit cleanup.)
-[^9]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Claude Code changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md). GitHub. Verified accessible (HTTP 200) 2026-09-02. (Current version and related shipped fixes.)
-[^10]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Mobile Shell. (2026). [Mosh: the mobile shell](https://mosh.org/). Mosh Project. Verified accessible (HTTP 200) 2026-09-02. (Architecture and mouse-mode support.)
-[^11]: https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/Mobile Shell. (2014). [Mouse mode gets triggered with Shift+Mouse in mosh+tmux but not SSH](https://github.com/mobile-shell/mosh/issues/566). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Historical public user report; not evidence of the present root cause.)
+[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/OpenBSD. (2026). [tmux(1) manual](https://man.openbsd.org/tmux.1). OpenBSD Manual Pages. Verified accessible (HTTP 200) 2026-09-02. (Extended-key modes and xterm/CSI-u formats.)
+[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Kitty project. (2026). [Comprehensive keyboard handling in terminals](https://sw.kovidgoyal.net/kitty/keyboard-protocol/). Kitty Documentation. Verified accessible (HTTP 200) 2026-09-02. (Modifier encoding, Ctrl+C semantics, and keyboard-mode stack.)
+[^3]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/XTerm project. (2026). [XTerm Control Sequences](https://invisible-island.net/xterm/ctlseqs/ctlseqs.pdf). Invisible Island. Verified accessible (HTTP 200) 2026-09-02. (Mouse tracking modes and SGR encoding.)
+[^4]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Fullscreen rendering](https://code.claude.com/docs/en/fullscreen). Claude Code Documentation. Verified accessible (HTTP 200) 2026-09-02. (Mouse capture, tmux configuration, opt-outs, and renderer behavior.)
+[^5]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Mouse-tracking escape sequences leak into prompt input from new agent view](https://github.com/anthropics/claude-code/issues/58653). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Public user report with reproduction.)
+[^6]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Left arrow navigates to agents screen and breaks main session view on return](https://github.com/anthropics/claude-code/issues/75899). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Maintainer-reproduced public bug report.)
+[^7]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Mouse escape sequences leak into input prompt in tmux with SGR mouse mode](https://github.com/anthropics/claude-code/issues/30644). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Public tmux reproduction and workaround.)
+[^8]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Crash leaves the terminal in mouse-tracking mode](https://github.com/anthropics/claude-code/issues/84029). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Open, maintainer-reproduced report on abnormal-exit cleanup.)
+[^9]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Anthropic. (2026). [Claude Code changelog](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md). GitHub. Verified accessible (HTTP 200) 2026-09-02. (Current version and related shipped fixes.)
+[^10]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Mobile Shell. (2026). [Mosh: the mobile shell](https://mosh.org/). Mosh Project. Verified accessible (HTTP 200) 2026-09-02. (Architecture and mouse-mode support.)
+[^11]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/Mobile Shell. (2014). [Mouse mode gets triggered with Shift+Mouse in mosh+tmux but not SSH](https://github.com/mobile-shell/mosh/issues/566). GitHub issue tracker. Verified accessible (HTTP 200) 2026-09-02. (Historical public user report; not evidence of the present root cause.)
 
 ## Appendix: Provenance ledger
 
@@ -418,4 +418,4 @@ stacks. Which program left the flags pushed in that terminal tab was not recorde
 
 ---
 
-Source: [`docs/bugs/terminal-escape-sequence-leak.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/terminal-escape-sequence-leak.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/terminal-escape-sequence-leak.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/terminal-escape-sequence-leak.md). Generated from the repository; edits made here are overwritten.

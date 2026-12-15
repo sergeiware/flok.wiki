@@ -118,4 +118,4 @@ and must confirm the compaction from the transcript instead.
 
 ---
 
-Source: [`docs/plans/bare-path-pty-submission.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/bare-path-pty-submission.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/bare-path-pty-submission.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/bare-path-pty-submission.md). Generated from the repository; edits made here are overwritten.

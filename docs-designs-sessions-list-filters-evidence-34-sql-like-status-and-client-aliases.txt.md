@@ -13,4 +13,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/34-sql-like-status-and-client-aliases.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/34-sql-like-status-and-client-aliases.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/34-sql-like-status-and-client-aliases.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/34-sql-like-status-and-client-aliases.txt). Generated from the repository; edits made here are overwritten.

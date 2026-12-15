@@ -284,4 +284,4 @@ modules, five interpreter sites and four direnv sites, and had to preserve zsh p
 
 ---
 
-Source: [`docs/bugs/session-launch-missing-zsh-direnv.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/session-launch-missing-zsh-direnv.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/session-launch-missing-zsh-direnv.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/session-launch-missing-zsh-direnv.md). Generated from the repository; edits made here are overwritten.

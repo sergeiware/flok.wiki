@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/selected-tests-pre-push.added.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/changelog.d/selected-tests-pre-push.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/selected-tests-pre-push.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/selected-tests-pre-push.added.md). Generated from the repository; edits made here are overwritten.

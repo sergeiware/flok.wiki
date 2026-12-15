@@ -15,4 +15,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/06-client-claude-code.txt`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/06-client-claude-code.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/06-client-claude-code.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/06-client-claude-code.txt). Generated from the repository; edits made here are overwritten.

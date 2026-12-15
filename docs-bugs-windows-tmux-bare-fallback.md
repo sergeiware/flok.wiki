@@ -124,4 +124,4 @@ message should differ. The hint text and the exit path are separate concerns.
 
 ---
 
-Source: [`docs/bugs/windows-tmux-bare-fallback.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/windows-tmux-bare-fallback.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/windows-tmux-bare-fallback.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/windows-tmux-bare-fallback.md). Generated from the repository; edits made here are overwritten.

@@ -52,4 +52,4 @@ location is platform-branched and reads `%LOCALAPPDATA%` on Windows.
 
 ---
 
-Source: [`docs/tools/canonical-worktree-registry.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/tools/canonical-worktree-registry.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/canonical-worktree-registry.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/tools/canonical-worktree-registry.md). Generated from the repository; edits made here are overwritten.

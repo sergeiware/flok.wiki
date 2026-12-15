@@ -151,4 +151,4 @@ handling for records the migrator cannot safely read.
 
 ---
 
-Source: [`docs/bugs/session-migrate-worktree-ownership-stale.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/session-migrate-worktree-ownership-stale.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/session-migrate-worktree-ownership-stale.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/session-migrate-worktree-ownership-stale.md). Generated from the repository; edits made here are overwritten.

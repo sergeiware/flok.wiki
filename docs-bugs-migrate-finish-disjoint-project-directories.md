@@ -131,4 +131,4 @@ both the real filesystem transition and the finished ledger.
 
 ---
 
-Source: [`docs/bugs/migrate-finish-disjoint-project-directories.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrate-finish-disjoint-project-directories.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-finish-disjoint-project-directories.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-finish-disjoint-project-directories.md). Generated from the repository; edits made here are overwritten.

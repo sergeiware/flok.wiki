@@ -20,4 +20,4 @@ project-template's `template/docs/adr/template/`.
 
 ---
 
-Source: [`docs/adr/template/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/adr/template/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/README.md). Generated from the repository; edits made here are overwritten.

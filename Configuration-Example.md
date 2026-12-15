@@ -14,4 +14,4 @@
 
 ---
 
-Source: [`.env.example`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/.env.example). Generated from the repository; edits made here are overwritten.
+Source: [`.env.example`](https://github.com/iconosys/ai-cli-utils/blob/main/.env.example). Generated from the repository; edits made here are overwritten.

@@ -76,4 +76,4 @@ usage data has no realistic near-term path to return. The statusline now renders
 
 ---
 
-Source: [`docs/bugs/fable-statusline-unavailable.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/fable-statusline-unavailable.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/fable-statusline-unavailable.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/fable-statusline-unavailable.md). Generated from the repository; edits made here are overwritten.

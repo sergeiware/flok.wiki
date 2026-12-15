@@ -160,4 +160,4 @@ if resume and not bare:
 
 ---
 
-Source: [`docs/bugs/aicli-210-continue-silently-resumes-wrong-session.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/aicli-210-continue-silently-resumes-wrong-session.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/aicli-210-continue-silently-resumes-wrong-session.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/aicli-210-continue-silently-resumes-wrong-session.md). Generated from the repository; edits made here are overwritten.

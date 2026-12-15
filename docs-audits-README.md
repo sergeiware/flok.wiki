@@ -69,4 +69,4 @@ found nothing. Otherwise, default to at least Round 1 + Round 2.
 
 ---
 
-Source: [`docs/audits/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/audits/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/README.md). Generated from the repository; edits made here are overwritten.

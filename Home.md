@@ -9,7 +9,7 @@
 
 Unified AI session manager and automation toolkit for Claude Code, Antigravity (`agy`), pi, and Codex.
 
-<video src="https://raw.githubusercontent.com/sergeiwallace/ai-cli-utils/main/demo/demo-20260420-053045-1cdf560.mp4" autoplay loop muted playsinline width="100%"></video>
+<video src="https://raw.githubusercontent.com/iconosys/ai-cli-utils/main/demo/demo-20260420-053045-1cdf560.mp4" autoplay loop muted playsinline width="100%"></video>
 
 *Four iTerm2 panes: launching Claude Code (`ai c 1`), Antigravity (`ai g 1`), pi (`ai p 1`), and Codex (`ai cx 1`), then browsing active sessions with `ai ls` and checking token quota with `ai quota status`.*
 
@@ -82,8 +82,8 @@ See [CONTRIBUTING.md](Contributing) for development setup, testing, and contribu
 [MIT](License) -- AI CLI Utils Contributors
 
 The vendored Claude registration digest and its fixture are distributed under
-[Apache-2.0](https://github.com/sergeiwallace/ai-cli-utils/blob/main/LICENSE-Apache-2.0). See [the upstream notice](https://github.com/sergeiwallace/ai-cli-utils/blob/main/NOTICE.upstream).
+[Apache-2.0](https://github.com/iconosys/ai-cli-utils/blob/main/LICENSE-Apache-2.0). See [the upstream notice](https://github.com/iconosys/ai-cli-utils/blob/main/NOTICE.upstream).
 
 ---
 
-Source: [`README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.

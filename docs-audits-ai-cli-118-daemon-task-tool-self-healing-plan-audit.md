@@ -583,4 +583,4 @@ matrix output and the complete Appendix: Files Read / Appendix: Commands Run lis
 
 ---
 
-Source: [`docs/audits/ai-cli-118-daemon-task-tool-self-healing-plan-audit.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/audits/ai-cli-118-daemon-task-tool-self-healing-plan-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/ai-cli-118-daemon-task-tool-self-healing-plan-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/ai-cli-118-daemon-task-tool-self-healing-plan-audit.md). Generated from the repository; edits made here are overwritten.

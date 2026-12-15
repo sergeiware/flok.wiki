@@ -187,4 +187,4 @@ uv run --no-sync pytest -n 0 tests/test_session_lifecycle_script.py::test_given_
 
 ---
 
-Source: [`docs/bugs/mosh-stderr-before-launch-log.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/mosh-stderr-before-launch-log.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/mosh-stderr-before-launch-log.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/mosh-stderr-before-launch-log.md). Generated from the repository; edits made here are overwritten.

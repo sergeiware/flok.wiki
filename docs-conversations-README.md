@@ -13,4 +13,4 @@ Exported Claude Code session conversations (auto-generated).
 
 ---
 
-Source: [`docs/conversations/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/conversations/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/conversations/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/conversations/README.md). Generated from the repository; edits made here are overwritten.

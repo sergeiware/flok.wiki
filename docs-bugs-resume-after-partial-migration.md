@@ -73,4 +73,4 @@ already reverted.
 
 ---
 
-Source: [`docs/bugs/resume-after-partial-migration.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/resume-after-partial-migration.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/resume-after-partial-migration.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/resume-after-partial-migration.md). Generated from the repository; edits made here are overwritten.

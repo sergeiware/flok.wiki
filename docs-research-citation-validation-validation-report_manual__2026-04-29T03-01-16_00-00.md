@@ -28,4 +28,4 @@ _Run: 2026-04-29 05:44 UTC_
 
 ---
 
-Source: [`docs/research/citation-validation/validation-report_manual__2026-04-29T03-01-16_00-00.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/citation-validation/validation-report_manual__2026-04-29T03-01-16_00-00.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/citation-validation/validation-report_manual__2026-04-29T03-01-16_00-00.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/citation-validation/validation-report_manual__2026-04-29T03-01-16_00-00.md). Generated from the repository; edits made here are overwritten.

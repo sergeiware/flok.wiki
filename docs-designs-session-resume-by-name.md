@@ -204,4 +204,4 @@ so refusing it would break the label convention.
 
 ---
 
-Source: [`docs/designs/session-resume-by-name.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/designs/session-resume-by-name.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/session-resume-by-name.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/session-resume-by-name.md). Generated from the repository; edits made here are overwritten.

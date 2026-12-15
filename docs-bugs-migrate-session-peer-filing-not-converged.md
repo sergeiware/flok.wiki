@@ -113,4 +113,4 @@ writers share the store, the run has to act on what the re-read finds, within a 
 
 ---
 
-Source: [`docs/bugs/migrate-session-peer-filing-not-converged.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrate-session-peer-filing-not-converged.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-peer-filing-not-converged.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-session-peer-filing-not-converged.md). Generated from the repository; edits made here are overwritten.

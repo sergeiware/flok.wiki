@@ -178,4 +178,4 @@ because each push had failed fast, and only reading the push output showed that.
 
 ---
 
-Source: [`docs/bugs/registry-fixture-budgets-slow-host.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/registry-fixture-budgets-slow-host.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/registry-fixture-budgets-slow-host.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/registry-fixture-budgets-slow-host.md). Generated from the repository; edits made here are overwritten.

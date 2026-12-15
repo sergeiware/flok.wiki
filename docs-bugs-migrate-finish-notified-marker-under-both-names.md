@@ -145,4 +145,4 @@ protects nothing.
 
 ---
 
-Source: [`docs/bugs/migrate-finish-notified-marker-under-both-names.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrate-finish-notified-marker-under-both-names.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-finish-notified-marker-under-both-names.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-finish-notified-marker-under-both-names.md). Generated from the repository; edits made here are overwritten.

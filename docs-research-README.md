@@ -20,4 +20,4 @@ External investigation with citations and sources.
 
 ---
 
-Source: [`docs/research/README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/README.md). Generated from the repository; edits made here are overwritten.

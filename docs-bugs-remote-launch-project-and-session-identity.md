@@ -180,4 +180,4 @@ they are the last token. Reporting labels must use the same origin signal as nam
 
 ---
 
-Source: [`docs/bugs/remote-launch-project-and-session-identity.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/remote-launch-project-and-session-identity.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/remote-launch-project-and-session-identity.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/remote-launch-project-and-session-identity.md). Generated from the repository; edits made here are overwritten.

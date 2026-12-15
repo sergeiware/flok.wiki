@@ -90,4 +90,4 @@ fails with the CI error, `FileExistsError: ... test_inner_given_a_shared_tmp_0/f
 
 ---
 
-Source: [`docs/bugs/pytest-tmp-path-reused-after-delete.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/pytest-tmp-path-reused-after-delete.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/pytest-tmp-path-reused-after-delete.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/pytest-tmp-path-reused-after-delete.md). Generated from the repository; edits made here are overwritten.

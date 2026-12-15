@@ -539,4 +539,4 @@ Adding more color variants requires either: (a) additional iTerm2 Dynamic Profil
 
 ---
 
-Source: [`docs/bugs/iterm2-title-color-system.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/iterm2-title-color-system.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/iterm2-title-color-system.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/iterm2-title-color-system.md). Generated from the repository; edits made here are overwritten.

@@ -18,4 +18,4 @@ Please do not open a public GitHub issue for security vulnerabilities.
 
 ---
 
-Source: [`SECURITY.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/SECURITY.md). Generated from the repository; edits made here are overwritten.
+Source: [`SECURITY.md`](https://github.com/iconosys/ai-cli-utils/blob/main/SECURITY.md). Generated from the repository; edits made here are overwritten.

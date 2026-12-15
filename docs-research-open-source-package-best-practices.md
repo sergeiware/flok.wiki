@@ -568,4 +568,4 @@ These projects demonstrate professional open-source practices that a solo mainta
 
 ---
 
-Source: [`docs/research/open-source-package-best-practices.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/open-source-package-best-practices.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/open-source-package-best-practices.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/open-source-package-best-practices.md). Generated from the repository; edits made here are overwritten.

@@ -50,4 +50,4 @@ the same naming check even when it does not execute the filesystem operation.
 
 ---
 
-Source: [`docs/bugs/adoption-naming-registration.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/adoption-naming-registration.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/adoption-naming-registration.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/adoption-naming-registration.md). Generated from the repository; edits made here are overwritten.

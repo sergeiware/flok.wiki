@@ -319,4 +319,4 @@ During the audit of bare subprocess calls, a THIRD, PRE-EXISTING gap was found:
 
 ---
 
-Source: [`docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md). Generated from the repository; edits made here are overwritten.

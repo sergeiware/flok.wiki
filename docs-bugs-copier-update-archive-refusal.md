@@ -55,9 +55,9 @@ The preflight covered successful archive lookups. The reproduced failure occurs 
 
 ## Fix
 
-[The isolated Copier updater](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/copier_update.py) checks push failures before creating a recovery anchor. An explicit archive or read-only refusal counts as a skip if the temporary checkout is clean and cleanup succeeds. A bare permission denial still enters recovery. A dirty checkout also follows the recovery path.
+[The isolated Copier updater](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/copier_update.py) checks push failures before creating a recovery anchor. An explicit archive or read-only refusal counts as a skip if the temporary checkout is clean and cleanup succeeds. A bare permission denial still enters recovery. A dirty checkout also follows the recovery path.
 
-The existing migration detector now lives in [the Git transport module](https://github.com/sergeiwallace/ai-cli-utils/blob/main/src/ai_cli/git_transport.py). The caller search found one existing consumer in migration publishing, which keeps its broader forbidden-response handling. Both Copier publication routes already share the isolated recovery boundary. The fix adds no configuration or CLI options.
+The existing migration detector now lives in [the Git transport module](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/git_transport.py). The caller search found one existing consumer in migration publishing, which keeps its broader forbidden-response handling. Both Copier publication routes already share the isolated recovery boundary. The fix adds no configuration or CLI options.
 
 ## Verification
 
@@ -93,4 +93,4 @@ Archive preflight coverage needs a companion test for an explicit refusal at pub
 
 ---
 
-Source: [`docs/bugs/copier-update-archive-refusal.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/copier-update-archive-refusal.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/copier-update-archive-refusal.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/copier-update-archive-refusal.md). Generated from the repository; edits made here are overwritten.

@@ -8,7 +8,7 @@ template_version: "plan-1.0.0"
 stub: false
 ---
 
-<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/relative-path>)
+<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/relative-path>)
      with plain link text, NO backticks. Cross-repo links carry a local relative link AND a GitHub URL.
      Never use the vscode://file scheme. -->
 
@@ -753,4 +753,4 @@ the proof it needs is the poller's last pass, no older than five minutes.
 
 ---
 
-Source: [`docs/plans/ai-cli-6xyr-session-migrate-carries-every-artifact-plan.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/ai-cli-6xyr-session-migrate-carries-every-artifact-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/ai-cli-6xyr-session-migrate-carries-every-artifact-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/ai-cli-6xyr-session-migrate-carries-every-artifact-plan.md). Generated from the repository; edits made here are overwritten.

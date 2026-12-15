@@ -1175,4 +1175,4 @@ after their move; scripts that already use the new path are left untouched.
 
 ---
 
-Source: [`docs/tools/cc-session-adoption.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/tools/cc-session-adoption.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/cc-session-adoption.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/tools/cc-session-adoption.md). Generated from the repository; edits made here are overwritten.

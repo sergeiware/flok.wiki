@@ -56,4 +56,4 @@
 
 ---
 
-Source: [`docs/test/uat-template.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/test/uat-template.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/test/uat-template.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/test/uat-template.md). Generated from the repository; edits made here are overwritten.

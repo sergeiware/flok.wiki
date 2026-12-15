@@ -182,4 +182,4 @@ Two corollaries worth keeping:
 
 ---
 
-Source: [`docs/bugs/ai-cli-aob3-child-exit-status-discarded-when-already-reaped.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-aob3-child-exit-status-discarded-when-already-reaped.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-aob3-child-exit-status-discarded-when-already-reaped.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-aob3-child-exit-status-discarded-when-already-reaped.md). Generated from the repository; edits made here are overwritten.

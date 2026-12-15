@@ -51,4 +51,4 @@ candidate title alone cannot establish that a migration is possible.
 
 ---
 
-Source: [`docs/bugs/migration-name-preview.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migration-name-preview.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migration-name-preview.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migration-name-preview.md). Generated from the repository; edits made here are overwritten.

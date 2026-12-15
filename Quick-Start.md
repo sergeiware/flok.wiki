@@ -35,4 +35,4 @@ ai sync push
 
 ---
 
-Source: [`README.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.

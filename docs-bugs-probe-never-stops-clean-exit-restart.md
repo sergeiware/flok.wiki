@@ -86,4 +86,4 @@ Real entry point: the generated supervisor script, run in an isolated tmux pane 
 
 ---
 
-Source: [`docs/bugs/probe-never-stops-clean-exit-restart.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/probe-never-stops-clean-exit-restart.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/probe-never-stops-clean-exit-restart.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/probe-never-stops-clean-exit-restart.md). Generated from the repository; edits made here are overwritten.

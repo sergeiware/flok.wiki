@@ -110,6 +110,7 @@
 - [Session Migration Leaves Worktree Ownership Stale](docs-bugs-session-migrate-worktree-ownership-stale) (`docs/bugs/session-migrate-worktree-ownership-stale.md`)
 - [Session migration recovery and truthful completion](docs-bugs-session-migration-recovery) (`docs/bugs/session-migration-recovery.md`)
 - [Session artifact naming validation](docs-bugs-session-naming-validation) (`docs/bugs/session-naming-validation.md`)
+- [Session registration retry after a transient failure](docs-bugs-session-registration-retry) (`docs/bugs/session-registration-retry.md`)
 - [Vanished local sessions retained a running record](docs-bugs-stale-running-records) (`docs/bugs/stale-running-records.md`)
 - [The stale-session reaper was never started automatically](docs-bugs-stale-session-reaper-not-auto-started) (`docs/bugs/stale-session-reaper-not-auto-started.md`)
 - [ai sessions list kept rows for sessions that were gone, renamed or retired](docs-bugs-stale-session-rows) (`docs/bugs/stale-session-rows.md`)

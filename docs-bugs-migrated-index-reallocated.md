@@ -68,4 +68,4 @@ allocation with ledger evidence and a moved worktree.
 
 ---
 
-Source: [`docs/bugs/migrated-index-reallocated.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/migrated-index-reallocated.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrated-index-reallocated.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrated-index-reallocated.md). Generated from the repository; edits made here are overwritten.

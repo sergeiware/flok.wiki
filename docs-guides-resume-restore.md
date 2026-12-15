@@ -82,4 +82,4 @@ the Codex publisher.
 
 ---
 
-Source: [`docs/guides/resume-restore.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/guides/resume-restore.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/guides/resume-restore.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/guides/resume-restore.md). Generated from the repository; edits made here are overwritten.

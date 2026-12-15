@@ -253,7 +253,7 @@ A new client version needs verified event and hook fixtures before enablement.
 #### Version 1 hook trust boundary
 
 `ai internal codex-hook-contract` prints the document in
-[codex_hook_contract_v1.json](https://github.com/sergeiwallace/ai-cli-utils/blob/main/tests/fixtures/codex_hook_contract_v1.json).
+[codex_hook_contract_v1.json](https://github.com/iconosys/ai-cli-utils/blob/main/tests/fixtures/codex_hook_contract_v1.json).
 Launch adapters own the declaration here; the policy installer owns approvals in its
 separate repository. Both sides must replay this fixture. Its fields are
 `schema_version`, `supported_client_versions`, `event`, `command`, `declaration`,
@@ -346,7 +346,7 @@ The exec trampoline also starts a local attestation bridge before starting the T
 when `TMUX_PANE` is present. This does not change the version 2 slot record or the
 hook trust contract. A separate version 1 publication lives beside the slot record:
 `<slot>.codex.<generation>.control-v1.json`. Its reciprocal wire fixture is
-[codex_control_contract_v1.json](https://github.com/sergeiwallace/ai-cli-utils/blob/main/tests/fixtures/codex_control_contract_v1.json).
+[codex_control_contract_v1.json](https://github.com/iconosys/ai-cli-utils/blob/main/tests/fixtures/codex_control_contract_v1.json).
 The generation is a SHA-256 digest of the current launch token; the token itself is
 never published there. The publication names the slot record, Unix socket, pane,
 owner and listener, with PID and six-decimal psutil creation time for both processes.
@@ -400,7 +400,7 @@ This adds no installer configuration, package dependency, or native control sock
 - When a non-Codex client launches, its existing behavior shall be preserved.
 
 The reciprocal boundary fixture is
-[codex_session_identity_v1.json](https://github.com/sergeiwallace/ai-cli-utils/blob/main/tests/fixtures/codex_session_identity_v1.json).
+[codex_session_identity_v1.json](https://github.com/iconosys/ai-cli-utils/blob/main/tests/fixtures/codex_session_identity_v1.json).
 It records input/output identity, client version, execution mode, route and an explicit
 unknown live-canary result. Local tests replay the actual callback command, collision
 dispatch with and without a queued prompt, and a synthetic client in an isolated tmux
@@ -440,4 +440,4 @@ reaching the generated list fails CI. No such token appears at 3 to 4 letters.
 
 ---
 
-Source: [`docs/plans/session-name-identifiers-phase-3-notes.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/plans/session-name-identifiers-phase-3-notes.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/session-name-identifiers-phase-3-notes.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/session-name-identifiers-phase-3-notes.md). Generated from the repository; edits made here are overwritten.

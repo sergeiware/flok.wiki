@@ -240,4 +240,4 @@ _1 DOI citations: 0 PASS, 1 EXISTENCE_ONLY, 0 WARN, 0 FAIL_
 
 ---
 
-Source: [`docs/research/citation-validation/validation-report_manual__2026-12-12.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/research/citation-validation/validation-report_manual__2026-12-12.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/citation-validation/validation-report_manual__2026-12-12.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/citation-validation/validation-report_manual__2026-12-12.md). Generated from the repository; edits made here are overwritten.

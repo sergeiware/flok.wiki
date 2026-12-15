@@ -146,4 +146,4 @@ supervisor restart.
 
 ---
 
-Source: [`docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-36nc-child-body-bad-file-descriptor.md). Generated from the repository; edits made here are overwritten.

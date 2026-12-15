@@ -79,4 +79,4 @@ to stay paused for a caller that paused it.
 
 ---
 
-Source: [`docs/bugs/whole-tree-plan-cpu-bound.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/whole-tree-plan-cpu-bound.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/whole-tree-plan-cpu-bound.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/whole-tree-plan-cpu-bound.md). Generated from the repository; edits made here are overwritten.

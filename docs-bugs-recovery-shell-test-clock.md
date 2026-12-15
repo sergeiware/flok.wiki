@@ -65,4 +65,4 @@ After grouping the terminal tests, three consecutive runs of
 
 ---
 
-Source: [`docs/bugs/recovery-shell-test-clock.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/recovery-shell-test-clock.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/recovery-shell-test-clock.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/recovery-shell-test-clock.md). Generated from the repository; edits made here are overwritten.

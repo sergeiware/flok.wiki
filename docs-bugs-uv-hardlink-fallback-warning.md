@@ -116,4 +116,4 @@ update, and the payoff is eliminating a standing false alarm.
 
 ---
 
-Source: [`docs/bugs/uv-hardlink-fallback-warning.md`](https://github.com/sergeiwallace/ai-cli-utils/blob/main/docs/bugs/uv-hardlink-fallback-warning.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/uv-hardlink-fallback-warning.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/uv-hardlink-fallback-warning.md). Generated from the repository; edits made here are overwritten.
