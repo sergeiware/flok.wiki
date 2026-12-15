@@ -13,6 +13,7 @@
 - [0e3nx exit session exited registration.fixed](changelog.d-0e3nx-exit-session-exited-registration.fixed) (`changelog.d/0e3nx-exit-session-exited-registration.fixed.md`)
 - [2f6lq retry warning and sideband.fixed](changelog.d-2f6lq-retry-warning-and-sideband.fixed) (`changelog.d/2f6lq-retry-warning-and-sideband.fixed.md`)
 - [38woc planned reset bound colour.fixed](changelog.d-38woc-planned-reset-bound-colour.fixed) (`changelog.d/38woc-planned-reset-bound-colour.fixed.md`)
+- [3ktyg move unlanded old slot.fixed](changelog.d-3ktyg-move-unlanded-old-slot.fixed) (`changelog.d/3ktyg-move-unlanded-old-slot.fixed.md`)
 - [4jh5j health act mode.added](changelog.d-4jh5j-health-act-mode.added) (`changelog.d/4jh5j-health-act-mode.added.md`)
 - [4jh5j metric unknown scope.fixed](changelog.d-4jh5j-metric-unknown-scope.fixed) (`changelog.d/4jh5j-metric-unknown-scope.fixed.md`)
 - [4jh5j process start ledger.fixed](changelog.d-4jh5j-process-start-ledger.fixed) (`changelog.d/4jh5j-process-start-ledger.fixed.md`)
