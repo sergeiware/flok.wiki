@@ -137,6 +137,7 @@ section of the [CLI reference](CLI-Reference).
 | [`ai notifications log`](CLI-Reference#ai-notifications-log) | Show notification history |
 | [`ai notifications send`](CLI-Reference#ai-notifications-send) | Send a notification through the configured channels |
 | [`ai p`](CLI-Reference#ai-p) | Launch a Pi session |
+| [`ai pr-sweep`](CLI-Reference#ai-pr-sweep) | List open organization PRs past an age and route each to its repo's owner |
 | [`ai probe-transcripts`](CLI-Reference#ai-probe-transcripts) | Session names: prove each installed client's transcript probe answers present, absent and unknown |
 | [`ai ps`](CLI-Reference#ai-ps) | Process hygiene — show/kill stale ai-cli processes. |
 | [`ai ps clean`](CLI-Reference#ai-ps-clean) | Kill orphaned processes after a confirmation prompt; suspect ones only with -f/--force |
