@@ -249,6 +249,7 @@
 - [session worktree private venv.fixed](changelog.d-session-worktree-private-venv.fixed) (`changelog.d/session-worktree-private-venv.fixed.md`)
 - [sessions census command.added](changelog.d-sessions-census-command.added) (`changelog.d/sessions-census-command.added.md`)
 - [sessions list filters columns.added](changelog.d-sessions-list-filters-columns.added) (`changelog.d/sessions-list-filters-columns.added.md`)
+- [sessions list grouping and metadata.changed](changelog.d-sessions-list-grouping-and-metadata.changed) (`changelog.d/sessions-list-grouping-and-metadata.changed.md`)
 - [sessions prune.added](changelog.d-sessions-prune.added) (`changelog.d/sessions-prune.added.md`)
 - [setup anywhere.changed](changelog.d-setup-anywhere.changed) (`changelog.d/setup-anywhere.changed.md`)
 - [show launch logs.added](changelog.d-show-launch-logs.added) (`changelog.d/show-launch-logs.added.md`)
