@@ -144,6 +144,7 @@
 - [migrate session keeps own name.fixed](changelog.d-migrate-session-keeps-own-name.fixed) (`changelog.d/migrate-session-keeps-own-name.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
 - [migration store publish.fixed](changelog.d-migration-store-publish.fixed) (`changelog.d/migration-store-publish.fixed.md`)
+- [n6s4 unregistered old slots.fixed](changelog.d-n6s4-unregistered-old-slots.fixed) (`changelog.d/n6s4-unregistered-old-slots.fixed.md`)
 - [name reconcile triggers.added](changelog.d-name-reconcile-triggers.added) (`changelog.d/name-reconcile-triggers.added.md`)
 - [narrow pane ends session.fixed](changelog.d-narrow-pane-ends-session.fixed) (`changelog.d/narrow-pane-ends-session.fixed.md`)
 - [no countdown when restarts off.fixed](changelog.d-no-countdown-when-restarts-off.fixed) (`changelog.d/no-countdown-when-restarts-off.fixed.md`)
