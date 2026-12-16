@@ -20,6 +20,7 @@
 - [5tg9 hook timeout.fixed](changelog.d-5tg9-hook-timeout.fixed) (`changelog.d/5tg9-hook-timeout.fixed.md`)
 - [6koip restore timeout tree kill.fixed](changelog.d-6koip-restore-timeout-tree-kill.fixed) (`changelog.d/6koip-restore-timeout-tree-kill.fixed.md`)
 - [6odm host container canonical.fixed](changelog.d-6odm-host-container-canonical.fixed) (`changelog.d/6odm-host-container-canonical.fixed.md`)
+- [8s9g2 cdp keyring guard.fixed](changelog.d-8s9g2-cdp-keyring-guard.fixed) (`changelog.d/8s9g2-cdp-keyring-guard.fixed.md`)
 - [AI CLI 1inov slot record umask.fixed](changelog.d-AI-CLI-1inov-slot-record-umask.fixed) (`changelog.d/AI-CLI-1inov-slot-record-umask.fixed.md`)
 - [agent startup diagnostics.fixed](changelog.d-agent-startup-diagnostics.fixed) (`changelog.d/agent-startup-diagnostics.fixed.md`)
 - [agent wake ensure shape.fixed](changelog.d-agent-wake-ensure-shape.fixed) (`changelog.d/agent-wake-ensure-shape.fixed.md`)
