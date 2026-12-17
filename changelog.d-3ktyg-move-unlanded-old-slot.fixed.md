@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/3ktyg-move-unlanded-old-slot.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/3ktyg-move-unlanded-old-slot.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/3ktyg-move-unlanded-old-slot.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/3ktyg-move-unlanded-old-slot.fixed.md). Generated from the repository; edits made here are overwritten.

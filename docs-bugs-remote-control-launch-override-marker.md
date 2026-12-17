@@ -361,4 +361,4 @@ marker was absent fleet-wide or that the launch contract had changed.
 
 ---
 
-Source: [`docs/bugs/remote-control-launch-override-marker.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/remote-control-launch-override-marker.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/remote-control-launch-override-marker.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/remote-control-launch-override-marker.md). Generated from the repository; edits made here are overwritten.

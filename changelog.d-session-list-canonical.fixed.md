@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/session-list-canonical.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/session-list-canonical.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/session-list-canonical.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/session-list-canonical.fixed.md). Generated from the repository; edits made here are overwritten.

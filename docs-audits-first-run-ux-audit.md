@@ -71,4 +71,4 @@ Windows needs the same walkthrough on its own host. It is tracked as its own iss
 
 ---
 
-Source: [`docs/audits/first-run-ux-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/first-run-ux-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/first-run-ux-audit.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/first-run-ux-audit.md). Generated from the repository; edits made here are overwritten.

@@ -268,4 +268,4 @@ Both are the same command. On demand (no flag) it honours `on_demand`, opens the
 
 ---
 
-Source: [`docs/iterm2-persistence.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/iterm2-persistence.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/iterm2-persistence.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/iterm2-persistence.md). Generated from the repository; edits made here are overwritten.

@@ -796,4 +796,4 @@ IMPORTANT: Verify ALL claims against iTerm2 documentation. Tag unverifiable clai
 
 ---
 
-Source: [`docs/research/iterm2-fleet-management-config.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/iterm2-fleet-management-config.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/iterm2-fleet-management-config.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/iterm2-fleet-management-config.md). Generated from the repository; edits made here are overwritten.

@@ -28,4 +28,4 @@ The tests no longer use libtmux's `new_session` for setup. A helper runs `new-se
 
 ---
 
-Source: [`docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-5jcep-macos-libtmux-new-session-record.md). Generated from the repository; edits made here are overwritten.

@@ -1330,4 +1330,4 @@ file:line for every claim.
 
 ---
 
-Source: [`docs/audits/ai-cli-208-session-naming-casing-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/ai-cli-208-session-naming-casing-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/ai-cli-208-session-naming-casing-audit.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/ai-cli-208-session-naming-casing-audit.md). Generated from the repository; edits made here are overwritten.

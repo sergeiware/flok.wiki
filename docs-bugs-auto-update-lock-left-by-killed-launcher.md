@@ -81,4 +81,4 @@ check for liveness.
 
 ---
 
-Source: [`docs/bugs/auto-update-lock-left-by-killed-launcher.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/auto-update-lock-left-by-killed-launcher.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/auto-update-lock-left-by-killed-launcher.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/auto-update-lock-left-by-killed-launcher.md). Generated from the repository; edits made here are overwritten.

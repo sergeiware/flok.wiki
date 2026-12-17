@@ -1048,4 +1048,4 @@ this audit file; do not modify source, tests, design, or the closed design audit
 
 ---
 
-Source: [`docs/audits/stale-session-reaper-implementation-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/stale-session-reaper-implementation-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/stale-session-reaper-implementation-audit.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/stale-session-reaper-implementation-audit.md). Generated from the repository; edits made here are overwritten.

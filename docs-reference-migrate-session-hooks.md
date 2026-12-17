@@ -270,4 +270,4 @@ runs both steps again and exits 0.
 
 ---
 
-Source: [`docs/reference/migrate-session-hooks.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/reference/migrate-session-hooks.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/reference/migrate-session-hooks.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/reference/migrate-session-hooks.md). Generated from the repository; edits made here are overwritten.

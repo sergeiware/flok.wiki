@@ -2087,4 +2087,4 @@ No test suite, target edit, filesystem write, or outward action was performed.
 
 ---
 
-Source: [`docs/audits/single-source-cli-docs-audit.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/single-source-cli-docs-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/single-source-cli-docs-audit.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/single-source-cli-docs-audit.md). Generated from the repository; edits made here are overwritten.

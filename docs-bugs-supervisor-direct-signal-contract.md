@@ -159,4 +159,4 @@ to detect unowned processes across the complete suite.
 
 ---
 
-Source: [`docs/bugs/supervisor-direct-signal-contract.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/supervisor-direct-signal-contract.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/supervisor-direct-signal-contract.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/supervisor-direct-signal-contract.md). Generated from the repository; edits made here are overwritten.

@@ -70,4 +70,4 @@ and checks that no `*.lock` is left. It fails at the base commit and passes with
 
 ---
 
-Source: [`docs/bugs/git-timeout-leaves-children-running.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/git-timeout-leaves-children-running.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/git-timeout-leaves-children-running.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/git-timeout-leaves-children-running.md). Generated from the repository; edits made here are overwritten.

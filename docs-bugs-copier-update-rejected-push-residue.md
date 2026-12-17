@@ -151,4 +151,4 @@ path needs direct coverage so a future simplification cannot trade residue reduc
 
 ---
 
-Source: [`docs/bugs/copier-update-rejected-push-residue.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/copier-update-rejected-push-residue.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/copier-update-rejected-push-residue.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/copier-update-rejected-push-residue.md). Generated from the repository; edits made here are overwritten.

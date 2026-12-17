@@ -75,4 +75,4 @@ evidence; the status is not, and a process killed from outside leaves nothing el
 
 ---
 
-Source: [`docs/bugs/name-registry-git-failure-drops-exit-status.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/name-registry-git-failure-drops-exit-status.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/name-registry-git-failure-drops-exit-status.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/name-registry-git-failure-drops-exit-status.md). Generated from the repository; edits made here are overwritten.

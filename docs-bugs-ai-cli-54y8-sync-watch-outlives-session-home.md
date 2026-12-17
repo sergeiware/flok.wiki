@@ -124,4 +124,4 @@ in one place, and it needs no new configuration.
 
 ---
 
-Source: [`docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-54y8-sync-watch-outlives-session-home.md). Generated from the repository; edits made here are overwritten.

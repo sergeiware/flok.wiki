@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/relaunch-liveness-all-sockets.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/relaunch-liveness-all-sockets.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/relaunch-liveness-all-sockets.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/relaunch-liveness-all-sockets.fixed.md). Generated from the repository; edits made here are overwritten.

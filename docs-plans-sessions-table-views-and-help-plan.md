@@ -171,4 +171,4 @@ a real bare Git remote for snapshots. Each is red on 81b73854 and green on the b
 
 ---
 
-Source: [`docs/plans/sessions-table-views-and-help-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/sessions-table-views-and-help-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/sessions-table-views-and-help-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/sessions-table-views-and-help-plan.md). Generated from the repository; edits made here are overwritten.

@@ -149,4 +149,4 @@ this proposal.
 
 ---
 
-Source: [`docs/bugs/aicli145-store-divergence-reconciliation-proposal.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/aicli145-store-divergence-reconciliation-proposal.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/aicli145-store-divergence-reconciliation-proposal.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/aicli145-store-divergence-reconciliation-proposal.md). Generated from the repository; edits made here are overwritten.

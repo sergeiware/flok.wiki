@@ -564,7 +564,7 @@ The audit asked for a decision: run a second extraction pass, or retire the size
 
 ### The ratchet
 
-[config/module-size.toml](https://github.com/iconosys/ai-cli-utils/blob/main/config/module-size.toml) holds a line ceiling per module, starting with `main.py` at its length on the decision date. [tests/test_module_size_ratchet.py](https://github.com/iconosys/ai-cli-utils/blob/main/tests/test_module_size_ratchet.py) fails when a module is over its ceiling, and fails again when it has shrunk more than `slack` lines (200) under it, so each extraction lowers the ceiling in the same change. A scanner row in [config/test-selection.toml](https://github.com/iconosys/ai-cli-utils/blob/main/config/test-selection.toml) selects that test for every change to `main.py` or the ceiling file.
+[config/module-size.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/config/module-size.toml) holds a line ceiling per module, starting with `main.py` at its length on the decision date. [tests/test_module_size_ratchet.py](https://github.com/sergeiware/ai-cli-utils/blob/main/tests/test_module_size_ratchet.py) fails when a module is over its ceiling, and fails again when it has shrunk more than `slack` lines (200) under it, so each extraction lowers the ceiling in the same change. A scanner row in [config/test-selection.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/config/test-selection.toml) selects that test for every change to `main.py` or the ceiling file.
 
 ### Extraction phases
 
@@ -695,4 +695,4 @@ All batches on `feature/main-py-refactor` branch. Each batch is a separate commi
 
 ---
 
-Source: [`docs/plans/main-py-refactor-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/main-py-refactor-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/main-py-refactor-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/main-py-refactor-plan.md). Generated from the repository; edits made here are overwritten.

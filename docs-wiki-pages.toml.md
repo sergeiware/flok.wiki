@@ -241,4 +241,4 @@ reason = "Packaged data files (icons, name lists, output settings)"
 
 ---
 
-Source: [`docs/wiki/pages.toml`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/wiki/pages.toml). Generated from the repository; edits made here are overwritten.
+Source: [`docs/wiki/pages.toml`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/wiki/pages.toml). Generated from the repository; edits made here are overwritten.

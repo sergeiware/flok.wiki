@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/codex-managed-skill-recovery.changed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/codex-managed-skill-recovery.changed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/codex-managed-skill-recovery.changed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/codex-managed-skill-recovery.changed.md). Generated from the repository; edits made here are overwritten.

@@ -20,4 +20,4 @@ loader is a real regression.
 
 ---
 
-Source: [`docs/adr/template/0007-envrc-secrets-loader-guard.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/0007-envrc-secrets-loader-guard.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0007-envrc-secrets-loader-guard.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0007-envrc-secrets-loader-guard.md). Generated from the repository; edits made here are overwritten.

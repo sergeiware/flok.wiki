@@ -337,4 +337,4 @@ Autonomous review of the completed work:
 
 ---
 
-Source: [`docs/plans/open-source-professionalization-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/open-source-professionalization-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/open-source-professionalization-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/open-source-professionalization-plan.md). Generated from the repository; edits made here are overwritten.

@@ -789,4 +789,4 @@ The approved topology makes the time-critical safety property a process-lifetime
 
 ---
 
-Source: [`docs/designs/stale-session-reaper.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/stale-session-reaper.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/stale-session-reaper.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/stale-session-reaper.md). Generated from the repository; edits made here are overwritten.

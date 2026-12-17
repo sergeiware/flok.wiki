@@ -650,4 +650,4 @@ helpful error if tmux is not found, rather than crashing with a cryptic subproce
 
 ---
 
-Source: [`docs/plans/windows-support-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/windows-support-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/windows-support-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/windows-support-plan.md). Generated from the repository; edits made here are overwritten.

@@ -286,4 +286,4 @@ into a shell outside `ai` stays broken, which is why `ai doctor` prints the exac
 
 ---
 
-Source: [`docs/bugs/ai-cli-i2ih-tmux-missing-shared-library-disables-launcher.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-i2ih-tmux-missing-shared-library-disables-launcher.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-i2ih-tmux-missing-shared-library-disables-launcher.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-i2ih-tmux-missing-shared-library-disables-launcher.md). Generated from the repository; edits made here are overwritten.

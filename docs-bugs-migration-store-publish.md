@@ -91,7 +91,7 @@ CLI reproduction uses a fake issue store and publisher.
 
 ## Verification
 
-The fake-publisher CLI tests in [test_session_migrate_publish.py](https://github.com/iconosys/ai-cli-utils/blob/main/tests/test_session_migrate_publish.py)
+The fake-publisher CLI tests in [test_session_migrate_publish.py](https://github.com/sergeiware/ai-cli-utils/blob/main/tests/test_session_migrate_publish.py)
 were run against the original implementation. They observed publishing after a
 lost assignee race, touching stores named by the manifest, blocking on read-only
 and forbidden remotes, printing spinner frames, and launching without a verified
@@ -137,4 +137,4 @@ were run against the original implementation. They observed publishing after a
 
 ---
 
-Source: [`docs/bugs/migration-store-publish.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migration-store-publish.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migration-store-publish.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migration-store-publish.md). Generated from the repository; edits made here are overwritten.

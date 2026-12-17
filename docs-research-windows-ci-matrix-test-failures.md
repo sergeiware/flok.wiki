@@ -367,59 +367,59 @@ version and reclassify only the residuals. Prioritize:
 
 ## Sources
 
-[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). README: Windows installation and unsupported features: `README.md`, lines 67-115 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Defines MSYS2, Git Bash, tmux installation, and the three exclusions.)
+[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). README: Windows installation and unsupported features: `README.md`, lines 67-115 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Defines MSYS2, Git Bash, tmux installation, and the three exclusions.)
 
-[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Windows support plan: scope, shell decision, and test strategy: `docs/plans/windows-support-plan.md`, lines 26-59 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (States Git Bash/tmux scope and no-skipping intent; later sections contain the CI acceptance criteria.)
+[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Windows support plan: scope, shell decision, and test strategy: `docs/plans/windows-support-plan.md`, lines 26-59 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (States Git Bash/tmux scope and no-skipping intent; later sections contain the CI acceptance criteria.)
 
-[^3]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Inaugural Windows Python 3.11 job: GitHub Actions run 24938795498, job 73028901439. GitHub Actions. Verified accessible (HTTP 200; logs expired) 2026-08-15. (Shows the six-hour timeout.)
+[^3]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Inaugural Windows Python 3.11 job: GitHub Actions run 24938795498, job 73028901439. GitHub Actions. Verified accessible (HTTP 200; logs expired) 2026-08-15. (Shows the six-hour timeout.)
 
-[^4]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Current Windows Python 3.12 job: GitHub Actions run 31923968515, job 95108445636. GitHub Actions. Verified accessible (HTTP 200; logs sign-in gated) 2026-08-15. (Shows pytest exit 1 and 3m32s duration.)
+[^4]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Current Windows Python 3.12 job: GitHub Actions run 31923968515, job 95108445636. GitHub Actions. Verified accessible (HTTP 200; logs sign-in gated) 2026-08-15. (Shows pytest exit 1 and 3m32s duration.)
 
-[^5]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CI workflow Windows matrix: `.github/workflows/ci.yml`, lines 49-60 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Defines runner, versions, setup, and pytest command.)
+[^5]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CI workflow Windows matrix: `.github/workflows/ci.yml`, lines 49-60 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Defines runner, versions, setup, and pytest command.)
 
-[^6]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Commit adding Windows support and CI: commit `085cc323`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Introduced the Windows matrix on 2026-04-25.)
+[^6]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Commit adding Windows support and CI: commit `085cc323`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Introduced the Windows matrix on 2026-04-25.)
 
-[^7]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-07-20 Windows Python 3.12 job: GitHub Actions run 29732074860, job 88318624788. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled dependency-sync failure.)
+[^7]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-07-20 Windows Python 3.12 job: GitHub Actions run 29732074860, job 88318624788. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled dependency-sync failure.)
 
-[^8]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-07-29 Windows Python 3.11 job: GitHub Actions run 30490667399, job 90707467361. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled checkout failure.)
+[^8]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-07-29 Windows Python 3.11 job: GitHub Actions run 30490667399, job 90707467361. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled checkout failure.)
 
-[^9]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-08-08 Windows Python 3.11 job: GitHub Actions run 31239420003, job 93057740069. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled matrix failure before the current run.)
+[^9]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). 2026-08-08 Windows Python 3.11 job: GitHub Actions run 31239420003, job 93057740069. GitHub Actions. Verified accessible (HTTP 200) 2026-08-15. (Sampled matrix failure before the current run.)
 
-[^10]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Main-branch CI run history: the `ci.yml` workflow's runs on `main`. GitHub Actions. Verified accessible (HTTP 200; partial dynamic rendering) 2026-08-15. (Shows 953 workflow results and recent main runs.)
+[^10]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub. (2026). Main-branch CI run history: the `ci.yml` workflow's runs on `main`. GitHub Actions. Verified accessible (HTTP 200; partial dynamic rendering) 2026-08-15. (Shows 953 workflow results and recent main runs.)
 
-[^11]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Generated launch-script writer: `src/ai_cli/main.py`, lines 706-721 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Read/write calls omit encoding.)
+[^11]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Generated launch-script writer: `src/ai_cli/main.py`, lines 706-721 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Read/write calls omit encoding.)
 
-[^12]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Generated session script status symbols: `src/ai_cli/session_script.py`, lines 408-427 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Contains non-ASCII symbols written by the helper.)
+[^12]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Generated session script status symbols: `src/ai_cli/session_script.py`, lines 408-427 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Contains non-ASCII symbols written by the helper.)
 
-[^13]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [Pathlib `read_text` and `write_text`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.read_text). Python documentation. Verified accessible (HTTP 200) 2026-08-15. (Documents locale-dependent default encoding.)
+[^13]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [Pathlib `read_text` and `write_text`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.read_text). Python documentation. Verified accessible (HTTP 200) 2026-08-15. (Documents locale-dependent default encoding.)
 
-[^14]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Tmux stderr decode path: `src/ai_cli/main.py`, lines 2415-2437 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Calls byte `.decode()` without an explicit encoding.)
+[^14]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Tmux stderr decode path: `src/ai_cli/main.py`, lines 2415-2437 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Calls byte `.decode()` without an explicit encoding.)
 
-[^15]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Windows no-tmux fallback: `src/ai_cli/main.py`, lines 1850-1889 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Switches Windows to bare mode when tmux is absent.)
+[^15]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Windows no-tmux fallback: `src/ai_cli/main.py`, lines 1850-1889 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Switches Windows to bare mode when tmux is absent.)
 
-[^16]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CLI tmux command-path tests: `tests/test_cli.py`, lines 637-674 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Mocks subprocess and exec boundaries but not tmux discovery.)
+[^16]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CLI tmux command-path tests: `tests/test_cli.py`, lines 637-674 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Mocks subprocess and exec boundaries but not tmux discovery.)
 
-[^17]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Repository-root detection fixtures: `tests/test_session.py`, lines 832-850 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Uses Unix absolute and relative paths.)
+[^17]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Repository-root detection fixtures: `tests/test_session.py`, lines 832-850 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Uses Unix absolute and relative paths.)
 
-[^18]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Session migration cwd rewrite: `src/ai_cli/cc_migrate.py`, lines 109-135 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Nested-root recognition hard-codes `/`.)
+[^18]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Session migration cwd rewrite: `src/ai_cli/cc_migrate.py`, lines 109-135 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Nested-root recognition hard-codes `/`.)
 
-[^19]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Sync history path recognition: `src/ai_cli/sync.py`, lines 560-689 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Splits and recognizes filesystem paths with `/` literals.)
+[^19]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Sync history path recognition: `src/ai_cli/sync.py`, lines 560-689 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Splits and recognizes filesystem paths with `/` literals.)
 
-[^20]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [`os.getuid` and `os.ttyname`](https://docs.python.org/3/library/os.html#os.getuid). Python documentation. Verified accessible (HTTP 200) 2026-08-15. (Both APIs are documented as Unix-only.)
+[^20]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [`os.getuid` and `os.ttyname`](https://docs.python.org/3/library/os.html#os.getuid). Python documentation. Verified accessible (HTTP 200) 2026-08-15. (Both APIs are documented as Unix-only.)
 
-[^21]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CLI privilege-mocking tests: `tests/test_cli.py`, lines 865-910 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Patches `os.getuid` directly.)
+[^21]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). CLI privilege-mocking tests: `tests/test_cli.py`, lines 865-910 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Patches `os.getuid` directly.)
 
-[^22]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). iTerm2 tty helper and tests: `tests/test_iterm2.py`, lines 568-581 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Patches `os.ttyname` directly.)
+[^22]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). iTerm2 tty helper and tests: `tests/test_iterm2.py`, lines 568-581 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Patches `os.ttyname` directly.)
 
-[^23]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Config-watch Bash harness: `tests/test_config_watch_hash.py`, lines 37-60 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Invokes Bash and Unix tools with a POSIX PATH.)
+[^23]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Config-watch Bash harness: `tests/test_config_watch_hash.py`, lines 37-60 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Invokes Bash and Unix tools with a POSIX PATH.)
 
-[^24]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). GrowthBook launch-toggle Bash harness: `tests/test_growthbook_launch_toggle.py`, lines 37-72 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Builds a POSIX-style PATH and invokes Bash.)
+[^24]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). GrowthBook launch-toggle Bash harness: `tests/test_growthbook_launch_toggle.py`, lines 37-72 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Builds a POSIX-style PATH and invokes Bash.)
 
-[^25]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Cross-platform PID liveness helper: `src/ai_cli/config.py`, lines 25-31 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Uses `psutil.pid_exists`.)
+[^25]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Cross-platform PID liveness helper: `src/ai_cli/config.py`, lines 25-31 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Uses `psutil.pid_exists`.)
 
-[^26]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Ruff executable locator and Windows-sensitive fixture: `scripts/check_ruff_version_sync.py`, lines 116-150 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Production checks `bin`, `Scripts`, and executable suffix; the linked test fixture creates only `bin/ruff`.)
+[^26]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Ruff executable locator and Windows-sensitive fixture: `scripts/check_ruff_version_sync.py`, lines 116-150 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Production checks `bin`, `Scripts`, and executable suffix; the linked test fixture creates only `bin/ruff`.)
 
-[^27]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Documentation-alignment reader: `scripts/lint_doc_alignment.py`, lines 44-82 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Reads both documents explicitly as UTF-8.)
+[^27]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils contributors. (2026). Documentation-alignment reader: `scripts/lint_doc_alignment.py`, lines 44-82 at commit `d5032095`. GitHub. Verified accessible (HTTP 200) 2026-08-15. (Reads both documents explicitly as UTF-8.)
 
 <!-- /doc:region name="body" -->
 
@@ -561,4 +561,4 @@ NEVER generate binary images.
 
 ---
 
-Source: [`docs/research/windows-ci-matrix-test-failures.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/windows-ci-matrix-test-failures.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/windows-ci-matrix-test-failures.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/windows-ci-matrix-test-failures.md). Generated from the repository; edits made here are overwritten.

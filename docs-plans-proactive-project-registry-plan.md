@@ -564,4 +564,4 @@ Update README first-time setup section. Add `ai register` to CLI reference. Docu
 
 ---
 
-Source: [`docs/plans/proactive-project-registry-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/proactive-project-registry-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/proactive-project-registry-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/proactive-project-registry-plan.md). Generated from the repository; edits made here are overwritten.

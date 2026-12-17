@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/tmux-ls-attach-error-reporting.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/tmux-ls-attach-error-reporting.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/tmux-ls-attach-error-reporting.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/tmux-ls-attach-error-reporting.fixed.md). Generated from the repository; edits made here are overwritten.

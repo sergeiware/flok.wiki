@@ -567,4 +567,4 @@ billing export query (T-03) if token-count-based cost is unavailable.
 
 ---
 
-Source: [`docs/plans/archive/gemini-usage-tracking-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/archive/gemini-usage-tracking-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/gemini-usage-tracking-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/archive/gemini-usage-tracking-plan.md). Generated from the repository; edits made here are overwritten.

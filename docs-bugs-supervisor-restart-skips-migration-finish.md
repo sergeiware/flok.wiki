@@ -127,4 +127,4 @@ caller, proved by an outside party (here tmux), rather than weakening the guard 
 
 ---
 
-Source: [`docs/bugs/supervisor-restart-skips-migration-finish.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/supervisor-restart-skips-migration-finish.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/supervisor-restart-skips-migration-finish.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/supervisor-restart-skips-migration-finish.md). Generated from the repository; edits made here are overwritten.

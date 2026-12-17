@@ -145,4 +145,4 @@ opposite side of a network connection.
 
 ---
 
-Source: [`docs/bugs/cross-session-mosh-termination.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/cross-session-mosh-termination.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/cross-session-mosh-termination.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/cross-session-mosh-termination.md). Generated from the repository; edits made here are overwritten.

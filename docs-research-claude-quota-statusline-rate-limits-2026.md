@@ -145,8 +145,8 @@ the genuinely hard, brittle part — the all-models path (Option 1) has no such 
 
 ## Sources
 
-[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Anthropic. (2026). [Customize your status line — rate_limits fields](https://code.claude.com/docs/en/statusline). Claude Code Docs. Verified accessible (HTTP 200) 2026-07-13. (`rate_limits.five_hour|seven_day.used_percentage|resets_at`; "appears only for Claude.ai subscribers after the first API response; each window may be independently absent".)
-[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Anthropic community. (2026). [Add Quota Information Access to Claude Code CLI (#13585, OPEN)](https://github.com/anthropics/claude-code/issues/13585). GitHub. Verified accessible 2026-07-13. (Confirms `rate_limits` statusline fix landed v2.1.80; official `claude quota --json` for headless still unshipped; community references the internal `/api/oauth/usage` endpoint. #44328 closed as duplicate of this.)
+[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Anthropic. (2026). [Customize your status line — rate_limits fields](https://code.claude.com/docs/en/statusline). Claude Code Docs. Verified accessible (HTTP 200) 2026-07-13. (`rate_limits.five_hour|seven_day.used_percentage|resets_at`; "appears only for Claude.ai subscribers after the first API response; each window may be independently absent".)
+[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Anthropic community. (2026). [Add Quota Information Access to Claude Code CLI (#13585, OPEN)](https://github.com/anthropics/claude-code/issues/13585). GitHub. Verified accessible 2026-07-13. (Confirms `rate_limits` statusline fix landed v2.1.80; official `claude quota --json` for headless still unshipped; community references the internal `/api/oauth/usage` endpoint. #44328 closed as duplicate of this.)
 
 <!-- /doc:region name="body" -->
 
@@ -194,4 +194,4 @@ CC 2.1.207 capture. No companion run.
 
 ---
 
-Source: [`docs/research/claude-quota-statusline-rate-limits-2026.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/claude-quota-statusline-rate-limits-2026.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/claude-quota-statusline-rate-limits-2026.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/claude-quota-statusline-rate-limits-2026.md). Generated from the repository; edits made here are overwritten.

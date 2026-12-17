@@ -162,4 +162,4 @@ explicit exit path as well as an entry path.
 
 ---
 
-Source: [`docs/bugs/stale-session-rows.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/stale-session-rows.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/stale-session-rows.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/stale-session-rows.md). Generated from the repository; edits made here are overwritten.

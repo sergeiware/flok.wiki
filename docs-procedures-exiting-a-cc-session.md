@@ -242,4 +242,4 @@ name, and leaves the process alone. End that process by hand as in step 4.
 
 ---
 
-Source: [`docs/procedures/exiting-a-cc-session.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/procedures/exiting-a-cc-session.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/procedures/exiting-a-cc-session.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/procedures/exiting-a-cc-session.md). Generated from the repository; edits made here are overwritten.

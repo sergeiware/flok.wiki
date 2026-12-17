@@ -125,4 +125,4 @@ server, froze a two-case RED against real tmux, then made the probes exact.
 
 ---
 
-Source: [`docs/bugs/ai-cli-tmux-prefix-matched-session-targets.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-tmux-prefix-matched-session-targets.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-tmux-prefix-matched-session-targets.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-tmux-prefix-matched-session-targets.md). Generated from the repository; edits made here are overwritten.

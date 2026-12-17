@@ -106,21 +106,21 @@ several named durable consumers each see every message, and they offer no key-va
 
 For session state, the path, locking and process-check work is done. One Windows hazard is left. A
 file cannot be replaced while another process has it open, and the registry reader takes no lock
-([session_registry.py:89](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)). Only one of the 45 single-argument
+([session_registry.py:89](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)). Only one of the 45 single-argument
 `replace` call sites in `src/` handles that failure today.
 
 ## 1. What the package does on Windows today
 
 - `_send_os_notification` calls `plyer.notification.notify(title, message, app_name)` on Windows
-  and passes no click target ([notifications.py:236](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/notifications.py)). plyer
-  comes from the optional `notify-win` extra ([pyproject.toml](https://github.com/iconosys/ai-cli-utils/blob/main/pyproject.toml)).
+  and passes no click target ([notifications.py:236](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/notifications.py)). plyer
+  comes from the optional `notify-win` extra ([pyproject.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/pyproject.toml)).
 - If plyer is missing, the function returns `success=True` anyway, because the `ImportError` branch
   falls through to the success return. The notification log then records the OS channel as
   delivered when nothing was shown. A test pins this behaviour today
   (`test_when_win32_and_plyer_not_installed_then_returns_success` in
-  [test_notifications.py](https://github.com/iconosys/ai-cli-utils/blob/main/tests/test_notifications.py)).
+  [test_notifications.py](https://github.com/sergeiware/ai-cli-utils/blob/main/tests/test_notifications.py)).
 - `Notifier.send` and `_send_os_notification` take no URL or action parameter. The only in-package
-  caller of `Notifier` is `ai notifications list` ([main.py:9732](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)). No
+  caller of `Notifier` is `ai notifications list` ([main.py:9732](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py)). No
   `ai notifications send` command exists, so a script or another project repository has no CLI
   route to fire a notification.
 - `windows-support-plan.md` marks the signal-watch NATS daemon out of scope on Windows
@@ -204,17 +204,17 @@ three operating systems with in-process callbacks, but this package needs neithe
 ## 3. What the NATS code does today and what breaks on Windows
 
 `messaging.NATSClient` wraps nats-py with JetStream streams for eight subject families
-([messaging.py:16](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/messaging.py)). It is used for four kinds of traffic:
+([messaging.py:16](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/messaging.py)). It is used for four kinds of traffic:
 
 | Pattern | Users (file) |
 |---|---|
-| Fire-and-forget publish | heartbeats, session and fleet events, `ai internal publish` ([main.py:3105](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py) to 3260), telemetry ([telemetry.py:174](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/telemetry.py)), memory-dream events ([memory.py:89](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/memory.py)), sync-pull request ([sync.py:2464](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/sync.py)) |
-| Durable named consumer (JetStream) | `sync-watch` on `sync.pull.requested` ([sync.py:2941](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/sync.py)), `telemetry-writer` on `telemetry.action.>` ([telemetry.py:224](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/telemetry.py)), the quota-snapshot subscriber ([main.py:3343](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)) |
-| Plain subscribe through the raw client | [sync.py:2311](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/sync.py), `vpn.state.changed` ([transport.py:886](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/transport.py)) |
-| JetStream key-value bucket `hw_state` | quota reading and publishing ([quota.py:454](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/quota.py), 597), Antigravity quota ([agy_quota.py:375](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/agy_quota.py), 524) |
+| Fire-and-forget publish | heartbeats, session and fleet events, `ai internal publish` ([main.py:3105](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py) to 3260), telemetry ([telemetry.py:174](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/telemetry.py)), memory-dream events ([memory.py:89](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/memory.py)), sync-pull request ([sync.py:2464](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/sync.py)) |
+| Durable named consumer (JetStream) | `sync-watch` on `sync.pull.requested` ([sync.py:2941](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/sync.py)), `telemetry-writer` on `telemetry.action.>` ([telemetry.py:224](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/telemetry.py)), the quota-snapshot subscriber ([main.py:3343](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py)) |
+| Plain subscribe through the raw client | [sync.py:2311](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/sync.py), `vpn.state.changed` ([transport.py:886](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/transport.py)) |
+| JetStream key-value bucket `hw_state` | quota reading and publishing ([quota.py:454](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/quota.py), 597), Antigravity quota ([agy_quota.py:375](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/agy_quota.py), 524) |
 
 The session script starts `ai sync watch --auto` and `ai memory watch` in the background on every
-launch ([session_script.py:1690](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_script.py)). That script runs under Git
+launch ([session_script.py:1690](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_script.py)). That script runs under Git
 Bash on Windows.
 
 What is Windows-specific:
@@ -223,16 +223,16 @@ What is Windows-specific:
   the process-hygiene report. On Linux and macOS the server comes from the host, through systemd,
   launchd or a container. Windows has no such default.
 - With nothing listening, every publish is a failed connect. `NATSClient.connect` tries three times
-  and sleeps 1 s and then 2 s between attempts ([messaging.py:141](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/messaging.py)),
+  and sleeps 1 s and then 2 s between attempts ([messaging.py:141](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/messaging.py)),
   so each short-lived publisher spends at least 3 s before giving up [INFERENCE: from the retry
   loop; not measured on a Windows host]. Heartbeats run that path on every cycle.
-- The SSH tunnel uses `ssh -fNL` ([messaging.py:81](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/messaging.py)). How Windows
+- The SSH tunnel uses `ssh -fNL` ([messaging.py:81](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/messaging.py)). How Windows
   OpenSSH treats `-f` was not checked [NO SOURCE].
 - Circus, the daemon supervisor, uses `ipc://` endpoints
-  ([process_manager.py:51](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/process_manager.py)). libzmq says its IPC transport "is
+  ([process_manager.py:51](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/process_manager.py)). libzmq says its IPC transport "is
   currently only implemented on operating systems that provide UNIX domain sockets"
   [VERIFIABLE][^30]. The stale-session reaper already refuses native Windows for that reason
-  ([process_manager.py:22](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/process_manager.py)), so any bus design for Windows must
+  ([process_manager.py:22](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/process_manager.py)), so any bus design for Windows must
   not depend on circusd.
 
 The client library is not the problem. nats-py is pure Python, Apache-2.0, at 2.17.0 (2026-11-17)
@@ -282,10 +282,10 @@ readers and the single writer run concurrently, and it requires every process to
 host [VERIFIABLE][^27], which a host-local bus is anyway. The SQLite page does not state Windows
 support for WAL in so many words, though it names `FlushFileBuffers()` as the Windows sync call
 [VERIFIABLE][^27]. The package already keeps SQLite databases in the state directory on every
-platform ([quota_db.py:81](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/quota_db.py), [name_sqlite.py:44](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/name_sqlite.py)).
+platform ([quota_db.py:81](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/quota_db.py), [name_sqlite.py:44](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/name_sqlite.py)).
 
 SQLite has no cross-process change notification, so subscribers need a wake signal. watchdog is
-already a hard dependency ([pyproject.toml](https://github.com/iconosys/ai-cli-utils/blob/main/pyproject.toml)). Its 7.1.1 release (2026-11-20,
+already a hard dependency ([pyproject.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/pyproject.toml)). Its 7.1.1 release (2026-11-20,
 Apache-2.0, Python 3.11 or later) watches directories on Windows through `ReadDirectoryChangesW`
 [VERIFIABLE][^28]. A publisher can touch a bell file after each commit, and subscribers can watch the
 bus directory, with a slow poll as a backstop if a wake is lost.
@@ -301,8 +301,8 @@ SQLite library delivers every message to each named consumer, and none has a key
 Each event is a file, written to a temporary name and renamed into place. Each consumer keeps a
 cursor, and a watcher wakes consumers. It is durable and easy to inspect. On Windows, though, a
 rename or delete fails while another process has the file open. The repository already works around
-that failure for session scripts ([main.py:2101](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)) and log pruning
-([launch_logging.py:198](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/launch_logging.py)). Retention, ordering and atomic
+that failure for session scripts ([main.py:2101](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py)) and log pruning
+([launch_logging.py:198](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/launch_logging.py)). Retention, ordering and atomic
 cursor updates would all be rebuilt by hand, and SQLite already provides them.
 
 ### 4.5 Named pipes
@@ -323,25 +323,25 @@ Named pipes and a file-drop directory solve no problem here that SQLite does not
 Already done, so the plan must not redo it:
 
 - Config, state, cache and data directories resolve to `%APPDATA%` and `%LOCALAPPDATA%` on Windows
-  ([config.py:329](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/config.py), [config.py:494](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/config.py) to 515).
+  ([config.py:329](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/config.py), [config.py:494](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/config.py) to 515).
 - File locks use portalocker everywhere, and `fcntl` is gone (windows-support-plan T-02). The
-  registry lock is [session_registry.py:141](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py).
+  registry lock is [session_registry.py:141](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_registry.py).
 - Process-existence checks use psutil (windows-support-plan T-04).
 - The registry writer skips the POSIX-only directory `fsync` on Windows
-  ([session_registry.py:169](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)).
+  ([session_registry.py:169](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)).
 - The batch-notification lock lives in `tempfile.gettempdir()`
-  ([notifications.py:255](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/notifications.py)).
+  ([notifications.py:255](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/notifications.py)).
 - Windows CI runs the full suite on `windows-latest` with Python 3.14
-  ([ci-windows.yml](https://github.com/iconosys/ai-cli-utils/blob/main/.github/workflows/ci-windows.yml)).
+  ([ci-windows.yml](https://github.com/sergeiware/ai-cli-utils/blob/main/.github/workflows/ci-windows.yml)).
 
 What is left:
 
 - **Replace against a lockless reader.** `load_registry()` reads the registry without taking its
-  lock ([session_registry.py:89](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)), while `_write` replaces it
-  with `Path.replace` ([session_registry.py:168](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)). On Windows a
+  lock ([session_registry.py:89](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)), while `_write` replaces it
+  with `Path.replace` ([session_registry.py:168](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_registry.py)). On Windows a
   replace fails with `PermissionError` while another process holds the target open. The repository
   handles that failure in one place, the session-script writer
-  ([main.py:2101](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)), and its comment and `_RUNNING_FILES_REFUSE_REPLACE =
+  ([main.py:2101](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py)), and its comment and `_RUNNING_FILES_REFUSE_REPLACE =
   os.name == "nt"` ([main.py:2073](../../src/ai_cli/main.py)) record the cause. `git grep` finds 45
   single-argument `replace` calls in 28 files under `src/`, and only that one handles the failure.
   Not every call writes a file that another process reads; classifying them is plan work.
@@ -350,9 +350,9 @@ What is left:
   the call that fails here. A bounded retry on `PermissionError`, used only on Windows, is a few
   lines and belongs in one shared helper.
 - **Per-session file names.** Several state files are named after the session
-  ([session_restart.py:108](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_restart.py),
-  [transport.py:536](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/transport.py), [sync.py:2837](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/sync.py),
-  [main.py:4628](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py)). NTFS compares names without regard to case, and Windows
+  ([session_restart.py:108](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_restart.py),
+  [transport.py:536](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/transport.py), [sync.py:2837](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/sync.py),
+  [main.py:4628](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py)). NTFS compares names without regard to case, and Windows
   reserves device names such as `CON` and `NUL` [HEURISTIC]. Two sessions whose names differ only in
   case would share one file on Windows [INFERENCE]. In practice session names carry a lowercase
   prefix, so whether this happens was not measured.
@@ -411,7 +411,7 @@ Table B, event bus on Windows.
 ## Recommendation
 
 1. Replace plyer with Windows-Toasts, as a hard dependency limited to `sys_platform == 'win32'`
-   (the same pattern `tzdata` uses in [pyproject.toml](https://github.com/iconosys/ai-cli-utils/blob/main/pyproject.toml)). Use `launch_action`
+   (the same pattern `tzdata` uses in [pyproject.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/pyproject.toml)). Use `launch_action`
    for the deep link. Return `success=False` when the library cannot be imported.
 2. Add a `url` argument to `Notifier.send` and an `ai notifications send` command so scripts and
    other repositories can fire a notification with a link. Accept only allow-listed schemes,
@@ -442,38 +442,38 @@ resolves them as decisions D-12, D-13 and D-11.
 
 ## Sources
 
-[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [Windows-Toasts 1.4.0 project metadata (JSON)](https://pypi.org/pypi/windows-toasts/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, licence, Python range, dependencies.)
-[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Activation and background buttons](https://windows-toasts.readthedocs.io/en/latest/activation.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (Protocol activation without an activator, after the script exits, with any AUMID.)
-[^3]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Interactable toasts](https://windows-toasts.readthedocs.io/en/latest/interactable.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (Callbacks run only while the script runs; default AUMID is the command prompt's.)
-[^4]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Custom AUMIDs](https://windows-toasts.readthedocs.io/en/latest/custom_aumid.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (`register_hkey` registers an AUMID for the current user.)
-[^5]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [CHANGELOG](https://github.com/DatGuy1/Windows-Toasts/blob/main/CHANGELOG.rst). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Release history 1.1.1 to 1.4.0.)
-[^6]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Windows-Toasts repository](https://github.com/DatGuy1/Windows-Toasts). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Stars, licence, minimal example.)
-[^7]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Advanced usage: open a website on click](https://windows-toasts.readthedocs.io/en/latest/advanced_usage.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (`launch_action` opens a URL when the toast is pressed.)
-[^8]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [win11toast 0.36.3 project metadata (JSON)](https://pypi.org/pypi/win11toast/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, licence, missing `requires_python`, dependencies, `on_click` and protocol buttons.)
-[^9]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/GitHub30. (2026). [win11toast repository](https://github.com/GitHub30/win11toast). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Stars and open issues.)
-[^10]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [winotify 1.1.0 project metadata (JSON)](https://pypi.org/pypi/winotify/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, PowerShell mechanism, `launch` actions.)
-[^11]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [desktop-notifier project metadata (JSON)](https://pypi.org/pypi/desktop-notifier/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Licence, Python range, Windows pywinrt dependencies.)
-[^12]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [desktop-notifier project page](https://pypi.org/project/desktop-notifier/). PyPI. Verified accessible (HTTP 200) 2026-12-05. (6.3.0 released 2026-11-29.)
-[^13]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Schott, S. (2026). [desktop-notifier repository](https://github.com/samschott/desktop-notifier). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Callbacks need a running event loop; stars.)
-[^14]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [plyer 2.1.0 project metadata (JSON)](https://pypi.org/pypi/plyer/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, classifiers up to 3.11.)
-[^15]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Kivy. (2022). [plyer Windows notification backend](https://github.com/kivy/plyer/blob/master/plyer/platforms/win/notification.py). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Calls `balloon_tip` on a thread; no click parameters.)
-[^16]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Windos. (2025). [BurntToast repository](https://github.com/Windos/BurntToast). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Archived; "no longer maintained".)
-[^17]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Microsoft. (2026). [App notification content schema](https://learn.microsoft.com/en-us/windows/apps/develop/notifications/app-notifications/app-notifications-schema). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (Foreground, Background and Protocol activation types.)
-[^18]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Microsoft. (2021). [Registering an Application to a URI Scheme](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa767914(v=vs.85)). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (Registry layout and the security warning about untrusted URIs.)
-[^19]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Microsoft. (2025). [Merged View of HKEY_CLASSES_ROOT](https://learn.microsoft.com/en-us/windows/win32/sysinfo/merged-view-of-hkey-classes-root). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (HKCR merges HKLM and HKCU `Software\Classes`.)
-[^20]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [winrt-runtime project metadata (JSON)](https://pypi.org/pypi/winrt-runtime/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Latest 4.2.1, MIT, Python 3.11 to 3.15, Windows only.)
-[^21]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/NATS. (2026). [nats-server latest release (GitHub API)](https://api.github.com/repos/nats-io/nats-server/releases/latest). GitHub. Verified accessible (HTTP 200) 2026-12-05. (v2.15.3, 2026-11-11, Windows amd64, arm64 and 386 assets.)
-[^22]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/NATS. (2026). [nats-server repository](https://github.com/nats-io/nats-server). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Apache 2.0 licence.)
-[^23]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [nats-server-bin project metadata (JSON)](https://pypi.org/pypi/nats-server-bin/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Third-party repackaging with Windows wheels.)
-[^24]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [nats-py project metadata (JSON)](https://pypi.org/pypi/nats-py/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (2.17.0, Apache-2.0, no OS classifier.)
-[^25]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [litequeue project metadata (JSON)](https://pypi.org/pypi/litequeue/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (0.14, MIT, Python 3.12 or later, task semantics.)
-[^26]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2025). [persist-queue project metadata (JSON)](https://pypi.org/pypi/persist-queue/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (1.1.0, BSD, `SQLiteAckQueue`, thread safety only.)
-[^27]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/SQLite. (2025). [Write-Ahead Logging](https://www.sqlite.org/wal.html). sqlite.org. Verified accessible (HTTP 200) 2026-12-05. (Concurrent readers and one writer; same host only.)
-[^28]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [watchdog project metadata (JSON)](https://pypi.org/pypi/watchdog/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (7.1.1, Apache-2.0, `ReadDirectoryChangesW` backends.)
-[^29]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [multiprocessing: Address Formats](https://docs.python.org/3/library/multiprocessing.html#address-formats). Python documentation. Verified accessible (HTTP 200) 2026-12-05. (`AF_PIPE` named-pipe addresses.)
-[^30]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ZeroMQ. (2025). [zmq_ipc: ZMQ local inter-process communication transport](https://libzmq.readthedocs.io/en/latest/zmq_ipc.html). libzmq documentation. Verified accessible (HTTP 200) 2026-12-05. (IPC only where UNIX domain sockets exist.)
-[^31]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Unterwaditzer, M. (2022). [python-atomicwrites repository](https://github.com/untitaker/python-atomicwrites). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Archived 2022-07-16; recommends `os.replace`.)
-[^32]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [atomicwrites project metadata (JSON)](https://pypi.org/pypi/atomicwrites/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Last release 1.4.1, 2022-07-08.)
+[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [Windows-Toasts 1.4.0 project metadata (JSON)](https://pypi.org/pypi/windows-toasts/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, licence, Python range, dependencies.)
+[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Activation and background buttons](https://windows-toasts.readthedocs.io/en/latest/activation.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (Protocol activation without an activator, after the script exits, with any AUMID.)
+[^3]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Interactable toasts](https://windows-toasts.readthedocs.io/en/latest/interactable.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (Callbacks run only while the script runs; default AUMID is the command prompt's.)
+[^4]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Custom AUMIDs](https://windows-toasts.readthedocs.io/en/latest/custom_aumid.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (`register_hkey` registers an AUMID for the current user.)
+[^5]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [CHANGELOG](https://github.com/DatGuy1/Windows-Toasts/blob/main/CHANGELOG.rst). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Release history 1.1.1 to 1.4.0.)
+[^6]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Windows-Toasts repository](https://github.com/DatGuy1/Windows-Toasts). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Stars, licence, minimal example.)
+[^7]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/DatGuy1. (2026). [Advanced usage: open a website on click](https://windows-toasts.readthedocs.io/en/latest/advanced_usage.html). Windows-Toasts documentation. Verified accessible (HTTP 200) 2026-12-05. (`launch_action` opens a URL when the toast is pressed.)
+[^8]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [win11toast 0.36.3 project metadata (JSON)](https://pypi.org/pypi/win11toast/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, licence, missing `requires_python`, dependencies, `on_click` and protocol buttons.)
+[^9]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/GitHub30. (2026). [win11toast repository](https://github.com/GitHub30/win11toast). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Stars and open issues.)
+[^10]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [winotify 1.1.0 project metadata (JSON)](https://pypi.org/pypi/winotify/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, PowerShell mechanism, `launch` actions.)
+[^11]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [desktop-notifier project metadata (JSON)](https://pypi.org/pypi/desktop-notifier/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Licence, Python range, Windows pywinrt dependencies.)
+[^12]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [desktop-notifier project page](https://pypi.org/project/desktop-notifier/). PyPI. Verified accessible (HTTP 200) 2026-12-05. (6.3.0 released 2026-11-29.)
+[^13]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Schott, S. (2026). [desktop-notifier repository](https://github.com/samschott/desktop-notifier). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Callbacks need a running event loop; stars.)
+[^14]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [plyer 2.1.0 project metadata (JSON)](https://pypi.org/pypi/plyer/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Version, date, classifiers up to 3.11.)
+[^15]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Kivy. (2022). [plyer Windows notification backend](https://github.com/kivy/plyer/blob/master/plyer/platforms/win/notification.py). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Calls `balloon_tip` on a thread; no click parameters.)
+[^16]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Windos. (2025). [BurntToast repository](https://github.com/Windos/BurntToast). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Archived; "no longer maintained".)
+[^17]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Microsoft. (2026). [App notification content schema](https://learn.microsoft.com/en-us/windows/apps/develop/notifications/app-notifications/app-notifications-schema). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (Foreground, Background and Protocol activation types.)
+[^18]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Microsoft. (2021). [Registering an Application to a URI Scheme](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa767914(v=vs.85)). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (Registry layout and the security warning about untrusted URIs.)
+[^19]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Microsoft. (2025). [Merged View of HKEY_CLASSES_ROOT](https://learn.microsoft.com/en-us/windows/win32/sysinfo/merged-view-of-hkey-classes-root). Microsoft Learn. Verified accessible (HTTP 200) 2026-12-05. (HKCR merges HKLM and HKCU `Software\Classes`.)
+[^20]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [winrt-runtime project metadata (JSON)](https://pypi.org/pypi/winrt-runtime/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Latest 4.2.1, MIT, Python 3.11 to 3.15, Windows only.)
+[^21]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/NATS. (2026). [nats-server latest release (GitHub API)](https://api.github.com/repos/nats-io/nats-server/releases/latest). GitHub. Verified accessible (HTTP 200) 2026-12-05. (v2.15.3, 2026-11-11, Windows amd64, arm64 and 386 assets.)
+[^22]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/NATS. (2026). [nats-server repository](https://github.com/nats-io/nats-server). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Apache 2.0 licence.)
+[^23]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [nats-server-bin project metadata (JSON)](https://pypi.org/pypi/nats-server-bin/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Third-party repackaging with Windows wheels.)
+[^24]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [nats-py project metadata (JSON)](https://pypi.org/pypi/nats-py/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (2.17.0, Apache-2.0, no OS classifier.)
+[^25]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [litequeue project metadata (JSON)](https://pypi.org/pypi/litequeue/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (0.14, MIT, Python 3.12 or later, task semantics.)
+[^26]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2025). [persist-queue project metadata (JSON)](https://pypi.org/pypi/persist-queue/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (1.1.0, BSD, `SQLiteAckQueue`, thread safety only.)
+[^27]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/SQLite. (2025). [Write-Ahead Logging](https://www.sqlite.org/wal.html). sqlite.org. Verified accessible (HTTP 200) 2026-12-05. (Concurrent readers and one writer; same host only.)
+[^28]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2026). [watchdog project metadata (JSON)](https://pypi.org/pypi/watchdog/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (7.1.1, Apache-2.0, `ReadDirectoryChangesW` backends.)
+[^29]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Software Foundation. (2026). [multiprocessing: Address Formats](https://docs.python.org/3/library/multiprocessing.html#address-formats). Python documentation. Verified accessible (HTTP 200) 2026-12-05. (`AF_PIPE` named-pipe addresses.)
+[^30]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ZeroMQ. (2025). [zmq_ipc: ZMQ local inter-process communication transport](https://libzmq.readthedocs.io/en/latest/zmq_ipc.html). libzmq documentation. Verified accessible (HTTP 200) 2026-12-05. (IPC only where UNIX domain sockets exist.)
+[^31]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Unterwaditzer, M. (2022). [python-atomicwrites repository](https://github.com/untitaker/python-atomicwrites). GitHub. Verified accessible (HTTP 200) 2026-12-05. (Archived 2022-07-16; recommends `os.replace`.)
+[^32]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Package Index. (2022). [atomicwrites project metadata (JSON)](https://pypi.org/pypi/atomicwrites/json). PyPI. Verified accessible (HTTP 200) 2026-12-05. (Last release 1.4.1, 2022-07-08.)
 
 <!-- /doc:region name="body" -->
 
@@ -522,4 +522,4 @@ contrary evidence in their own section.
 
 ---
 
-Source: [`docs/research/windows-notifications-and-event-bus.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/windows-notifications-and-event-bus.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/windows-notifications-and-event-bus.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/windows-notifications-and-event-bus.md). Generated from the repository; edits made here are overwritten.

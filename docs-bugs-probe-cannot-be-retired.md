@@ -114,4 +114,4 @@ needs to recognise the probe directory root (`<state>/probe-worktrees/`) and the
 
 ---
 
-Source: [`docs/bugs/probe-cannot-be-retired.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/probe-cannot-be-retired.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/probe-cannot-be-retired.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/probe-cannot-be-retired.md). Generated from the repository; edits made here are overwritten.

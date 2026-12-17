@@ -34,4 +34,4 @@ This is a **public open-source package**. All code, docs, comments, tests, and c
 
 ---
 
-Source: [`CLAUDE.md`](https://github.com/iconosys/ai-cli-utils/blob/main/CLAUDE.md). Generated from the repository; edits made here are overwritten.
+Source: [`CLAUDE.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/CLAUDE.md). Generated from the repository; edits made here are overwritten.

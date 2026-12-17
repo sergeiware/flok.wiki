@@ -246,4 +246,4 @@ branch, no schema or public contract change.
 
 ---
 
-Source: [`docs/bugs/ai-cli-remote-reattach-project-dir-ordering.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-remote-reattach-project-dir-ordering.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-remote-reattach-project-dir-ordering.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-remote-reattach-project-dir-ordering.md). Generated from the repository; edits made here are overwritten.

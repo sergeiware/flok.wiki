@@ -133,4 +133,4 @@ works and the next ordinary test remains constrained.
 
 ---
 
-Source: [`docs/bugs/pytest-memory-guard-unconstrained-memory.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/pytest-memory-guard-unconstrained-memory.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/pytest-memory-guard-unconstrained-memory.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/pytest-memory-guard-unconstrained-memory.md). Generated from the repository; edits made here are overwritten.

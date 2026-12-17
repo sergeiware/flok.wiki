@@ -88,4 +88,4 @@ constraint. Recorded outcome and any corrections applied: see the Findings secti
 
 ---
 
-Source: [`docs/audits/ai-cli-5abz-design-run-ledger.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/ai-cli-5abz-design-run-ledger.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/ai-cli-5abz-design-run-ledger.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/ai-cli-5abz-design-run-ledger.md). Generated from the repository; edits made here are overwritten.

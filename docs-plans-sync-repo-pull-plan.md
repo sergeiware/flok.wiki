@@ -390,4 +390,4 @@ Test cases:
 
 ---
 
-Source: [`docs/plans/sync-repo-pull-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/sync-repo-pull-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/sync-repo-pull-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/sync-repo-pull-plan.md). Generated from the repository; edits made here are overwritten.

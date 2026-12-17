@@ -645,7 +645,7 @@ argv `["npm exec example-tool", "", ""]`, executable `/opt/example/node`, and st
 for both node and the installed tool script. Record the actual verified number of
 blank arguments; it is not inferred. Use native absolute paths on Windows. A
 complete TOML contract example is in
-[tests/fixtures/restart_mcp_servers.toml](https://github.com/iconosys/ai-cli-utils/blob/main/tests/fixtures/restart_mcp_servers.toml);
+[tests/fixtures/restart_mcp_servers.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/tests/fixtures/restart_mcp_servers.toml);
 its empty-file stamps are placeholders to replace with installation measurements.
 
 Only a matching direct child born from 0 through 60 seconds after the agent is
@@ -1656,4 +1656,4 @@ source was unavailable.
 
 ---
 
-Source: [`README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.

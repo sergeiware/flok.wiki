@@ -435,17 +435,17 @@ mosh+tmux behavior under investigation. [INFERENCE]
 
 ## Sources
 
-[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Anthropic. (2026). *Claude Code 2.1.251 installed ELF bundle* (`$HOME/.local/share/claude/versions/2.1.251`; build SHA `37534ac596d80cefb02d272f036adba4ba055d2c`). Local primary artifact. [No online source located for the proprietary bundle; its embedded feedback URL is the [Claude Code issue tracker](https://github.com/anthropics/claude-code/issues).] Verified locally 2026-08-29. (Classifier, toast formatter, copy routine, settings surface, build metadata, and retained-version comparison.)
+[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Anthropic. (2026). *Claude Code 2.1.251 installed ELF bundle* (`$HOME/.local/share/claude/versions/2.1.251`; build SHA `37534ac596d80cefb02d272f036adba4ba055d2c`). Local primary artifact. [No online source located for the proprietary bundle; its embedded feedback URL is the [Claude Code issue tracker](https://github.com/anthropics/claude-code/issues).] Verified locally 2026-08-29. (Classifier, toast formatter, copy routine, settings surface, build metadata, and retained-version comparison.)
 
-[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/main.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/main.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (Remote command construction at lines 2196–2307; tmux creation/attach at 2680–2731; bare option at 2812–2832.)
+[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/main.py`](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/main.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (Remote command construction at lines 2196–2307; tmux creation/attach at 2680–2731; bare option at 2812–2832.)
 
-[^3]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/session_script.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/session_script.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (Claude invocation at lines 690–735.)
+[^3]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/session_script.py`](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/session_script.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (Claude invocation at lines 690–735.)
 
-[^4]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/iterm2.py`](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/iterm2.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (`allow-passthrough` and `automatic-rename` configuration at lines 355–379.)
+[^4]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ai-cli-utils. (2026). [`src/ai_cli/iterm2.py`](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/iterm2.py) at `21c649375277391799786c9467d0cf2e5c32a7cc`. Local repository primary source. Verified locally 2026-08-29. (`allow-passthrough` and `automatic-rename` configuration at lines 355–379.)
 
-[^5]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/tmux project. (2026). *tmux 3.7b manual and installed terminfo*. Fedora package `tmux-3.7b-2.fc44`; [upstream project](https://tmux.github.io/). Verified from the installed package and `man tmux` 2026-08-29. (`load-buffer -w`, `set-clipboard`, `terminal-features`, `Ms`, and `allow-passthrough`.)
+[^5]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux project. (2026). *tmux 3.7b manual and installed terminfo*. Fedora package `tmux-3.7b-2.fc44`; [upstream project](https://tmux.github.io/). Verified from the installed package and `man tmux` 2026-08-29. (`load-buffer -w`, `set-clipboard`, `terminal-features`, `Ms`, and `allow-passthrough`.)
 
-[^6]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Mosh project. (2026). *mosh 1.4.0 manual and installed client/server binaries*. Fedora package `mosh-1.4.0-10.fc44`; [upstream project](https://mosh.mit.edu/). Verified from the installed package, `man mosh`, and ELF `.rodata` 2026-08-29. (SSH/UDP architecture, version, and OSC 52 literal presence.)
+[^6]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Mosh project. (2026). *mosh 1.4.0 manual and installed client/server binaries*. Fedora package `mosh-1.4.0-10.fc44`; [upstream project](https://mosh.mit.edu/). Verified from the installed package, `man mosh`, and ELF `.rodata` 2026-08-29. (SSH/UDP architecture, version, and OSC 52 literal presence.)
 
 <!-- /doc:region name="body" -->
 
@@ -615,4 +615,4 @@ row contains multiple spans, each is a separate exact whitespace-normalized subs
 
 ---
 
-Source: [`docs/research/remote-mosh-clipboard-regression-2026-08-29.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/remote-mosh-clipboard-regression-2026-08-29.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/remote-mosh-clipboard-regression-2026-08-29.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/remote-mosh-clipboard-regression-2026-08-29.md). Generated from the repository; edits made here are overwritten.

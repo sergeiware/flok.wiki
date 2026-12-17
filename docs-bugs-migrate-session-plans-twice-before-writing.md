@@ -124,4 +124,4 @@ should hand it over rather than make the function plan again.
 
 ---
 
-Source: [`docs/bugs/migrate-session-plans-twice-before-writing.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-session-plans-twice-before-writing.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-plans-twice-before-writing.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-session-plans-twice-before-writing.md). Generated from the repository; edits made here are overwritten.

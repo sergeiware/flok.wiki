@@ -245,4 +245,4 @@ first names.
 
 ---
 
-Source: [`docs/designs/probe-sessions.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/probe-sessions.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/probe-sessions.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/probe-sessions.md). Generated from the repository; edits made here are overwritten.

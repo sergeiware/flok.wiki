@@ -28,7 +28,7 @@ are the only preserved launch evidence; per-launch logging was not available.
 
 The report came from a macOS client connected to a Linux tmux server over a
 remote terminal transport. The live incident evidence is preserved in
-[`app-jpnd-2026-09-21-live-linux-repro.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/app-jpnd-2026-09-21-live-linux-repro.txt).
+[`app-jpnd-2026-09-21-live-linux-repro.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/app-jpnd-2026-09-21-live-linux-repro.txt).
 
 The generated supervisor creates a terminal-backed child wrapper that:
 
@@ -275,4 +275,4 @@ trigger from the resulting cleanup deadlock.
 
 ---
 
-Source: [`docs/bugs/terminal-promotion-failure-hang.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/terminal-promotion-failure-hang.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/terminal-promotion-failure-hang.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/terminal-promotion-failure-hang.md). Generated from the repository; edits made here are overwritten.

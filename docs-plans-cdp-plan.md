@@ -428,4 +428,4 @@ Update usage reference and roadmap.
 
 ---
 
-Source: [`docs/plans/cdp-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/cdp-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/cdp-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/cdp-plan.md). Generated from the repository; edits made here are overwritten.

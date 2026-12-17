@@ -1,7 +1,7 @@
 # docs/test/unretire-identity/06-live-process.png
 
-[Download docs/test/unretire-identity/06-live-process.png](https://github.com/iconosys/ai-cli-utils/blob/main/docs/test/unretire-identity/06-live-process.png)
+[Download docs/test/unretire-identity/06-live-process.png](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/test/unretire-identity/06-live-process.png)
 
 ---
 
-Source: [`docs/test/unretire-identity/06-live-process.png`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/test/unretire-identity/06-live-process.png). Generated from the repository; edits made here are overwritten.
+Source: [`docs/test/unretire-identity/06-live-process.png`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/test/unretire-identity/06-live-process.png). Generated from the repository; edits made here are overwritten.

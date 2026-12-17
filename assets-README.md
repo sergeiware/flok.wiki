@@ -44,4 +44,4 @@ Settings → General → Social preview → Upload image → select the JPEG.
 
 ---
 
-Source: [`assets/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/assets/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`assets/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/assets/README.md). Generated from the repository; edits made here are overwritten.

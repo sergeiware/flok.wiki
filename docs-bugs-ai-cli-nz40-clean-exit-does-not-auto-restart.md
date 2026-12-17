@@ -133,4 +133,4 @@ feel slow.
 
 ---
 
-Source: [`docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-nz40-clean-exit-does-not-auto-restart.md). Generated from the repository; edits made here are overwritten.

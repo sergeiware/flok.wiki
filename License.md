@@ -26,4 +26,4 @@ SOFTWARE.
 
 ---
 
-Source: [`LICENSE`](https://github.com/iconosys/ai-cli-utils/blob/main/LICENSE). Generated from the repository; edits made here are overwritten.
+Source: [`LICENSE`](https://github.com/sergeiware/ai-cli-utils/blob/main/LICENSE). Generated from the repository; edits made here are overwritten.

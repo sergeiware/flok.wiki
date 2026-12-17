@@ -49,4 +49,4 @@ inactive = ["stale", "exited", "stopped", "unknown"]
 
 ---
 
-Source: [`docs/reference/sessions-list-defaults.toml`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/reference/sessions-list-defaults.toml). Generated from the repository; edits made here are overwritten.
+Source: [`docs/reference/sessions-list-defaults.toml`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/reference/sessions-list-defaults.toml). Generated from the repository; edits made here are overwritten.

@@ -3,4 +3,4 @@
 
 ---
 
-Source: [`changelog.d/ofp7-16-status-all-rekey-note.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/ofp7-16-status-all-rekey-note.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/ofp7-16-status-all-rekey-note.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/ofp7-16-status-all-rekey-note.fixed.md). Generated from the repository; edits made here are overwritten.

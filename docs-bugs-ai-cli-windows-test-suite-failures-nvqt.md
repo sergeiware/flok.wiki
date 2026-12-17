@@ -291,4 +291,4 @@ Four decisions remain open. Each is a trade-off already made in the shipped code
 
 ---
 
-Source: [`docs/bugs/ai-cli-windows-test-suite-failures-nvqt.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-windows-test-suite-failures-nvqt.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-windows-test-suite-failures-nvqt.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-windows-test-suite-failures-nvqt.md). Generated from the repository; edits made here are overwritten.

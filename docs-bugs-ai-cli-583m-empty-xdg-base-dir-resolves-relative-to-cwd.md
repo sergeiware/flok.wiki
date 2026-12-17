@@ -150,4 +150,4 @@ folded in.
 
 ---
 
-Source: [`docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-583m-empty-xdg-base-dir-resolves-relative-to-cwd.md). Generated from the repository; edits made here are overwritten.

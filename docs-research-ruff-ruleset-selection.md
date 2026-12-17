@@ -422,7 +422,7 @@ earlier attempt at enabling extra rules led to teammates being told to skip pre-
 because pre-existing violations kept blocking commits [VERIFIABLE][^24].
 
 The `.git-blame-ignore-revs` step is the piece most adoption plans omit and is worth adopting
-[INFERENCE]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/it is the mechanism that makes an unavoidable mechanical commit forgivable, by
+[INFERENCE]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/it is the mechanism that makes an unavoidable mechanical commit forgivable, by
 keeping blame attribution intact.
 
 **`per-file-ignores` as a ratchet** is better than `--add-noqa` where violations cluster by
@@ -531,7 +531,7 @@ generate false-positives, ranging from 4.64% to 18.45% across four datasets," an
 rate" [VERIFIABLE][^30].
 
 That last finding is the strongest general support for the approach this document recommends
-[INFERENCE]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/if false positives concentrate in a small identifiable subset of rules, then
+[INFERENCE]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/if false positives concentrate in a small identifiable subset of rules, then
 rule-level triage — excluding `SIM117`, `PLC0415`, `T20`, `RUF001`-`003` by name — is a better
 lever than either accepting a whole family or rejecting it.
 
@@ -905,75 +905,75 @@ substitute for the baseline Ruff does not have (§5.1).
 
 ## Sources
 
-[^1]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [The Ruff Linter](https://docs.astral.sh/ruff/linter/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Rule selection, `ALL` caution, prefer-`select` and one-category-at-a-time guidance, prefix/full-code selectors.)
+[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [The Ruff Linter](https://docs.astral.sh/ruff/linter/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Rule selection, `ALL` caution, prefer-`select` and one-category-at-a-time guidance, prefix/full-code selectors.)
 
-[^2]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Versioning](https://docs.astral.sh/ruff/versioning/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Minor = breaking; default-set changes and preview-to-stable promotion as minor-release events.)
+[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Versioning](https://docs.astral.sh/ruff/versioning/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Minor = breaking; default-set changes and preview-to-stable promotion as minor-release events.)
 
-[^3]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Release 0.16.0](https://github.com/astral-sh/ruff/releases/tag/0.16.0). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Default rule set 59 to 413; 18 pycodestyle/Pyflakes rules removed; released 2026-07-23.)
+[^3]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Release 0.16.0](https://github.com/astral-sh/ruff/releases/tag/0.16.0). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Default rule set 59 to 413; 18 pycodestyle/Pyflakes rules removed; released 2026-07-23.)
 
-[^4]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/edgarrmondragon. (2022). [Support baselines, i.e., ignore existing errors for incremental adoption (#1149)](https://github.com/astral-sh/ruff/issues/1149). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Open, labelled `core`/`suppression`, no linked PR; comment thread not retrieved.)
+[^4]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/edgarrmondragon. (2022). [Support baselines, i.e., ignore existing errors for incremental adoption (#1149)](https://github.com/astral-sh/ruff/issues/1149). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Open, labelled `core`/`suppression`, no linked PR; comment thread not retrieved.)
 
-[^5]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Tutorial](https://docs.astral.sh/ruff/tutorial/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`--add-noqa` grandfathering, composition with `--select`, `--add-ignore` alternative.)
+[^5]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Tutorial](https://docs.astral.sh/ruff/tutorial/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`--add-noqa` grandfathering, composition with `--select`, `--add-ignore` alternative.)
 
-[^6]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Tomperez98, edgarrmondragon & elliot-100. (2023). [How to configure Ruff to apply all rules? (#3419)](https://github.com/astral-sh/ruff/discussions/3419). GitHub Discussions. Verified accessible (HTTP 200) 2026-08-06. (Origin of the `ALL` idiom; no maintainer participation, no caution stated.)
+[^6]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Tomperez98, edgarrmondragon & elliot-100. (2023). [How to configure Ruff to apply all rules? (#3419)](https://github.com/astral-sh/ruff/discussions/3419). GitHub Discussions. Verified accessible (HTTP 200) 2026-08-06. (Origin of the `ALL` idiom; no maintainer participation, no caution stated.)
 
-[^7]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Rules](https://docs.astral.sh/ruff/rules/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Default prefixes F/E/B/UP/RUF; over 900 rules; per-rule rather than per-family preview markers; full family list.)
+[^7]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Rules](https://docs.astral.sh/ruff/rules/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Default prefixes F/E/B/UP/RUF; over 900 rules; per-rule rather than per-family preview markers; full family list.)
 
-[^8]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Hopper, T. (2026). [How to configure recommended Ruff defaults](https://pydevtools.com/handbook/how-to/how-to-configure-recommended-ruff-defaults/). Python Developer Tooling Handbook. Verified accessible (HTTP 200) 2026-08-06. (17-code community `extend-select`; updated 2026-07-30, verified against Ruff 0.16.)
+[^8]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Hopper, T. (2026). [How to configure recommended Ruff defaults](https://pydevtools.com/handbook/how-to/how-to-configure-recommended-ruff-defaults/). Python Developer Tooling Handbook. Verified accessible (HTTP 200) 2026-08-06. (17-code community `extend-select`; updated 2026-07-30, verified against Ruff 0.16.)
 
-[^9]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Preview](https://docs.astral.sh/ruff/preview/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`ALL` excludes preview rules unless preview mode is enabled; no `ALL`-plus-preview caution.)
+[^9]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Preview](https://docs.astral.sh/ruff/preview/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`ALL` excludes preview rules unless preview mode is enabled; no `ALL`-plus-preview caution.)
 
-[^10]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [subprocess-run-without-check (PLW1510)](https://docs.astral.sh/ruff/rules/subprocess-run-without-check/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Silent-failure rationale; fix withheld from auto-application to avoid masking intent.)
+[^10]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [subprocess-run-without-check (PLW1510)](https://docs.astral.sh/ruff/rules/subprocess-run-without-check/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Silent-failure rationale; fix withheld from auto-application to avoid masking intent.)
 
-[^11]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/PyCQA. (2026). [flake8-bugbear](https://github.com/PyCQA/flake8-bugbear). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Self-description; B0xx default vs B9xx opinionated-and-off-by-default.)
+[^11]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/PyCQA. (2026). [flake8-bugbear](https://github.com/PyCQA/flake8-bugbear). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Self-description; B0xx default vs B9xx opinionated-and-off-by-default.)
 
-[^12]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [datetime-timezone-utc (UP017)](https://docs.astral.sh/ruff/rules/datetime-timezone-utc/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Python 3.11 gate, `target-version` dependence, fix safe unless comments present.)
+[^12]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [datetime-timezone-utc (UP017)](https://docs.astral.sh/ruff/rules/datetime-timezone-utc/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Python 3.11 gate, `target-version` dependence, fix safe unless comments present.)
 
-[^13]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [multiple-with-statements (SIM117)](https://docs.astral.sh/ruff/rules/multiple-with-statements/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Readability rationale; fix availability limited by configured line length.)
+[^13]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [multiple-with-statements (SIM117)](https://docs.astral.sh/ruff/rules/multiple-with-statements/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Readability rationale; fix availability limited by configured line length.)
 
-[^14]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [import-outside-top-level (PLC0415)](https://docs.astral.sh/ruff/rules/import-outside-top-level/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Concedes circular-dependency and deferred-costly-load as legitimate uses.)
+[^14]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [import-outside-top-level (PLC0415)](https://docs.astral.sh/ruff/rules/import-outside-top-level/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Concedes circular-dependency and deferred-costly-load as legitimate uses.)
 
-[^15]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [The Ruff Formatter](https://docs.astral.sh/ruff/formatter/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Formatter-conflict avoid-list including COM812; E501 best-effort caveat; W505 absent.)
+[^15]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [The Ruff Formatter](https://docs.astral.sh/ruff/formatter/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (Formatter-conflict avoid-list including COM812; E501 best-effort caveat; W505 absent.)
 
-[^16]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [assert (S101)](https://docs.astral.sh/ruff/rules/assert/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`-O` removal rationale; only documented exemption is `TYPE_CHECKING`, not tests.)
+[^16]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [assert (S101)](https://docs.astral.sh/ruff/rules/assert/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (`-O` removal rationale; only documented exemption is `TYPE_CHECKING`, not tests.)
 
-[^17]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Configuring Ruff](https://docs.astral.sh/ruff/configuration/) and [Settings: per-file-ignores](https://docs.astral.sh/ruff/settings/#lint_per-file-ignores). Ruff Documentation. Both verified accessible (HTTP 200) 2026-08-06. (Test-directory `per-file-ignores` idiom, `!` negation, `extend-per-file-ignores`.)
+[^17]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [Configuring Ruff](https://docs.astral.sh/ruff/configuration/) and [Settings: per-file-ignores](https://docs.astral.sh/ruff/settings/#lint_per-file-ignores). Ruff Documentation. Both verified accessible (HTTP 200) 2026-08-06. (Test-directory `per-file-ignores` idiom, `!` negation, `extend-per-file-ignores`.)
 
-[^18]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/1337skills. (2026). [Ruff cheatsheet](https://1337skills.com/cheatsheets/ruff/); and Bevan, C. [Full Ruff settings for pyproject](https://gist.github.com/cfbevan/8f97eaa4e8769e9a34245f1ef641e729). GitHub Gist. Verified accessible (HTTP 200) 2026-08-06. (Community convention: test dirs silence S101 and annotation rules; gist maps `**/{tests,docs,tools}/*` to S101, S104, S106. Secondary sources, weighted as convention not authority.)
+[^18]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/1337skills. (2026). [Ruff cheatsheet](https://1337skills.com/cheatsheets/ruff/); and Bevan, C. [Full Ruff settings for pyproject](https://gist.github.com/cfbevan/8f97eaa4e8769e9a34245f1ef641e729). GitHub Gist. Verified accessible (HTTP 200) 2026-08-06. (Community convention: test dirs silence S101 and annotation rules; gist maps `**/{tests,docs,tools}/*` to S101, S104, S106. Secondary sources, weighted as convention not authority.)
 
-[^19]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Pydantic. (2026). [pyproject.toml](https://raw.githubusercontent.com/pydantic/pydantic/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 120; 16-code select; `tests/*` exempted from D, B, C4.)
+[^19]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Pydantic. (2026). [pyproject.toml](https://raw.githubusercontent.com/pydantic/pydantic/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 120; 16-code select; `tests/*` exempted from D, B, C4.)
 
-[^20]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [uv ruff.toml](https://raw.githubusercontent.com/astral-sh/uv/main/ruff.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (`extend-select = ["I", "B"]`; `__init__.py` exempted from F403, F405.)
+[^20]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [uv ruff.toml](https://raw.githubusercontent.com/astral-sh/uv/main/ruff.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (`extend-select = ["I", "B"]`; `__init__.py` exempted from F403, F405.)
 
-[^21]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Encode. (2026). [httpx pyproject.toml](https://raw.githubusercontent.com/encode/httpx/master/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (select E, F, I, B, PIE; `__init__.py` exempted from F403, F405.)
+[^21]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Encode. (2026). [httpx pyproject.toml](https://raw.githubusercontent.com/encode/httpx/master/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (select E, F, I, B, PIE; `__init__.py` exempted from F403, F405.)
 
-[^22]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [FAQ](https://docs.astral.sh/ruff/faq/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (E501 fires independently of the formatter; `D` off by default; convention narrows `D`; 88 appears only in illustrative snippets.)
+[^22]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [FAQ](https://docs.astral.sh/ruff/faq/). Ruff Documentation. Verified accessible (HTTP 200) 2026-08-06. (E501 fires independently of the formatter; `D` off by default; convention narrows `D`; 88 appears only in illustrative snippets.)
 
-[^23]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/neutrinoceros. (2023). [Is it possible to exclude test files for a subset of rules? (#8471)](https://github.com/astral-sh/ruff/issues/8471). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Closed; maintainer reply not present in retrieved content.)
+[^23]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/neutrinoceros. (2023). [Is it possible to exclude test files for a subset of rules? (#8471)](https://github.com/astral-sh/ruff/issues/8471). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Closed; maintainer reply not present in retrieved content.)
 
-[^24]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Soria, E. (2023). [Adding ruff to existing codebase](https://blog.enriquesoria.com/add-ruff-existing-codebase/). Verified accessible (HTTP 200) 2026-08-06. (Four-commit pattern: configure, autofix commit, `--add-noqa`, `.git-blame-ignore-revs`. Background source, pre-window, but the pattern remains current.)
+[^24]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Soria, E. (2023). [Adding ruff to existing codebase](https://blog.enriquesoria.com/add-ruff-existing-codebase/). Verified accessible (HTTP 200) 2026-08-06. (Four-commit pattern: configure, autofix commit, `--add-noqa`, `.git-blame-ignore-revs`. Background source, pre-window, but the pattern remains current.)
 
-[^25]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Python Poetry. (2026). [pyproject.toml](https://raw.githubusercontent.com/python-poetry/poetry/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 88; 13-code extend-select; `unfixable = ["ERA"]`.)
+[^25]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Python Poetry. (2026). [pyproject.toml](https://raw.githubusercontent.com/python-poetry/poetry/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 88; 13-code extend-select; `unfixable = ["ERA"]`.)
 
-[^26]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Böckeler, B. (2026). [Maintainability sensors for coding agents](https://martinfowler.com/articles/sensors-for-coding-agents.html). martinfowler.com. Verified accessible (HTTP 200) 2026-08-06. (Published 2026-05-27. Linters as agent sensors; feedback-overload warning; illusion-of-quality risk; negotiable enforcement.)
+[^26]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Böckeler, B. (2026). [Maintainability sensors for coding agents](https://martinfowler.com/articles/sensors-for-coding-agents.html). martinfowler.com. Verified accessible (HTTP 200) 2026-08-06. (Published 2026-05-27. Linters as agent sensors; feedback-overload warning; illusion-of-quality risk; negotiable enforcement.)
 
-[^27]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Zhu, Y. C., Tsantalis, N., & Rigby, P. C. (2026). [AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development](https://arxiv.org/html/2605.02741). arXiv:2605.02741v1 [cs.SE]. Verified accessible (HTTP 200) 2026-08-06. (Long Method 11 vs 1 human baseline; volume-to-architectural-smell correlation 0.94; "Volume-Quality Inverse Law". Preprint, not peer-reviewed.)
+[^27]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Zhu, Y. C., Tsantalis, N., & Rigby, P. C. (2026). [AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development](https://arxiv.org/html/2605.02741). arXiv:2605.02741v1 [cs.SE]. Verified accessible (HTTP 200) 2026-08-06. (Long Method 11 vs 1 human baseline; volume-to-architectural-smell correlation 0.94; "Volume-Quality Inverse Law". Preprint, not peer-reviewed.)
 
-[^28]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Peru, N. (2026). [When linting is not enough](https://www.sonarsource.com/blog/linting-ai-assisted-development/). Sonar. Verified accessible (HTTP 200) 2026-08-06. (Published 2026-04-27. Cites university work reporting 61% correct / 10.5% secure. Vendor content — weighted accordingly.)
+[^28]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Peru, N. (2026). [When linting is not enough](https://www.sonarsource.com/blog/linting-ai-assisted-development/). Sonar. Verified accessible (HTTP 200) 2026-08-06. (Published 2026-04-27. Cites university work reporting 61% correct / 10.5% secure. Vendor content — weighted accordingly.)
 
-[^29]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Firouzi, E., & Ghafari, M. (2026). [Persistent Human Feedback, LLMs, and Static Analyzers for Secure Code Generation and Vulnerability Detection](https://arxiv.org/html/2602.05868). arXiv:2602.05868v1. Verified accessible (HTTP 200) 2026-08-06. (1,080 samples; Semgrep 65% / CodeQL 61% ground-truth match; recall 0.54 / 0.34. Preprint.)
+[^29]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Firouzi, E., & Ghafari, M. (2026). [Persistent Human Feedback, LLMs, and Static Analyzers for Secure Code Generation and Vulnerability Detection](https://arxiv.org/html/2602.05868). arXiv:2602.05868v1. Verified accessible (HTTP 200) 2026-08-06. (1,080 samples; Semgrep 65% / CodeQL 61% ground-truth match; recall 0.54 / 0.34. Preprint.)
 
-[^30]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Deshapriya, L., Licorish, S. A., & Woodford, B. J. (2026). [Understanding warnings generated by PMD and SonarQube, their rules and compliance to established coding standards](https://doi.org/10.1016/j.scico.2026.103470). *Science of Computer Programming*, 252, 103470. Publisher page returned HTTP 403 (WAF) on 2026-08-06 after a full-header browser-identified fetch; existence and metadata confirmed via the Crossref API, abstract retrieved via the OpenAlex API, both 2026-08-06. Quoted findings are from the author abstract, not the full text.
+[^30]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Deshapriya, L., Licorish, S. A., & Woodford, B. J. (2026). [Understanding warnings generated by PMD and SonarQube, their rules and compliance to established coding standards](https://doi.org/10.1016/j.scico.2026.103470). *Science of Computer Programming*, 252, 103470. Publisher page returned HTTP 403 (WAF) on 2026-08-06 after a full-header browser-identified fetch; existence and metadata confirmed via the Crossref API, abstract retrieved via the OpenAlex API, both 2026-08-06. Quoted findings are from the author abstract, not the full text.
 
-[^31]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Astral. (2026). [ruff pyproject.toml](https://raw.githubusercontent.com/astral-sh/ruff/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Ruff's own config: 13-entry select including the single rule S602; ignores B011 and E501; no per-file-ignores.)
+[^31]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Astral. (2026). [ruff pyproject.toml](https://raw.githubusercontent.com/astral-sh/ruff/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Ruff's own config: 13-entry select including the single rule S602; ignores B011 and E501; no per-file-ignores.)
 
-[^32]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Typer. (2026). [pyproject.toml](https://raw.githubusercontent.com/fastapi/typer/master/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (select E, W, F, I, B, C4, UP, TID; E501 ignored as formatter-handled; 9 doc-path per-file-ignores.)
+[^32]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Typer. (2026). [pyproject.toml](https://raw.githubusercontent.com/fastapi/typer/master/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (select E, W, F, I, B, C4, UP, TID; E501 ignored as formatter-handled; 9 doc-path per-file-ignores.)
 
-[^33]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/dbcli. (2026). [pgcli pyproject.toml](https://raw.githubusercontent.com/dbcli/pgcli/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 140; select A, E, W, F, C4, PIE, TID; formatter-conflict codes explicitly ignored.)
+[^33]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/dbcli. (2026). [pgcli pyproject.toml](https://raw.githubusercontent.com/dbcli/pgcli/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (line-length 140; select A, E, W, F, C4, PIE, TID; formatter-conflict codes explicitly ignored.)
 
-[^34]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/Textualize. (2026). [textual pyproject.toml](https://raw.githubusercontent.com/Textualize/textual/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Ruff present but configures only `target-version = "py39"`; no select at all.)
+[^34]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/Textualize. (2026). [textual pyproject.toml](https://raw.githubusercontent.com/Textualize/textual/main/pyproject.toml). GitHub. Verified accessible (HTTP 200) 2026-08-06. (Ruff present but configures only `target-version = "py39"`; no select at all.)
 
-[^35]: https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/HTTPie. (2026). [cli setup.cfg](https://raw.githubusercontent.com/httpie/cli/master/setup.cfg). GitHub. Verified accessible (HTTP 200) 2026-08-06. (No Ruff; flake8 with `ignore = E501,W503`. The project's `pyproject.toml` returned HTTP 404 — linter config lives in setup.cfg.)
+[^35]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/HTTPie. (2026). [cli setup.cfg](https://raw.githubusercontent.com/httpie/cli/master/setup.cfg). GitHub. Verified accessible (HTTP 200) 2026-08-06. (No Ruff; flake8 with `ignore = E501,W503`. The project's `pyproject.toml` returned HTTP 404 — linter config lives in setup.cfg.)
 
 <!-- /doc:region name="body" -->
 
@@ -1243,4 +1243,4 @@ produced the disconfirming `PTH`-in-zero-of-nine-peers note.
 
 ---
 
-Source: [`docs/research/ruff-ruleset-selection.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/ruff-ruleset-selection.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/ruff-ruleset-selection.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/ruff-ruleset-selection.md). Generated from the repository; edits made here are overwritten.

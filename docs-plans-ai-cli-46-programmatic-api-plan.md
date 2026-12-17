@@ -153,4 +153,4 @@ from ai_cli.quota import read_latest_snapshot, QuotaSnapshot
 
 ---
 
-Source: [`docs/plans/ai-cli-46-programmatic-api-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/ai-cli-46-programmatic-api-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/ai-cli-46-programmatic-api-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/ai-cli-46-programmatic-api-plan.md). Generated from the repository; edits made here are overwritten.

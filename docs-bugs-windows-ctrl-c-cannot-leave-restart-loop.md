@@ -131,4 +131,4 @@ control around native programs.
 
 ---
 
-Source: [`docs/bugs/windows-ctrl-c-cannot-leave-restart-loop.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/windows-ctrl-c-cannot-leave-restart-loop.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/windows-ctrl-c-cannot-leave-restart-loop.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/windows-ctrl-c-cannot-leave-restart-loop.md). Generated from the repository; edits made here are overwritten.

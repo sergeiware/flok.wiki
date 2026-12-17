@@ -356,4 +356,4 @@ Single batch — all tasks are tightly coupled; no value in shipping detection w
 
 ---
 
-Source: [`docs/plans/process-hygiene-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/process-hygiene-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/process-hygiene-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/process-hygiene-plan.md). Generated from the repository; edits made here are overwritten.

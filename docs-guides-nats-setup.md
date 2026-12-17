@@ -243,4 +243,4 @@ This enables session event coordination and other fleet messaging between your l
 
 ---
 
-Source: [`docs/guides/nats-setup.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/guides/nats-setup.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/guides/nats-setup.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/guides/nats-setup.md). Generated from the repository; edits made here are overwritten.

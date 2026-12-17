@@ -138,4 +138,4 @@ source: <!-- claude-opus / human / etc. -->
 
 ---
 
-Source: [`docs/designs/ARCH-TEMPLATE.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/ARCH-TEMPLATE.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/ARCH-TEMPLATE.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/ARCH-TEMPLATE.md). Generated from the repository; edits made here are overwritten.

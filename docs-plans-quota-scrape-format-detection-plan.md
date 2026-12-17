@@ -313,4 +313,4 @@ ACs to cover:
 
 ---
 
-Source: [`docs/plans/quota-scrape-format-detection-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/quota-scrape-format-detection-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/quota-scrape-format-detection-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/quota-scrape-format-detection-plan.md). Generated from the repository; edits made here are overwritten.

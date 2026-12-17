@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/credential-helper-transient-marker.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/credential-helper-transient-marker.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/credential-helper-transient-marker.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/credential-helper-transient-marker.added.md). Generated from the repository; edits made here are overwritten.

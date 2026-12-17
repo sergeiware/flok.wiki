@@ -162,7 +162,7 @@ max_timeout_seconds = 120
 ```
 
 A key your file leaves out takes the shipped value
-([src/ai_cli/data/retry.toml](https://github.com/iconosys/ai-cli-utils/blob/main/src/ai_cli/data/retry.toml)). The template
+([src/ai_cli/data/retry.toml](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/data/retry.toml)). The template
 ([docs/reference/config.toml](docs-reference-config.toml)) leaves `[retry]` out, so a new
 config file never pins today's default; this section is where the policy is documented. Your own `[retry]` values
 apply to every site, ahead of the shipped per-site tables; a `[retry.<site>]` table of
@@ -389,4 +389,4 @@ The color palette (16 entries, configurable) is defined in `[iterm2.palette]`. E
 
 ---
 
-Source: [`README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.

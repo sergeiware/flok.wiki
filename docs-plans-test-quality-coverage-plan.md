@@ -779,4 +779,4 @@ Both candidates identified earlier are mockable and get real tests in T-04:
 
 ---
 
-Source: [`docs/plans/test-quality-coverage-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/test-quality-coverage-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/test-quality-coverage-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/test-quality-coverage-plan.md). Generated from the repository; edits made here are overwritten.

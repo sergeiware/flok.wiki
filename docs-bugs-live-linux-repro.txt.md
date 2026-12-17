@@ -128,4 +128,4 @@ sigsuspend.isra.0
 
 ---
 
-Source: [`docs/bugs/live-linux-repro.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/live-linux-repro.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/live-linux-repro.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/live-linux-repro.txt). Generated from the repository; edits made here are overwritten.

@@ -156,4 +156,4 @@ untouched. The focused agent and recovery gate passed all 61 cases.
 
 ---
 
-Source: [`docs/bugs/session-migration-recovery.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/session-migration-recovery.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/session-migration-recovery.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/session-migration-recovery.md). Generated from the repository; edits made here are overwritten.

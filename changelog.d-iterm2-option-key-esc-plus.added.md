@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/iterm2-option-key-esc-plus.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/iterm2-option-key-esc-plus.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/iterm2-option-key-esc-plus.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/iterm2-option-key-esc-plus.added.md). Generated from the repository; edits made here are overwritten.

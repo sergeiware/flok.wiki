@@ -92,4 +92,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/37-terminal-30-no-session.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/37-terminal-30-no-session.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/37-terminal-30-no-session.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/37-terminal-30-no-session.txt). Generated from the repository; edits made here are overwritten.

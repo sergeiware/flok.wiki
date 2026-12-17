@@ -164,4 +164,4 @@ It's only useful when there are regular external PRs. Not a v1.0.0 blocker.
 
 ---
 
-Source: [`docs/plans/release-v1.0.0-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/release-v1.0.0-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/release-v1.0.0-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/release-v1.0.0-plan.md). Generated from the repository; edits made here are overwritten.

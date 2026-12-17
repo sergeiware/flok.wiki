@@ -206,4 +206,4 @@ it still checks for the manual finish command when repair fails.
 
 ---
 
-Source: [`docs/bugs/launch-guard-replans-verified-migration.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/launch-guard-replans-verified-migration.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/launch-guard-replans-verified-migration.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/launch-guard-replans-verified-migration.md). Generated from the repository; edits made here are overwritten.

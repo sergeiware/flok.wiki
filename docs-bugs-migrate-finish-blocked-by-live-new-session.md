@@ -129,4 +129,4 @@ on every launch reports nothing new.
 
 ---
 
-Source: [`docs/bugs/migrate-finish-blocked-by-live-new-session.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-finish-blocked-by-live-new-session.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-finish-blocked-by-live-new-session.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-finish-blocked-by-live-new-session.md). Generated from the repository; edits made here are overwritten.

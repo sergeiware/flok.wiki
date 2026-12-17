@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/pr-task-link-gate.added.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/pr-task-link-gate.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/pr-task-link-gate.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/pr-task-link-gate.added.md). Generated from the repository; edits made here are overwritten.

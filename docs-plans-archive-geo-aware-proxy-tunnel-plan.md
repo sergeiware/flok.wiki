@@ -229,4 +229,4 @@ Recommendation: ordered relay list (D-3 Option B) covers this — Mac primary, V
 
 ---
 
-Source: [`docs/plans/archive/geo-aware-proxy-tunnel-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/archive/geo-aware-proxy-tunnel-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/geo-aware-proxy-tunnel-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/archive/geo-aware-proxy-tunnel-plan.md). Generated from the repository; edits made here are overwritten.

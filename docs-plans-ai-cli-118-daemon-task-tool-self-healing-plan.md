@@ -8,7 +8,7 @@ template_version: "plan-1.0.0"
 stub: false
 ---
 
-<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/relative-path>)
+<!-- DOC-LINK CONVENTION: link other docs as PLAIN RELATIVE Markdown links [📄 <repo>/<relpath>](<https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/relative-path>)
      — plain link text, NO backticks; NEVER the vscode://file scheme. -->
 
 # Detect and remediate CC daemon-restart Task* tool disconnects
@@ -794,4 +794,4 @@ Questions):
 
 ---
 
-Source: [`docs/plans/ai-cli-118-daemon-task-tool-self-healing-plan.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/plans/ai-cli-118-daemon-task-tool-self-healing-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/ai-cli-118-daemon-task-tool-self-healing-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/ai-cli-118-daemon-task-tool-self-healing-plan.md). Generated from the repository; edits made here are overwritten.

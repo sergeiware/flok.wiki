@@ -118,4 +118,4 @@ scaffolding and the unrequested commit had to be reverted (see Fix Log) after re
 
 ---
 
-Source: [`docs/bugs/aicli-store-empty-fresh-machine.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/aicli-store-empty-fresh-machine.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/aicli-store-empty-fresh-machine.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/aicli-store-empty-fresh-machine.md). Generated from the repository; edits made here are overwritten.

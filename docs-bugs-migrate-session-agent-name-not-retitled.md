@@ -131,4 +131,4 @@ the client restores from.
 
 ---
 
-Source: [`docs/bugs/migrate-session-agent-name-not-retitled.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/migrate-session-agent-name-not-retitled.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-agent-name-not-retitled.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-session-agent-name-not-retitled.md). Generated from the repository; edits made here are overwritten.

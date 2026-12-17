@@ -14,4 +14,4 @@
 
 ---
 
-Source: [`docs/audits/single-source-cli-docs-implementation-audit.receipt.jsonl`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/audits/single-source-cli-docs-implementation-audit.receipt.jsonl). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/single-source-cli-docs-implementation-audit.receipt.jsonl`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/single-source-cli-docs-implementation-audit.receipt.jsonl). Generated from the repository; edits made here are overwritten.

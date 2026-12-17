@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/terminal-launch-hygiene.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/terminal-launch-hygiene.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/terminal-launch-hygiene.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/terminal-launch-hygiene.fixed.md). Generated from the repository; edits made here are overwritten.

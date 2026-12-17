@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/38woc-planned-reset-bound-colour.fixed.md`](https://github.com/iconosys/ai-cli-utils/blob/main/changelog.d/38woc-planned-reset-bound-colour.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/38woc-planned-reset-bound-colour.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/38woc-planned-reset-bound-colour.fixed.md). Generated from the repository; edits made here are overwritten.

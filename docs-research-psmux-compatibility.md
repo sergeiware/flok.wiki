@@ -157,4 +157,4 @@ multiplexer with `ai c <name> -b`.
 
 ---
 
-Source: [`docs/research/psmux-compatibility.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/research/psmux-compatibility.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/psmux-compatibility.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/psmux-compatibility.md). Generated from the repository; edits made here are overwritten.

@@ -84,4 +84,4 @@ timing or attempt to resolve that separate issue.
 
 ---
 
-Source: [`docs/bugs/ai-cli-ai-c-session-naming-appends-jsqz.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-ai-c-session-naming-appends-jsqz.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-ai-c-session-naming-appends-jsqz.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-ai-c-session-naming-appends-jsqz.md). Generated from the repository; edits made here are overwritten.

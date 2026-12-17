@@ -18,4 +18,4 @@ stateDiagram-v2
 
 ---
 
-Source: [`docs/images/architecture/session-lifecycle.mmd`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/images/architecture/session-lifecycle.mmd). Generated from the repository; edits made here are overwritten.
+Source: [`docs/images/architecture/session-lifecycle.mmd`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/images/architecture/session-lifecycle.mmd). Generated from the repository; edits made here are overwritten.

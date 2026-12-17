@@ -11,7 +11,7 @@ Repeatable workflows, operational how-tos, and development processes.
 - **Reference material** (formulas, specs, API docs) → `docs/designs/` or `docs/reference/`
 - **User-facing guides** → `docs/guide/`
 
-**Relationship to CLAUDE.md:** CLAUDE.md contains concise behavioral rules. When a rule needs detailed steps, checklists, or anti-patterns, the detail goes in a procedure doc here, and CLAUDE.md links to it. See the [4-layer session config model](https://github.com/iconosys/ai-cli-utils/blob/main/.claude/skills/persist/SKILL.md) for how procedures fit into the broader config system.
+**Relationship to CLAUDE.md:** CLAUDE.md contains concise behavioral rules. When a rule needs detailed steps, checklists, or anti-patterns, the detail goes in a procedure doc here, and CLAUDE.md links to it. See the [4-layer session config model](https://github.com/sergeiware/ai-cli-utils/blob/main/.claude/skills/persist/SKILL.md) for how procedures fit into the broader config system.
 
 ## Index
 
@@ -28,4 +28,4 @@ Repeatable workflows, operational how-tos, and development processes.
 
 ---
 
-Source: [`docs/procedures/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/procedures/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/procedures/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/procedures/README.md). Generated from the repository; edits made here are overwritten.

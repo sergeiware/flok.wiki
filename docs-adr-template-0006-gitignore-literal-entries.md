@@ -21,4 +21,4 @@ Governs: `.gitignore`.
 
 ---
 
-Source: [`docs/adr/template/0006-gitignore-literal-entries.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/adr/template/0006-gitignore-literal-entries.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0006-gitignore-literal-entries.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0006-gitignore-literal-entries.md). Generated from the repository; edits made here are overwritten.

@@ -14,4 +14,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/07-host-filter.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/07-host-filter.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/07-host-filter.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/07-host-filter.txt). Generated from the repository; edits made here are overwritten.

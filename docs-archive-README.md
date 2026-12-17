@@ -14,4 +14,4 @@ Deprecated or superseded docs preserved for reference.
 
 ---
 
-Source: [`docs/archive/README.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/archive/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/archive/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/archive/README.md). Generated from the repository; edits made here are overwritten.

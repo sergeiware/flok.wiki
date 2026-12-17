@@ -134,4 +134,4 @@ path, no public contract change.
 
 ---
 
-Source: [`docs/bugs/ai-cli-reattach-live-session-worktree-sync.md`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/bugs/ai-cli-reattach-live-session-worktree-sync.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-reattach-live-session-worktree-sync.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-reattach-live-session-worktree-sync.md). Generated from the repository; edits made here are overwritten.

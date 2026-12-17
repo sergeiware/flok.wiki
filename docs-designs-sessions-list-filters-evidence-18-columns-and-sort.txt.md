@@ -21,4 +21,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/18-columns-and-sort.txt`](https://github.com/iconosys/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/18-columns-and-sort.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/18-columns-and-sort.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/18-columns-and-sort.txt). Generated from the repository; edits made here are overwritten.
