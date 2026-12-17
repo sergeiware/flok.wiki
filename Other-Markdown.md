@@ -4,6 +4,7 @@
 - [Held docs: read the canonical README first](.claude-rules-held-docs-fallback) (`.claude/rules/held-docs-fallback.md`)
 - [Delete comments](.claude-skills-delete-comment-SKILL) (`.claude/skills/delete-comment/SKILL.md`)
 - [Markdown lint](.claude-skills-lint-md-SKILL) (`.claude/skills/lint-md/SKILL.md`)
+- [Verify](.claude-skills-verify-SKILL) (`.claude/skills/verify/SKILL.md`)
 - [pull request template](.github-pull_request_template) (`.github/pull_request_template.md`)
 - [Lean configuration](AGENTS) (`AGENTS.md`)
 - [Instructions](CLAUDE-full) (`CLAUDE-full.md`)
