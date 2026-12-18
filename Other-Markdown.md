@@ -52,6 +52,7 @@
 - [background attach macos argv.fixed](changelog.d-background-attach-macos-argv.fixed) (`changelog.d/background-attach-macos-argv.fixed.md`)
 - [bfgug remote control requirement config.added](changelog.d-bfgug-remote-control-requirement-config.added) (`changelog.d/bfgug-remote-control-requirement-config.added.md`)
 - [bkdh doctor alias conflicts.added](changelog.d-bkdh-doctor-alias-conflicts.added) (`changelog.d/bkdh-doctor-alias-conflicts.added.md`)
+- [canonical test session.added](changelog.d-canonical-test-session.added) (`changelog.d/canonical-test-session.added.md`)
 - [case insensitive project alias lookup.fixed](changelog.d-case-insensitive-project-alias-lookup.fixed) (`changelog.d/case-insensitive-project-alias-lookup.fixed.md`)
 - [cdp launch profile attestation.added](changelog.d-cdp-launch-profile-attestation.added) (`changelog.d/cdp-launch-profile-attestation.added.md`)
 - [cdp named profiles.added](changelog.d-cdp-named-profiles.added) (`changelog.d/cdp-named-profiles.added.md`)
