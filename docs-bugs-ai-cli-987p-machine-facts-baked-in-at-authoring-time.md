@@ -166,4 +166,4 @@ from configured sync/remote settings rather than `sys.platform`.
 
 ---
 
-Source: [`docs/bugs/ai-cli-987p-machine-facts-baked-in-at-authoring-time.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-987p-machine-facts-baked-in-at-authoring-time.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-987p-machine-facts-baked-in-at-authoring-time.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-987p-machine-facts-baked-in-at-authoring-time.md). Generated from the repository; edits made here are overwritten.

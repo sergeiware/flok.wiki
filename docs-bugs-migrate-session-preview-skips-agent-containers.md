@@ -122,4 +122,4 @@ report the state before those steps rather than the state the real run reaches.
 
 ---
 
-Source: [`docs/bugs/migrate-session-preview-skips-agent-containers.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-session-preview-skips-agent-containers.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-preview-skips-agent-containers.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/migrate-session-preview-skips-agent-containers.md). Generated from the repository; edits made here are overwritten.

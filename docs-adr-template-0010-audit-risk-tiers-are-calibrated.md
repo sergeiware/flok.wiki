@@ -9,4 +9,4 @@ Change them from new telemetry, not by hand-tuning one repository.
 
 ---
 
-Source: [`docs/adr/template/0010-audit-risk-tiers-are-calibrated.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0010-audit-risk-tiers-are-calibrated.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0010-audit-risk-tiers-are-calibrated.md`](https://github.com/sergeiware/flok/blob/main/docs/adr/template/0010-audit-risk-tiers-are-calibrated.md). Generated from the repository; edits made here are overwritten.

@@ -485,35 +485,35 @@ a documented, version-independent transaction API.
 
 ## Sources
 
-[^1]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [tmux 3.7c release](https://github.com/tmux/tmux/releases/tag/3.7c). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Current release, release date, and tag commit `e476c12`.)
+[^1]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [tmux 3.7c release](https://github.com/tmux/tmux/releases/tag/3.7c). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Current release, release date, and tag commit `e476c12`.)
 
-[^2]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [tmux(1), command queues and parsing, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L434-L529). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Per-client queues, ordered execution, immediate conditional insertion, waiting commands, and command sequences.)
+[^2]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [tmux(1), command queues and parsing, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L434-L529). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Per-client queues, ordered execution, immediate conditional insertion, waiting commands, and command sequences.)
 
-[^3]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`proc.c`, lines 210–216, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/proc.c#L210-L216). GitHub. Verified accessible (HTTP 200) 2026-08-28. (`event_loop(EVLOOP_ONCE)` followed by the server loop callback.)
+[^3]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`proc.c`, lines 210–216, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/proc.c#L210-L216). GitHub. Verified accessible (HTTP 200) 2026-08-28. (`event_loop(EVLOOP_ONCE)` followed by the server loop callback.)
 
-[^4]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`server.c`, lines 247–263, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/server.c#L247-L263). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Global and per-client queue iteration.)
+[^4]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`server.c`, lines 247–263, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/server.c#L247-L263). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Global and per-client queue iteration.)
 
-[^5]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`cmd-queue.c`, lines 688–763, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-queue.c#L688-L763). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Drain-until-empty-or-wait behavior.)
+[^5]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`cmd-queue.c`, lines 688–763, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-queue.c#L688-L763). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Drain-until-empty-or-wait behavior.)
 
-[^6]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`cmd-if-shell.c`, lines 65–124, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-if-shell.c#L65-L124). GitHub. Verified accessible (HTTP 200) 2026-08-28. (`-F` synchronous format evaluation, branch creation, immediate queue insertion, and non-waiting return.)
+[^6]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`cmd-if-shell.c`, lines 65–124, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-if-shell.c#L65-L124). GitHub. Verified accessible (HTTP 200) 2026-08-28. (`-F` synchronous format evaluation, branch creation, immediate queue insertion, and non-waiting return.)
 
-[^7]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`tmux.1` formats, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L6045-L6365) and [`format.c` window/pane loops, lines 4529–4649](https://github.com/tmux/tmux/blob/3.7c/format.c#L4529-L4649). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Comparisons, boolean operators, nested window/pane expansion, and loop ordering controls.)
+[^7]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`tmux.1` formats, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L6045-L6365) and [`format.c` window/pane loops, lines 4529–4649](https://github.com/tmux/tmux/blob/3.7c/format.c#L4529-L4649). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Comparisons, boolean operators, nested window/pane expansion, and loop ordering controls.)
 
-[^8]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`cmd-kill-session.c`, lines 19–71, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-kill-session.c#L19-L71). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Synchronous target resolution and session destruction; command flags.)
+[^8]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`cmd-kill-session.c`, lines 19–71, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-kill-session.c#L19-L71). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Synchronous target resolution and session destruction; command flags.)
 
-[^9]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [tmux(1), control mode, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L8107-L8149). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Newline-terminated commands/sequences and output blocks.)
+[^9]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [tmux(1), control mode, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L8107-L8149). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Newline-terminated commands/sequences and output blocks.)
 
-[^10]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`control.c`, lines 516–544, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/control.c#L516-L544). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Control input parses complete lines and appends them to the control client's queue.)
+[^10]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`control.c`, lines 516–544, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/control.c#L516-L544). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Control input parses complete lines and appends them to the control client's queue.)
 
-[^11]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`cmd-lock-server.c`, lines 25–72](https://github.com/tmux/tmux/blob/3.7c/cmd-lock-server.c#L25-L72) and [`server-fn.c`, lines 128–170](https://github.com/tmux/tmux/blob/3.7c/server-fn.c#L128-L170), version 3.7c. GitHub. Verified accessible (HTTP 200) 2026-08-28. (Lock commands dispatch to client TTY suspension; control clients are skipped.)
+[^11]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`cmd-lock-server.c`, lines 25–72](https://github.com/tmux/tmux/blob/3.7c/cmd-lock-server.c#L25-L72) and [`server-fn.c`, lines 128–170](https://github.com/tmux/tmux/blob/3.7c/server-fn.c#L128-L170), version 3.7c. GitHub. Verified accessible (HTTP 200) 2026-08-28. (Lock commands dispatch to client TTY suspension; control clients are skipped.)
 
-[^12]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [`cmd-wait-for.c`, lines 183–226, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-wait-for.c#L183-L226). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Cooperative named-channel locker queue.)
+[^12]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [`cmd-wait-for.c`, lines 183–226, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/cmd-wait-for.c#L183-L226). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Cooperative named-channel locker queue.)
 
-[^13]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [tmux(1), hooks, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L5807-L5864). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Hook triggers, ordering, and after-hooks.)
+[^13]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [tmux(1), hooks, version 3.7c](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L5807-L5864). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Hook triggers, ordering, and after-hooks.)
 
-[^14]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux. (2026). [tmux(1), unique IDs](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L906-L935) and [format variables](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L6529-L6683), version 3.7c. GitHub. Verified accessible (HTTP 200) 2026-08-28. (Lifetime uniqueness of session/window/pane IDs plus attachment, PID, dead-state, and count fields.)
+[^14]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux. (2026). [tmux(1), unique IDs](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L906-L935) and [format variables](https://github.com/tmux/tmux/blob/3.7c/tmux.1#L6529-L6683), version 3.7c. GitHub. Verified accessible (HTTP 200) 2026-08-28. (Lifetime uniqueness of session/window/pane IDs plus attachment, PID, dead-state, and count fields.)
 
-[^15]: https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux-python. (2026). [`libtmux/session.py`, current main](https://github.com/tmux-python/libtmux/blob/master/src/libtmux/session.py#L119-L137). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Context-manager existence check followed by a separate kill; direct `Session.kill` at lines 617–697; malformed native-filter warning at lines 278–379.)
+[^15]: https://github.com/sergeiware/flok/blob/main/docs/research/tmux-python. (2026). [`libtmux/session.py`, current main](https://github.com/tmux-python/libtmux/blob/master/src/libtmux/session.py#L119-L137). GitHub. Verified accessible (HTTP 200) 2026-08-28. (Context-manager existence check followed by a separate kill; direct `Session.kill` at lines 617–697; malformed native-filter warning at lines 278–379.)
 
 ## Revision Log
 
@@ -734,4 +734,4 @@ instead cite exact tagged source files and line ranges inline.
 
 ---
 
-Source: [`docs/research/tmux-atomic-session-fencing.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/tmux-atomic-session-fencing.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/tmux-atomic-session-fencing.md`](https://github.com/sergeiware/flok/blob/main/docs/research/tmux-atomic-session-fencing.md). Generated from the repository; edits made here are overwritten.

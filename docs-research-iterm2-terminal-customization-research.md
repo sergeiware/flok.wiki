@@ -78,4 +78,4 @@ Title-overwrite and transport limitations are now carried by [📄 automation fr
 
 ---
 
-Source: [`docs/research/iterm2-terminal-customization-research.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/iterm2-terminal-customization-research.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/iterm2-terminal-customization-research.md`](https://github.com/sergeiware/flok/blob/main/docs/research/iterm2-terminal-customization-research.md). Generated from the repository; edits made here are overwritten.

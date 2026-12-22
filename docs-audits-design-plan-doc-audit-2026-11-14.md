@@ -528,4 +528,4 @@ grep -c 'https\?://' docs/research/<doc>.md
 
 ---
 
-Source: [`docs/audits/design-plan-doc-audit-2026-11-14.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/design-plan-doc-audit-2026-11-14.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/design-plan-doc-audit-2026-11-14.md`](https://github.com/sergeiware/flok/blob/main/docs/audits/design-plan-doc-audit-2026-11-14.md). Generated from the repository; edits made here are overwritten.

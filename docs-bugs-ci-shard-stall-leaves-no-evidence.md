@@ -122,4 +122,4 @@ into their subprocess timeouts.
 
 ---
 
-Source: [`docs/bugs/ci-shard-stall-leaves-no-evidence.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ci-shard-stall-leaves-no-evidence.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ci-shard-stall-leaves-no-evidence.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ci-shard-stall-leaves-no-evidence.md). Generated from the repository; edits made here are overwritten.

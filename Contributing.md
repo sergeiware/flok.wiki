@@ -419,4 +419,4 @@ Open an issue on [GitHub Issues](https://github.com/sergeiwallace/ai-cli-utils/i
 
 ---
 
-Source: [`CONTRIBUTING.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/CONTRIBUTING.md). Generated from the repository; edits made here are overwritten.
+Source: [`CONTRIBUTING.md`](https://github.com/sergeiware/flok/blob/main/CONTRIBUTING.md). Generated from the repository; edits made here are overwritten.

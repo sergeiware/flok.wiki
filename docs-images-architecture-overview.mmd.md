@@ -21,4 +21,4 @@ flowchart TB
 
 ---
 
-Source: [`docs/images/architecture/overview.mmd`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/images/architecture/overview.mmd). Generated from the repository; edits made here are overwritten.
+Source: [`docs/images/architecture/overview.mmd`](https://github.com/sergeiware/flok/blob/main/docs/images/architecture/overview.mmd). Generated from the repository; edits made here are overwritten.

@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/select-tests-no-full-suite-on-pull-requests.changed.md). Generated from the repository; edits made here are overwritten.

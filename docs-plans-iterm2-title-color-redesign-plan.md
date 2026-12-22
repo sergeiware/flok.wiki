@@ -275,4 +275,4 @@ The doc must include a ## Table of Contents. Required sections:
 
 ---
 
-Source: [`docs/plans/iterm2-title-color-redesign-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/iterm2-title-color-redesign-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/iterm2-title-color-redesign-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/iterm2-title-color-redesign-plan.md). Generated from the repository; edits made here are overwritten.

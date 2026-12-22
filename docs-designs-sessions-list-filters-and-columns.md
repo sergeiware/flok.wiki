@@ -490,7 +490,7 @@ frames.
 ## Evidence
 
 Screenshots of the real `ai sessions list` for each state live in
-[sessions-list-filters-evidence/](https://github.com/sergeiware/ai-cli-utils/tree/main/docs/designs/sessions-list-filters-evidence). Each is a tmux pane capture
+[sessions-list-filters-evidence/](https://github.com/sergeiware/flok/tree/main/docs/designs/sessions-list-filters-evidence). Each is a tmux pane capture
 at a fixed viewport: the command was typed into the pane's shell, and the PNG keeps the pane's
 colours at exactly the pane's width, beside a plain-text copy of the same grid. The 60-, 80- and
 200-column shots are the primary evidence. The [README](docs-designs-sessions-list-filters-evidence-README)
@@ -509,4 +509,4 @@ block at 30 columns.
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-and-columns.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-and-columns.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-and-columns.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/sessions-list-filters-and-columns.md). Generated from the repository; edits made here are overwritten.

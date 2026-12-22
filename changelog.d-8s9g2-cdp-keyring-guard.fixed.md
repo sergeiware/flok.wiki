@@ -3,4 +3,4 @@
 
 ---
 
-Source: [`changelog.d/8s9g2-cdp-keyring-guard.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/8s9g2-cdp-keyring-guard.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/8s9g2-cdp-keyring-guard.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/8s9g2-cdp-keyring-guard.fixed.md). Generated from the repository; edits made here are overwritten.

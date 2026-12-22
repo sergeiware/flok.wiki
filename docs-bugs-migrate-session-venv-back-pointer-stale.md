@@ -148,4 +148,4 @@ other tooling, so a scan of the venv's own layout missed it. Reading the checkou
 
 ---
 
-Source: [`docs/bugs/migrate-session-venv-back-pointer-stale.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-session-venv-back-pointer-stale.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-venv-back-pointer-stale.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/migrate-session-venv-back-pointer-stale.md). Generated from the repository; edits made here are overwritten.

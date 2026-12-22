@@ -209,4 +209,4 @@ Commit and push `~/projects/CLAUDE.md` directly (it's the projects-wide file, no
 
 ---
 
-Source: [`docs/plans/skill-audit-copier-automation-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/skill-audit-copier-automation-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/skill-audit-copier-automation-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/skill-audit-copier-automation-plan.md). Generated from the repository; edits made here are overwritten.

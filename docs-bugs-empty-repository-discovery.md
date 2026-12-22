@@ -40,4 +40,4 @@ A successful discovery command must also provide the value being discovered.
 
 ---
 
-Source: [`docs/bugs/empty-repository-discovery.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/empty-repository-discovery.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/empty-repository-discovery.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/empty-repository-discovery.md). Generated from the repository; edits made here are overwritten.

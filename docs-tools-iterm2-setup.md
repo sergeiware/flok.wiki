@@ -251,4 +251,4 @@ Layout files live at `~/.config/iterm2/layouts/<name>.yaml`. Supports nested pan
 
 ---
 
-Source: [`docs/tools/iterm2-setup.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/tools/iterm2-setup.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/iterm2-setup.md`](https://github.com/sergeiware/flok/blob/main/docs/tools/iterm2-setup.md). Generated from the repository; edits made here are overwritten.

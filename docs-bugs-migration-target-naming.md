@@ -52,4 +52,4 @@ an operation runs in a different repository, and reuse existing alias precedence
 
 ---
 
-Source: [`docs/bugs/migration-target-naming.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migration-target-naming.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migration-target-naming.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/migration-target-naming.md). Generated from the repository; edits made here are overwritten.

@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/y2bz4-restart-stop-endings.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/y2bz4-restart-stop-endings.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/y2bz4-restart-stop-endings.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/y2bz4-restart-stop-endings.fixed.md). Generated from the repository; edits made here are overwritten.

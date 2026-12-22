@@ -187,4 +187,4 @@ Commit, push, deploy to Hetzner and Mac (3-place install per `feedback_aicli_dep
 
 ---
 
-Source: [`docs/plans/tunnel-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/tunnel-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/tunnel-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/tunnel-plan.md). Generated from the repository; edits made here are overwritten.

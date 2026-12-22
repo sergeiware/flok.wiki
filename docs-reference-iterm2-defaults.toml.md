@@ -151,4 +151,4 @@ ssh        = "Default"
 
 ---
 
-Source: [`docs/reference/iterm2-defaults.toml`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/reference/iterm2-defaults.toml). Generated from the repository; edits made here are overwritten.
+Source: [`docs/reference/iterm2-defaults.toml`](https://github.com/sergeiware/flok/blob/main/docs/reference/iterm2-defaults.toml). Generated from the repository; edits made here are overwritten.

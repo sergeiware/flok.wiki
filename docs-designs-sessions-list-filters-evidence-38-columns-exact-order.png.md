@@ -1,7 +1,7 @@
 # docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png
 
-[Download docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png)
+[Download docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png](https://github.com/sergeiware/flok/blob/main/docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png)
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png`](https://github.com/sergeiware/flok/blob/main/docs/designs/sessions-list-filters-evidence/38-columns-exact-order.png). Generated from the repository; edits made here are overwritten.

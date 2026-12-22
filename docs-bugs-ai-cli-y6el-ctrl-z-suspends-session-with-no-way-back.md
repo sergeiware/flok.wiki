@@ -276,4 +276,4 @@ in state `S`, and the own-group test left the stopped process resumed (`S`) inst
 
 ---
 
-Source: [`docs/bugs/ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-y6el-ctrl-z-suspends-session-with-no-way-back.md). Generated from the repository; edits made here are overwritten.

@@ -250,4 +250,4 @@ Capabilities: multimodal inputs, GCS bucket reads up to 100MB, private web data 
 
 ---
 
-Source: [`docs/plans/archive/ai-gemini-research-depth-tiers.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/archive/ai-gemini-research-depth-tiers.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/ai-gemini-research-depth-tiers.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/archive/ai-gemini-research-depth-tiers.md). Generated from the repository; edits made here are overwritten.

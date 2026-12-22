@@ -67,4 +67,4 @@ A session counts as a coordinator, and takes the `firstmate_*` values, when eith
 
 ---
 
-Source: [`docs/reference/session-model-policy.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/reference/session-model-policy.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/reference/session-model-policy.md`](https://github.com/sergeiware/flok/blob/main/docs/reference/session-model-policy.md). Generated from the repository; edits made here are overwritten.

@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/notification-url-deep-links.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/notification-url-deep-links.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/notification-url-deep-links.added.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/notification-url-deep-links.added.md). Generated from the repository; edits made here are overwritten.

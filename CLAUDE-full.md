@@ -217,4 +217,4 @@ Summarize context before spawning teams. Spawn prompts are self-contained (teamm
 
 ---
 
-Source: [`CLAUDE-full.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/CLAUDE-full.md). Generated from the repository; edits made here are overwritten.
+Source: [`CLAUDE-full.md`](https://github.com/sergeiware/flok/blob/main/CLAUDE-full.md). Generated from the repository; edits made here are overwritten.

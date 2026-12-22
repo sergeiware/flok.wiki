@@ -189,4 +189,4 @@ recorded-host comparison in `src/` through it.
 
 ---
 
-Source: [`docs/bugs/ai-cli-zqda6-reattach-refuses-row-under-former-host-id.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-zqda6-reattach-refuses-row-under-former-host-id.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-zqda6-reattach-refuses-row-under-former-host-id.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-zqda6-reattach-refuses-row-under-former-host-id.md). Generated from the repository; edits made here are overwritten.

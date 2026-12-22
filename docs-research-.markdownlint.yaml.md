@@ -19,4 +19,4 @@ MD032: false
 
 ---
 
-Source: [`docs/research/.markdownlint.yaml`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/.markdownlint.yaml). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/.markdownlint.yaml`](https://github.com/sergeiware/flok/blob/main/docs/research/.markdownlint.yaml). Generated from the repository; edits made here are overwritten.

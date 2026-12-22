@@ -116,4 +116,4 @@ messages.
 
 ---
 
-Source: [`docs/bugs/relaunch-background-copy-hold-loop.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/relaunch-background-copy-hold-loop.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/relaunch-background-copy-hold-loop.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/relaunch-background-copy-hold-loop.md). Generated from the repository; edits made here are overwritten.

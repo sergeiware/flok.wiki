@@ -456,4 +456,4 @@ comparison and final focused verification.
 
 ---
 
-Source: [`docs/bugs/legacy-supervisor-generation-recovery.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/legacy-supervisor-generation-recovery.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/legacy-supervisor-generation-recovery.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/legacy-supervisor-generation-recovery.md). Generated from the repository; edits made here are overwritten.

@@ -775,4 +775,4 @@ the `pull_request` trigger do it.
 
 ---
 
-Source: [`docs/procedures/github-actions-status.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/procedures/github-actions-status.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/procedures/github-actions-status.md`](https://github.com/sergeiware/flok/blob/main/docs/procedures/github-actions-status.md). Generated from the repository; edits made here are overwritten.

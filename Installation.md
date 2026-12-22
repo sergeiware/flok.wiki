@@ -146,4 +146,4 @@ ai --version
 
 ---
 
-Source: [`README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`README.md`](https://github.com/sergeiware/flok/blob/main/README.md). Generated from the repository; edits made here are overwritten.

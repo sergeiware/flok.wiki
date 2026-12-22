@@ -113,4 +113,4 @@ and its client console, not tmux, owns the pane size there.
 
 ---
 
-Source: [`docs/bugs/ai-cli-lb8hs-narrow-pane-ends-session.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-lb8hs-narrow-pane-ends-session.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-lb8hs-narrow-pane-ends-session.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-lb8hs-narrow-pane-ends-session.md). Generated from the repository; edits made here are overwritten.

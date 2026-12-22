@@ -274,4 +274,4 @@ Locate: inside `NATSClient.connect()`, in the retry loop, before the `nats.conne
 
 ---
 
-Source: [`docs/test/unit-tests.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/test/unit-tests.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/test/unit-tests.md`](https://github.com/sergeiware/flok/blob/main/docs/test/unit-tests.md). Generated from the repository; edits made here are overwritten.

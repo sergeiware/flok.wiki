@@ -26,4 +26,4 @@ Technical evaluations, tradeoff analyses, and architectural reasoning that surfa
 
 ---
 
-Source: [`docs/analysis/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/analysis/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/analysis/README.md`](https://github.com/sergeiware/flok/blob/main/docs/analysis/README.md). Generated from the repository; edits made here are overwritten.

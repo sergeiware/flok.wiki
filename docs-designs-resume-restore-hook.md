@@ -213,4 +213,4 @@ archives them all again.
 
 ---
 
-Source: [`docs/designs/resume-restore-hook.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/resume-restore-hook.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/resume-restore-hook.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/resume-restore-hook.md). Generated from the repository; edits made here are overwritten.

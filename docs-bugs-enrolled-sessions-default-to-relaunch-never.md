@@ -192,4 +192,4 @@ default and the old `changed_at` write were updated to the new contract.
 
 ---
 
-Source: [`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/enrolled-sessions-default-to-relaunch-never.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/enrolled-sessions-default-to-relaunch-never.md). Generated from the repository; edits made here are overwritten.

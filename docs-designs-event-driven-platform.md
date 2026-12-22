@@ -551,4 +551,4 @@ CREATE INDEX idx_events_subject_ts ON events(subject, ts);
 
 ---
 
-Source: [`docs/designs/event-driven-platform.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/event-driven-platform.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/event-driven-platform.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/event-driven-platform.md). Generated from the repository; edits made here are overwritten.

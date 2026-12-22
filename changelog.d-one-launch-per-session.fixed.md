@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/one-launch-per-session.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/one-launch-per-session.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/one-launch-per-session.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/one-launch-per-session.fixed.md). Generated from the repository; edits made here are overwritten.

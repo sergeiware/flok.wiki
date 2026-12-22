@@ -208,4 +208,4 @@ boundary, but the confirmed fix remained within the existing host-resolution com
 
 ---
 
-Source: [`docs/bugs/remote-allocation-stale-host-identity.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/remote-allocation-stale-host-identity.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/remote-allocation-stale-host-identity.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/remote-allocation-stale-host-identity.md). Generated from the repository; edits made here are overwritten.

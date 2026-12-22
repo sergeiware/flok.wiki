@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/agent-wake-ensure-shape.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/agent-wake-ensure-shape.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/agent-wake-ensure-shape.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/agent-wake-ensure-shape.fixed.md). Generated from the repository; edits made here are overwritten.

@@ -70,4 +70,4 @@ native tmux status line is expected to reflect application identity.
 
 ---
 
-Source: [`docs/bugs/tmux-session-name-divergence.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/tmux-session-name-divergence.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/tmux-session-name-divergence.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/tmux-session-name-divergence.md). Generated from the repository; edits made here are overwritten.

@@ -16,4 +16,4 @@ placeholder icon with the correct tint applied.
 
 ---
 
-Source: [`src/ai_cli/data/icons/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/src/ai_cli/data/icons/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`src/ai_cli/data/icons/README.md`](https://github.com/sergeiware/flok/blob/main/src/ai_cli/data/icons/README.md). Generated from the repository; edits made here are overwritten.

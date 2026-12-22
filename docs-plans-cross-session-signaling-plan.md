@@ -482,4 +482,4 @@ Analyze `handoff-events.jsonl` for send-keys nudge failures. Potential fixes: `c
 
 ---
 
-Source: [`docs/plans/cross-session-signaling-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/cross-session-signaling-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/cross-session-signaling-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/cross-session-signaling-plan.md). Generated from the repository; edits made here are overwritten.

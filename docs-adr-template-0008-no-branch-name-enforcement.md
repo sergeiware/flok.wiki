@@ -16,4 +16,4 @@ hook of its own.
 
 ---
 
-Source: [`docs/adr/template/0008-no-branch-name-enforcement.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0008-no-branch-name-enforcement.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0008-no-branch-name-enforcement.md`](https://github.com/sergeiware/flok/blob/main/docs/adr/template/0008-no-branch-name-enforcement.md). Generated from the repository; edits made here are overwritten.

@@ -196,4 +196,4 @@ and every concurrent render cycle returns immediately with the cached (possibly 
 
 ---
 
-Source: [`docs/bugs/statusline-scrollback-duplicates.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/statusline-scrollback-duplicates.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/statusline-scrollback-duplicates.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/statusline-scrollback-duplicates.md). Generated from the repository; edits made here are overwritten.

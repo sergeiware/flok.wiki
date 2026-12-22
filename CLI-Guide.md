@@ -1363,4 +1363,4 @@ Used by hooks and scripts — not for direct human use.
 
 ---
 
-Source: [`docs/tools/ai-cli-usage.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/tools/ai-cli-usage.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/ai-cli-usage.md`](https://github.com/sergeiware/flok/blob/main/docs/tools/ai-cli-usage.md). Generated from the repository; edits made here are overwritten.

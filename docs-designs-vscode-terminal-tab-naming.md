@@ -726,4 +726,4 @@ mechanism. No knob is added until someone asks.
 
 ---
 
-Source: [`docs/designs/vscode-terminal-tab-naming.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/vscode-terminal-tab-naming.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/vscode-terminal-tab-naming.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/vscode-terminal-tab-naming.md). Generated from the repository; edits made here are overwritten.

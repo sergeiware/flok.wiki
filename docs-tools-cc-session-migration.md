@@ -233,4 +233,4 @@ and run hook preflights. See [session rename recovery](docs-tools-cc-session-ado
 
 ---
 
-Source: [`docs/tools/cc-session-migration.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/tools/cc-session-migration.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/cc-session-migration.md`](https://github.com/sergeiware/flok/blob/main/docs/tools/cc-session-migration.md). Generated from the repository; edits made here are overwritten.

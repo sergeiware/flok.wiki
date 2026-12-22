@@ -106,4 +106,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/36-terminal-30-session-last.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/36-terminal-30-session-last.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/36-terminal-30-session-last.txt`](https://github.com/sergeiware/flok/blob/main/docs/designs/sessions-list-filters-evidence/36-terminal-30-session-last.txt). Generated from the repository; edits made here are overwritten.

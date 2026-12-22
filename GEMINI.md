@@ -34,4 +34,4 @@ This is a **public open-source package**. All code, docs, comments, tests, and c
 
 ---
 
-Source: [`GEMINI.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/GEMINI.md). Generated from the repository; edits made here are overwritten.
+Source: [`GEMINI.md`](https://github.com/sergeiware/flok/blob/main/GEMINI.md). Generated from the repository; edits made here are overwritten.

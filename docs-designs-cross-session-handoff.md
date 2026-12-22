@@ -840,4 +840,4 @@ orchestrators; §3 surveyed Agent Teams / Agent View.
 
 ---
 
-Source: [`docs/designs/cross-session-handoff.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/cross-session-handoff.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/cross-session-handoff.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/cross-session-handoff.md). Generated from the repository; edits made here are overwritten.

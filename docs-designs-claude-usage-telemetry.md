@@ -1020,4 +1020,4 @@ NEVER generate binary images.
 
 ---
 
-Source: [`docs/designs/claude-usage-telemetry.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/claude-usage-telemetry.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/claude-usage-telemetry.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/claude-usage-telemetry.md). Generated from the repository; edits made here are overwritten.

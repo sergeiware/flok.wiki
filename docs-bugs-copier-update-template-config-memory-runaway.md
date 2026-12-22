@@ -192,4 +192,4 @@ file exited successfully without a worker crash, `INTERNALERROR`, or memory-guar
 
 ---
 
-Source: [`docs/bugs/copier-update-template-config-memory-runaway.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/copier-update-template-config-memory-runaway.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/copier-update-template-config-memory-runaway.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/copier-update-template-config-memory-runaway.md). Generated from the repository; edits made here are overwritten.

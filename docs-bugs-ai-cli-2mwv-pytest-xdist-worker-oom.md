@@ -160,4 +160,4 @@ public-hygiene findings. Focused lint and formatting checks passed.
 
 ---
 
-Source: [`docs/bugs/ai-cli-2mwv-pytest-xdist-worker-oom.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-2mwv-pytest-xdist-worker-oom.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-2mwv-pytest-xdist-worker-oom.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-2mwv-pytest-xdist-worker-oom.md). Generated from the repository; edits made here are overwritten.

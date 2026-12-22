@@ -46,4 +46,4 @@ Frozen regression suite in `tests/test_firstmate_alias_guard.py` reproduced the 
 
 ---
 
-Source: [`docs/bugs/firstmate-remote-alias-guard.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/firstmate-remote-alias-guard.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/firstmate-remote-alias-guard.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/firstmate-remote-alias-guard.md). Generated from the repository; edits made here are overwritten.

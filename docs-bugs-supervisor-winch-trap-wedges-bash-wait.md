@@ -46,4 +46,4 @@ Minimal GNU bash 5.3 reproduction returned `FINAL=156 iters=200` with both `INT`
 
 ---
 
-Source: [`docs/bugs/supervisor-winch-trap-wedges-bash-wait.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/supervisor-winch-trap-wedges-bash-wait.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/supervisor-winch-trap-wedges-bash-wait.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/supervisor-winch-trap-wedges-bash-wait.md). Generated from the repository; edits made here are overwritten.

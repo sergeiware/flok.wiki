@@ -86,4 +86,4 @@ the move and that recovery would begin before the row and be recorded as moved.
 
 ---
 
-Source: [`docs/bugs/resume-picks-stray-transcript-after-migration.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/resume-picks-stray-transcript-after-migration.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/resume-picks-stray-transcript-after-migration.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/resume-picks-stray-transcript-after-migration.md). Generated from the repository; edits made here are overwritten.

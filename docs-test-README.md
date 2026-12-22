@@ -14,4 +14,4 @@ Test documentation, coverage reports, and UAT tracking.
 
 ---
 
-Source: [`docs/test/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/test/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/test/README.md`](https://github.com/sergeiware/flok/blob/main/docs/test/README.md). Generated from the repository; edits made here are overwritten.

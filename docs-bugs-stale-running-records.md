@@ -199,4 +199,4 @@ after a reboot.
 
 ---
 
-Source: [`docs/bugs/stale-running-records.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/stale-running-records.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/stale-running-records.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/stale-running-records.md). Generated from the repository; edits made here are overwritten.

@@ -3,4 +3,4 @@
 
 ---
 
-Source: [`changelog.d/pufbh-session-health-observer-cost.changed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/pufbh-session-health-observer-cost.changed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/pufbh-session-health-observer-cost.changed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/pufbh-session-health-observer-cost.changed.md). Generated from the repository; edits made here are overwritten.

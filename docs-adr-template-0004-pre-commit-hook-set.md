@@ -51,4 +51,4 @@ the platform's shared hook distribution design.
 
 ---
 
-Source: [`docs/adr/template/0004-pre-commit-hook-set.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0004-pre-commit-hook-set.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0004-pre-commit-hook-set.md`](https://github.com/sergeiware/flok/blob/main/docs/adr/template/0004-pre-commit-hook-set.md). Generated from the repository; edits made here are overwritten.

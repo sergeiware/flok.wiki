@@ -167,4 +167,4 @@ Read-only inspection must extend through transitive config and registry reads.
 
 ---
 
-Source: [`docs/bugs/session-naming-validation.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/session-naming-validation.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/session-naming-validation.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/session-naming-validation.md). Generated from the repository; edits made here are overwritten.

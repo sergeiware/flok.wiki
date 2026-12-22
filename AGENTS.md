@@ -31,4 +31,4 @@ This is a **public open-source package**. All code, docs, comments, tests, and c
 
 ---
 
-Source: [`AGENTS.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/AGENTS.md). Generated from the repository; edits made here are overwritten.
+Source: [`AGENTS.md`](https://github.com/sergeiware/flok/blob/main/AGENTS.md). Generated from the repository; edits made here are overwritten.

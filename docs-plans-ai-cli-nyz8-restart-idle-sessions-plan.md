@@ -1487,4 +1487,4 @@ Audit backlog and the AC that covers each finding:
 
 ---
 
-Source: [`docs/plans/ai-cli-nyz8-restart-idle-sessions-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/ai-cli-nyz8-restart-idle-sessions-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/ai-cli-nyz8-restart-idle-sessions-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/ai-cli-nyz8-restart-idle-sessions-plan.md). Generated from the repository; edits made here are overwritten.

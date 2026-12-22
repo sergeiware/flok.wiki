@@ -33,4 +33,4 @@ the defaults.
 
 ---
 
-Source: [`docs/adr/template/0005-markdownlint-relaxations.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0005-markdownlint-relaxations.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0005-markdownlint-relaxations.md`](https://github.com/sergeiware/flok/blob/main/docs/adr/template/0005-markdownlint-relaxations.md). Generated from the repository; edits made here are overwritten.

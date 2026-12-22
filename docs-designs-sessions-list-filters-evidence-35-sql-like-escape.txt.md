@@ -25,4 +25,4 @@ $
 
 ---
 
-Source: [`docs/designs/sessions-list-filters-evidence/35-sql-like-escape.txt`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/sessions-list-filters-evidence/35-sql-like-escape.txt). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/sessions-list-filters-evidence/35-sql-like-escape.txt`](https://github.com/sergeiware/flok/blob/main/docs/designs/sessions-list-filters-evidence/35-sql-like-escape.txt). Generated from the repository; edits made here are overwritten.

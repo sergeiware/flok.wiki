@@ -66,4 +66,4 @@ Documentation for developer tools and command-line utilities used with the proje
 
 ---
 
-Source: [`docs/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/README.md`](https://github.com/sergeiware/flok/blob/main/docs/README.md). Generated from the repository; edits made here are overwritten.

@@ -123,4 +123,4 @@ durable step, a refusal should skip only the part it guards.
 
 ---
 
-Source: [`docs/bugs/migrate-finish-stops-on-hook-refusal.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-finish-stops-on-hook-refusal.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-finish-stops-on-hook-refusal.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/migrate-finish-stops-on-hook-refusal.md). Generated from the repository; edits made here are overwritten.

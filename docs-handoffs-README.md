@@ -14,4 +14,4 @@ Cross-session delegation context and startup docs.
 
 ---
 
-Source: [`docs/handoffs/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/handoffs/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/handoffs/README.md`](https://github.com/sergeiware/flok/blob/main/docs/handoffs/README.md). Generated from the repository; edits made here are overwritten.

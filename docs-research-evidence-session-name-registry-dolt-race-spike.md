@@ -173,4 +173,4 @@ concurrent writers, which were on other versions and loads.
 
 ---
 
-Source: [`docs/research/evidence/session-name-registry-dolt-race-spike.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/evidence/session-name-registry-dolt-race-spike.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/evidence/session-name-registry-dolt-race-spike.md`](https://github.com/sergeiware/flok/blob/main/docs/research/evidence/session-name-registry-dolt-race-spike.md). Generated from the repository; edits made here are overwritten.

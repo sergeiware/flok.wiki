@@ -4,4 +4,4 @@
 
 ---
 
-Source: [`changelog.d/launch-reason-rename.changed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/launch-reason-rename.changed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/launch-reason-rename.changed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/launch-reason-rename.changed.md). Generated from the repository; edits made here are overwritten.

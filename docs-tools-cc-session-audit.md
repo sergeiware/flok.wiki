@@ -202,4 +202,4 @@ for the grammar, enforcement boundaries and compatibility limits.
 
 ---
 
-Source: [`docs/tools/cc-session-audit.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/tools/cc-session-audit.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/tools/cc-session-audit.md`](https://github.com/sergeiware/flok/blob/main/docs/tools/cc-session-audit.md). Generated from the repository; edits made here are overwritten.

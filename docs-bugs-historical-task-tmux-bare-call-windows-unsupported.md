@@ -230,4 +230,4 @@ This is why the tmux bug was NOT fixed during the uv bug fix — it requires a d
 
 ---
 
-Source: [`docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/historical-task-tmux-bare-call-windows-unsupported.md). Generated from the repository; edits made here are overwritten.

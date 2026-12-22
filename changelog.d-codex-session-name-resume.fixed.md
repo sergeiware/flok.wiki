@@ -10,4 +10,4 @@
 
 ---
 
-Source: [`changelog.d/codex-session-name-resume.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/codex-session-name-resume.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/codex-session-name-resume.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/codex-session-name-resume.fixed.md). Generated from the repository; edits made here are overwritten.

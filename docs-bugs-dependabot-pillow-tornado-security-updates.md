@@ -76,4 +76,4 @@ constraint when their parent package does not declare a sufficient minimum.
 
 ---
 
-Source: [`docs/bugs/dependabot-pillow-tornado-security-updates.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/dependabot-pillow-tornado-security-updates.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/dependabot-pillow-tornado-security-updates.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/dependabot-pillow-tornado-security-updates.md). Generated from the repository; edits made here are overwritten.

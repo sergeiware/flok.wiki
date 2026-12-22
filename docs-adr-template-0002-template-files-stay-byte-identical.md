@@ -23,4 +23,4 @@ which can be 3.10.
 
 ---
 
-Source: [`docs/adr/template/0002-template-files-stay-byte-identical.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/adr/template/0002-template-files-stay-byte-identical.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/adr/template/0002-template-files-stay-byte-identical.md`](https://github.com/sergeiware/flok/blob/main/docs/adr/template/0002-template-files-stay-byte-identical.md). Generated from the repository; edits made here are overwritten.

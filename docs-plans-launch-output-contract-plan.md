@@ -590,4 +590,4 @@ execs into another process, which is why the repo's own research picked Click, a
 
 ---
 
-Source: [`docs/plans/launch-output-contract-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/launch-output-contract-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/launch-output-contract-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/launch-output-contract-plan.md). Generated from the repository; edits made here are overwritten.

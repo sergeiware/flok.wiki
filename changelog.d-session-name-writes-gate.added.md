@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/session-name-writes-gate.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/session-name-writes-gate.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/session-name-writes-gate.added.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/session-name-writes-gate.added.md). Generated from the repository; edits made here are overwritten.

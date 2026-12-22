@@ -15,4 +15,4 @@ Prioritized task lists, epics, and milestones.
 
 ---
 
-Source: [`docs/roadmap/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/roadmap/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/roadmap/README.md`](https://github.com/sergeiware/flok/blob/main/docs/roadmap/README.md). Generated from the repository; edits made here are overwritten.

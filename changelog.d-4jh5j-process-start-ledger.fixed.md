@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/4jh5j-process-start-ledger.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/4jh5j-process-start-ledger.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/4jh5j-process-start-ledger.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/4jh5j-process-start-ledger.fixed.md). Generated from the repository; edits made here are overwritten.

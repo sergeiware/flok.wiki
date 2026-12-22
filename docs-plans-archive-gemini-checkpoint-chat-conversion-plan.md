@@ -258,4 +258,4 @@ This allows idempotent re-conversion: if checkpoint mtime matches the stored val
 
 ---
 
-Source: [`docs/plans/archive/gemini-checkpoint-chat-conversion-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/archive/gemini-checkpoint-chat-conversion-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/gemini-checkpoint-chat-conversion-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/archive/gemini-checkpoint-chat-conversion-plan.md). Generated from the repository; edits made here are overwritten.

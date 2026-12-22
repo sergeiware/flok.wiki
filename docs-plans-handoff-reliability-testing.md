@@ -187,4 +187,4 @@ Note: `ai handoff post` takes positional args (`<title> <priority> <project> <me
 
 ---
 
-Source: [`docs/plans/handoff-reliability-testing.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/handoff-reliability-testing.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/handoff-reliability-testing.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/handoff-reliability-testing.md). Generated from the repository; edits made here are overwritten.

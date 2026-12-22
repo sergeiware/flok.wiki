@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/transport-stderr-in-launch-log.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/transport-stderr-in-launch-log.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/transport-stderr-in-launch-log.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/transport-stderr-in-launch-log.fixed.md). Generated from the repository; edits made here are overwritten.

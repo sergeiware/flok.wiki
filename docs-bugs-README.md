@@ -15,4 +15,4 @@ Bug investigations, reproduction steps, and root cause analysis.
 
 ---
 
-Source: [`docs/bugs/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/README.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/README.md). Generated from the repository; edits made here are overwritten.

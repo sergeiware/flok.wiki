@@ -416,4 +416,4 @@ remote, fails loudly. Details and rationale: `tests/test_worktree_upstream.py`.
 
 ---
 
-Source: [`docs/bugs/worktree-base-not-origin-main.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/worktree-base-not-origin-main.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/worktree-base-not-origin-main.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/worktree-base-not-origin-main.md). Generated from the repository; edits made here are overwritten.

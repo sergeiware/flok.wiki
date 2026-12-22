@@ -147,4 +147,4 @@ mismatch, not the path lookup.
 
 ---
 
-Source: [`docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-8s1-session-adopt-worktree-slug.md). Generated from the repository; edits made here are overwritten.

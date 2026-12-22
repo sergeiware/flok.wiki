@@ -558,4 +558,4 @@ and restart hw-clock and hw-worker-hetzner/mac to pick up new job definitions.
 
 ---
 
-Source: [`docs/plans/claude-quota-sync-hw-scheduling.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/claude-quota-sync-hw-scheduling.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/claude-quota-sync-hw-scheduling.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/claude-quota-sync-hw-scheduling.md). Generated from the repository; edits made here are overwritten.

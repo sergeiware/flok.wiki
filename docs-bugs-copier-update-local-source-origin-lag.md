@@ -138,4 +138,4 @@ offline fallback.
 
 ---
 
-Source: [`docs/bugs/copier-update-local-source-origin-lag.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/copier-update-local-source-origin-lag.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/copier-update-local-source-origin-lag.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/copier-update-local-source-origin-lag.md). Generated from the repository; edits made here are overwritten.

@@ -121,4 +121,4 @@ macOS.
 
 ---
 
-Source: [`docs/bugs/ai-cli-if5u-kqueue-dev-tty-einval.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-if5u-kqueue-dev-tty-einval.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-if5u-kqueue-dev-tty-einval.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-if5u-kqueue-dev-tty-einval.md). Generated from the repository; edits made here are overwritten.

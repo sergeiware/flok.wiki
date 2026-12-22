@@ -510,4 +510,4 @@ This ensures the `cd {worktree_dir}` command in the bash script template and the
 
 ---
 
-Source: [`docs/designs/iterm2-title-color-system.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/iterm2-title-color-system.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/iterm2-title-color-system.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/iterm2-title-color-system.md). Generated from the repository; edits made here are overwritten.

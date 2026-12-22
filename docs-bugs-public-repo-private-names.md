@@ -344,4 +344,4 @@ control — same probe at 15899d6 over docs/ (proves the probe ran at that revis
 
 ---
 
-Source: [`docs/bugs/public-repo-private-names.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/public-repo-private-names.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/public-repo-private-names.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/public-repo-private-names.md). Generated from the repository; edits made here are overwritten.

@@ -174,4 +174,4 @@ client's own code for which one it restores from.
 
 ---
 
-Source: [`docs/bugs/migrate-session-job-record-restores-old-name.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/migrate-session-job-record-restores-old-name.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/migrate-session-job-record-restores-old-name.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/migrate-session-job-record-restores-old-name.md). Generated from the repository; edits made here are overwritten.

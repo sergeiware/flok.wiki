@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/claude-append-system-prompt-file.added.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/claude-append-system-prompt-file.added.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/claude-append-system-prompt-file.added.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/claude-append-system-prompt-file.added.md). Generated from the repository; edits made here are overwritten.

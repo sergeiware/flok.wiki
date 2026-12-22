@@ -22,4 +22,4 @@
 
 ---
 
-Source: [`docs/audits/ai-cli-1wzz-crosssession-mosh-kill-fix-audit.receipt.jsonl`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/audits/ai-cli-1wzz-crosssession-mosh-kill-fix-audit.receipt.jsonl). Generated from the repository; edits made here are overwritten.
+Source: [`docs/audits/ai-cli-1wzz-crosssession-mosh-kill-fix-audit.receipt.jsonl`](https://github.com/sergeiware/flok/blob/main/docs/audits/ai-cli-1wzz-crosssession-mosh-kill-fix-audit.receipt.jsonl). Generated from the repository; edits made here are overwritten.

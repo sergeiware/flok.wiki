@@ -372,4 +372,4 @@ change the selected architecture.
 
 ---
 
-Source: [`docs/designs/iterm2-cross-machine-vscode-routing.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/iterm2-cross-machine-vscode-routing.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/iterm2-cross-machine-vscode-routing.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/iterm2-cross-machine-vscode-routing.md). Generated from the repository; edits made here are overwritten.

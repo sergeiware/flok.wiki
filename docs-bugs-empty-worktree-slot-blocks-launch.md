@@ -358,4 +358,4 @@ $ git -C <automation framework> worktree list
 
 ---
 
-Source: [`docs/bugs/empty-worktree-slot-blocks-launch.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/empty-worktree-slot-blocks-launch.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/empty-worktree-slot-blocks-launch.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/empty-worktree-slot-blocks-launch.md). Generated from the repository; edits made here are overwritten.

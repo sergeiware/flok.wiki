@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/j74t2-private-machine-names.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/j74t2-private-machine-names.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/j74t2-private-machine-names.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/j74t2-private-machine-names.fixed.md). Generated from the repository; edits made here are overwritten.

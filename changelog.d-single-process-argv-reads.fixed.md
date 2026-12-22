@@ -2,4 +2,4 @@
 
 ---
 
-Source: [`changelog.d/single-process-argv-reads.fixed.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/changelog.d/single-process-argv-reads.fixed.md). Generated from the repository; edits made here are overwritten.
+Source: [`changelog.d/single-process-argv-reads.fixed.md`](https://github.com/sergeiware/flok/blob/main/changelog.d/single-process-argv-reads.fixed.md). Generated from the repository; edits made here are overwritten.

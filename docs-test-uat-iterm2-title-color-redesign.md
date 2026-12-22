@@ -212,4 +212,4 @@ Note: the Gemini CLI was deprecated; `ai g` now launches the Antigravity CLI (ag
 
 ---
 
-Source: [`docs/test/uat-iterm2-title-color-redesign.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/test/uat-iterm2-title-color-redesign.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/test/uat-iterm2-title-color-redesign.md`](https://github.com/sergeiware/flok/blob/main/docs/test/uat-iterm2-title-color-redesign.md). Generated from the repository; edits made here are overwritten.

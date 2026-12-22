@@ -189,4 +189,4 @@ ever confirm the author's intent.
 
 ---
 
-Source: [`docs/bugs/ai-cli-9qdr-session-exit-reaps-session-worktree.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/ai-cli-9qdr-session-exit-reaps-session-worktree.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/ai-cli-9qdr-session-exit-reaps-session-worktree.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/ai-cli-9qdr-session-exit-reaps-session-worktree.md). Generated from the repository; edits made here are overwritten.

@@ -4,4 +4,4 @@ Completed, superseded, or replaced implementation plans. Preserved for historica
 
 ---
 
-Source: [`docs/plans/archive/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/archive/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/archive/README.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/archive/README.md). Generated from the repository; edits made here are overwritten.

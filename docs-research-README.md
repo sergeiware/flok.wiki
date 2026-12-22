@@ -20,4 +20,4 @@ External investigation with citations and sources.
 
 ---
 
-Source: [`docs/research/README.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/research/README.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/research/README.md`](https://github.com/sergeiware/flok/blob/main/docs/research/README.md). Generated from the repository; edits made here are overwritten.

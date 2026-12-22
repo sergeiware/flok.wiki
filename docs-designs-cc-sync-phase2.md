@@ -802,4 +802,4 @@ Phase 2 is split into two sub-phases to allow testing the core sync logic before
 
 ---
 
-Source: [`docs/designs/cc-sync-phase2.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/cc-sync-phase2.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/cc-sync-phase2.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/cc-sync-phase2.md). Generated from the repository; edits made here are overwritten.

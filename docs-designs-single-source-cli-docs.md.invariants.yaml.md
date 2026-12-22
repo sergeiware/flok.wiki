@@ -238,4 +238,4 @@ dimension_challenge:
 
 ---
 
-Source: [`docs/designs/single-source-cli-docs.md.invariants.yaml`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/single-source-cli-docs.md.invariants.yaml). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/single-source-cli-docs.md.invariants.yaml`](https://github.com/sergeiware/flok/blob/main/docs/designs/single-source-cli-docs.md.invariants.yaml). Generated from the repository; edits made here are overwritten.

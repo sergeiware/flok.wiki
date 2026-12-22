@@ -86,4 +86,4 @@ their base dirs as `<temp>/aipt/pytest-of-<user>/pytest-0` and `pytest-1`, each 
 
 ---
 
-Source: [`docs/bugs/pytest-basetemp-lost-mid-run.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/pytest-basetemp-lost-mid-run.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/pytest-basetemp-lost-mid-run.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/pytest-basetemp-lost-mid-run.md). Generated from the repository; edits made here are overwritten.

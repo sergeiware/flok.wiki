@@ -239,4 +239,4 @@ None. Each question raised while drafting was a fact, measured or cited above.
 
 ---
 
-Source: [`docs/designs/cli-framework.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/designs/cli-framework.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/designs/cli-framework.md`](https://github.com/sergeiware/flok/blob/main/docs/designs/cli-framework.md). Generated from the repository; edits made here are overwritten.

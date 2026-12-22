@@ -210,4 +210,4 @@ conflicted checkout — the live incident, reproduced through the real caller.
 
 ---
 
-Source: [`docs/bugs/stranded-autostash.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/bugs/stranded-autostash.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/bugs/stranded-autostash.md`](https://github.com/sergeiware/flok/blob/main/docs/bugs/stranded-autostash.md). Generated from the repository; edits made here are overwritten.

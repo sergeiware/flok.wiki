@@ -514,4 +514,4 @@ Test `_replicate_to_worktrees` with unreadable JSONL file (chmod 000) → `excep
 
 ---
 
-Source: [`docs/plans/going-public-plan.md`](https://github.com/sergeiware/ai-cli-utils/blob/main/docs/plans/going-public-plan.md). Generated from the repository; edits made here are overwritten.
+Source: [`docs/plans/going-public-plan.md`](https://github.com/sergeiware/flok/blob/main/docs/plans/going-public-plan.md). Generated from the repository; edits made here are overwritten.
