@@ -120,6 +120,7 @@
 - [\[BUG-012\] Sub-agent transcripts have no interactive viewer — the reported stale-UUID mismatch does not exist](docs-bugs-subagent-transcript-visibility) (`docs/bugs/subagent-transcript-visibility.md`)
 - [Repeated direct supervisor interrupts can terminate a live session](docs-bugs-supervisor-direct-signal-contract) (`docs/bugs/supervisor-direct-signal-contract.md`)
 - [A supervisor restart never finishes a pending migration to its session](docs-bugs-supervisor-restart-skips-migration-finish) (`docs/bugs/supervisor-restart-skips-migration-finish.md`)
+- [Trapped SIGWINCH wedges GNU bash 5.x wait builtin after SIGINT and relaunches agent](docs-bugs-supervisor-winch-trap-wedges-bash-wait) (`docs/bugs/supervisor-winch-trap-wedges-bash-wait.md`)
 - [Remote Claude Code session leaks terminal input escape sequences](docs-bugs-terminal-escape-sequence-leak) (`docs/bugs/terminal-escape-sequence-leak.md`)
 - [A terminal foreground-promotion failure can leave a session supervisor waiting forever](docs-bugs-terminal-promotion-failure-hang) (`docs/bugs/terminal-promotion-failure-hang.md`)
 - [A test run inside a managed session leaks its supervisor generation into fixture supervisors](docs-bugs-test-runner-supervisor-env-leak) (`docs/bugs/test-runner-supervisor-env-leak.md`)
