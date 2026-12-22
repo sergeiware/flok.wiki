@@ -55,6 +55,7 @@
 - [An empty session-worktree slot blocks every launch, and the launcher adds worktrees to the wrong repository](docs-bugs-empty-worktree-slot-blocks-launch) (`docs/bugs/empty-worktree-slot-blocks-launch.md`)
 - [Enrolled and recovered sessions default to relaunch never](docs-bugs-enrolled-sessions-default-to-relaunch-never) (`docs/bugs/enrolled-sessions-default-to-relaunch-never.md`)
 - [Fable statusline meter silently relabeled missing data](docs-bugs-fable-statusline-unavailable) (`docs/bugs/fable-statusline-unavailable.md`)
+- [Remote firstmate launch refused when chief segment matches a repo alias](docs-bugs-firstmate-remote-alias-guard) (`docs/bugs/firstmate-remote-alias-guard.md`)
 - [\[BUG-007\] Seven LLM-merge tests skipped on every machine and in CI — the module they need was never a declared dependency](docs-bugs-genai-tests-skipped-everywhere) (`docs/bugs/genai-tests-skipped-everywhere.md`)
 - [A timed-out name-registry git call leaves git's children running](docs-bugs-git-timeout-leaves-children-running) (`docs/bugs/git-timeout-leaves-children-running.md`)
 - [Bare `uv` subprocess call crashes on Windows — shutil.which() result discarded, CreateProcess cannot resolve bare names](docs-bugs-historical-task-ai-cli-bare-uv-popen-windows-crash) (`docs/bugs/historical-task-ai-cli-bare-uv-popen-windows-crash.md`)
