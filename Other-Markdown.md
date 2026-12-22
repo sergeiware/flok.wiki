@@ -57,6 +57,7 @@
 - [cdp launch profile attestation.added](changelog.d-cdp-launch-profile-attestation.added) (`changelog.d/cdp-launch-profile-attestation.added.md`)
 - [cdp named profiles.added](changelog.d-cdp-named-profiles.added) (`changelog.d/cdp-named-profiles.added.md`)
 - [census no pane bindings.fixed](changelog.d-census-no-pane-bindings.fixed) (`changelog.d/census-no-pane-bindings.fixed.md`)
+- [cgroup resource limits.added](changelog.d-cgroup-resource-limits.added) (`changelog.d/cgroup-resource-limits.added.md`)
 - [changelog fold check.fixed](changelog.d-changelog-fold-check.fixed) (`changelog.d/changelog-fold-check.fixed.md`)
 - [chief resume advice.fixed](changelog.d-chief-resume-advice.fixed) (`changelog.d/chief-resume-advice.fixed.md`)
 - [ci minutes summary.added](changelog.d-ci-minutes-summary.added) (`changelog.d/ci-minutes-summary.added.md`)
