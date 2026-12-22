@@ -16,16 +16,16 @@ sudo dnf install uv
 Then install the package:
 
 ```bash
-uv tool install ai-cli-utils
+uv tool install flok-cli
 ```
 
 Or with pipx:
 
 ```bash
-pipx install ai-cli-utils
+pipx install flok-cli
 ```
 
-If `ai` is not on your `PATH` after installing (common on a fresh macOS shell), run `uv tool update-shell` (or `pipx ensurepath`) and open a new terminal.
+If `flok` (or `ai`) is not on your `PATH` after installing (common on a fresh macOS shell), run `uv tool update-shell` (or `pipx ensurepath`) and open a new terminal.
 
 ### Windows (experimental)
 
@@ -45,7 +45,7 @@ in mind. Before installing:
    powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
    ```
 
-5. Restart Git Bash, then install the package: `uv tool install ai-cli-utils` (or `pipx install ai-cli-utils`)
+5. Restart Git Bash, then install the package: `uv tool install flok-cli` (or `pipx install flok-cli`)
 
 #### Notifications and the event bus on Windows
 

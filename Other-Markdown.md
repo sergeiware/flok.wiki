@@ -104,6 +104,7 @@
 - [exit record run state.fixed](changelog.d-exit-record-run-state.fixed) (`changelog.d/exit-record-run-state.fixed.md`)
 - [first run help.changed](changelog.d-first-run-help.changed) (`changelog.d/first-run-help.changed.md`)
 - [firstmate retired segment.added](changelog.d-firstmate-retired-segment.added) (`changelog.d/firstmate-retired-segment.added.md`)
+- [flok rename.changed](changelog.d-flok-rename.changed) (`changelog.d/flok-rename.changed.md`)
 - [gemini spend.removed](changelog.d-gemini-spend.removed) (`changelog.d/gemini-spend.removed.md`)
 - [go38s inbox watch descendant.fixed](changelog.d-go38s-inbox-watch-descendant.fixed) (`changelog.d/go38s-inbox-watch-descendant.fixed.md`)
 - [guard pytest circusd leaks.fixed](changelog.d-guard-pytest-circusd-leaks.fixed) (`changelog.d/guard-pytest-circusd-leaks.fixed.md`)
