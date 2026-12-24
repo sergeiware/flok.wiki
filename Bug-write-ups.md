@@ -49,6 +49,7 @@
 - [Copier Update Rejected Push Residue](docs-bugs-copier-update-rejected-push-residue) (`docs/bugs/copier-update-rejected-push-residue.md`)
 - [Copier template config mock causes runaway memory allocation](docs-bugs-copier-update-template-config-memory-runaway) (`docs/bugs/copier-update-template-config-memory-runaway.md`)
 - [Session maintenance can terminate unrelated live mosh transports](docs-bugs-cross-session-mosh-termination) (`docs/bugs/cross-session-mosh-termination.md`)
+- [Deleting a session by its tmux name left its identity](docs-bugs-delete-session-tmux-name) (`docs/bugs/delete-session-tmux-name.md`)
 - [\[BUG-010\] Locked Pillow and Tornado versions were below Dependabot security fixes](docs-bugs-dependabot-pillow-tornado-security-updates) (`docs/bugs/dependabot-pillow-tornado-security-updates.md`)
 - [After a reboot, a session whose record still says running can be neither migrated nor launched](docs-bugs-earlier-boot-run-blocks-migration) (`docs/bugs/earlier-boot-run-blocks-migration.md`)
 - [Empty repository discovery output](docs-bugs-empty-repository-discovery) (`docs/bugs/empty-repository-discovery.md`)
