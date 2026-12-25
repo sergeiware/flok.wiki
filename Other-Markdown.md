@@ -151,6 +151,7 @@
 - [migrate session keeps own name.fixed](changelog.d-migrate-session-keeps-own-name.fixed) (`changelog.d/migrate-session-keeps-own-name.fixed.md`)
 - [migrate session stale links.fixed](changelog.d-migrate-session-stale-links.fixed) (`changelog.d/migrate-session-stale-links.fixed.md`)
 - [migration store publish.fixed](changelog.d-migration-store-publish.fixed) (`changelog.d/migration-store-publish.fixed.md`)
+- [mkb275 ai session slug approval.added](changelog.d-mkb275-ai-session-slug-approval.added) (`changelog.d/mkb275-ai-session-slug-approval.added.md`)
 - [n6s4 unregistered old slots.fixed](changelog.d-n6s4-unregistered-old-slots.fixed) (`changelog.d/n6s4-unregistered-old-slots.fixed.md`)
 - [name reconcile triggers.added](changelog.d-name-reconcile-triggers.added) (`changelog.d/name-reconcile-triggers.added.md`)
 - [narrow pane ends session.fixed](changelog.d-narrow-pane-ends-session.fixed) (`changelog.d/narrow-pane-ends-session.fixed.md`)
