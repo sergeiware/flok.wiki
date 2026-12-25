@@ -189,6 +189,7 @@
 - [refused name prompt.added](changelog.d-refused-name-prompt.added) (`changelog.d/refused-name-prompt.added.md`)
 - [registry fetch local contention.fixed](changelog.d-registry-fetch-local-contention.fixed) (`changelog.d/registry-fetch-local-contention.fixed.md`)
 - [registry fetch retry.fixed](changelog.d-registry-fetch-retry.fixed) (`changelog.d/registry-fetch-retry.fixed.md`)
+- [registry git outlives caller.fixed](changelog.d-registry-git-outlives-caller.fixed) (`changelog.d/registry-git-outlives-caller.fixed.md`)
 - [relaunch liveness all sockets.fixed](changelog.d-relaunch-liveness-all-sockets.fixed) (`changelog.d/relaunch-liveness-all-sockets.fixed.md`)
 - [remote allocation retry.fixed](changelog.d-remote-allocation-retry.fixed) (`changelog.d/remote-allocation-retry.fixed.md`)
 - [remote chief explicit name.fixed](changelog.d-remote-chief-explicit-name.fixed) (`changelog.d/remote-chief-explicit-name.fixed.md`)
