@@ -159,6 +159,7 @@
 - [notification command.added](changelog.d-notification-command.added) (`changelog.d/notification-command.added.md`)
 - [notification url deep links.added](changelog.d-notification-url-deep-links.added) (`changelog.d/notification-url-deep-links.added.md`)
 - [notifications send command.added](changelog.d-notifications-send-command.added) (`changelog.d/notifications-send-command.added.md`)
+- [npt8h launcher gate gaps.fixed](changelog.d-npt8h-launcher-gate-gaps.fixed) (`changelog.d/npt8h-launcher-gate-gaps.fixed.md`)
 - [ntfy removal.removed](changelog.d-ntfy-removal.removed) (`changelog.d/ntfy-removal.removed.md`)
 - [o0ks6 agy statusline parity.added](changelog.d-o0ks6-agy-statusline-parity.added) (`changelog.d/o0ks6-agy-statusline-parity.added.md`)
 - [ofp7 16 status all rekey note.fixed](changelog.d-ofp7-16-status-all-rekey-note.fixed) (`changelog.d/ofp7-16-status-all-rekey-note.fixed.md`)
