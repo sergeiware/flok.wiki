@@ -44,6 +44,7 @@
 - [Boot relaunch replays a session that was not running before the reboot](docs-bugs-boot-relaunch-replays-sessions-not-running) (`docs/bugs/boot-relaunch-replays-sessions-not-running.md`)
 - [\[BUG-011\] Claude Code wipes a task namespace once every task in it is complete, and keys that namespace by the team name — not the transcript](docs-bugs-cc-task-namespace-persistence) (`docs/bugs/cc-task-namespace-persistence.md`)
 - [A stalled CI test shard waited out its job cap and named nothing](docs-bugs-ci-shard-stall-leaves-no-evidence) (`docs/bugs/ci-shard-stall-leaves-no-evidence.md`)
+- [Detached Codex launch misses the user executable directory](docs-bugs-codex-nonlogin-path) (`docs/bugs/codex-nonlogin-path.md`)
 - [Copier update fails when an archived repository rejects a push](docs-bugs-copier-update-archive-refusal) (`docs/bugs/copier-update-archive-refusal.md`)
 - [Copier Update Local Source Origin Lag](docs-bugs-copier-update-local-source-origin-lag) (`docs/bugs/copier-update-local-source-origin-lag.md`)
 - [Copier Update Rejected Push Residue](docs-bugs-copier-update-rejected-push-residue) (`docs/bugs/copier-update-rejected-push-residue.md`)
