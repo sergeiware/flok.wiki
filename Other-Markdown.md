@@ -166,6 +166,7 @@
 - [p74rxt statusline state file.fixed](changelog.d-p74rxt-statusline-state-file.fixed) (`changelog.d/p74rxt-statusline-state-file.fixed.md`)
 - [partial migration way back.fixed](changelog.d-partial-migration-way-back.fixed) (`changelog.d/partial-migration-way-back.fixed.md`)
 - [per session scope.fixed](changelog.d-per-session-scope.fixed) (`changelog.d/per-session-scope.fixed.md`)
+- [pi resume by name.fixed](changelog.d-pi-resume-by-name.fixed) (`changelog.d/pi-resume-by-name.fixed.md`)
 - [pi unmanaged adoption.added](changelog.d-pi-unmanaged-adoption.added) (`changelog.d/pi-unmanaged-adoption.added.md`)
 - [pr task link gate.added](changelog.d-pr-task-link-gate.added) (`changelog.d/pr-task-link-gate.added.md`)
 - [process leak guard followup.fixed](changelog.d-process-leak-guard-followup.fixed) (`changelog.d/process-leak-guard-followup.fixed.md`)
