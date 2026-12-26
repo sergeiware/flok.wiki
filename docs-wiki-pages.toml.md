@@ -63,6 +63,10 @@ name = "Architecture"
 source = "docs/designs/architecture.md"
 
 [[page]]
+name = "Design Standard"
+source = "DESIGN.md"
+
+[[page]]
 name = "Contributing"
 source = "CONTRIBUTING.md"
 

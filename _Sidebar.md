@@ -10,6 +10,7 @@
 - [iTerm2 Persistence](iTerm2-Persistence)
 - [How It Works](How-It-Works)
 - [Architecture](Architecture)
+- [Design Standard](Design-Standard)
 - [Contributing](Contributing)
 - [Security](Security)
 - [Changelog](Changelog)
