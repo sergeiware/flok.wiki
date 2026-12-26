@@ -239,6 +239,7 @@
 - [session end returns to caller.fixed](changelog.d-session-end-returns-to-caller.fixed) (`changelog.d/session-end-returns-to-caller.fixed.md`)
 - [session full exit.added](changelog.d-session-full-exit.added) (`changelog.d/session-full-exit.added.md`)
 - [session launch package.changed](changelog.d-session-launch-package.changed) (`changelog.d/session-launch-package.changed.md`)
+- [session lifecycle commands.added](changelog.d-session-lifecycle-commands.added) (`changelog.d/session-lifecycle-commands.added.md`)
 - [session list canonical.fixed](changelog.d-session-list-canonical.fixed) (`changelog.d/session-list-canonical.fixed.md`)
 - [session migrate cli module.changed](changelog.d-session-migrate-cli-module.changed) (`changelog.d/session-migrate-cli-module.changed.md`)
 - [session model launch.added](changelog.d-session-model-launch.added) (`changelog.d/session-model-launch.added.md`)
