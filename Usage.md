@@ -434,15 +434,17 @@ with `background-work`; non-npx entries retain their existing behavior.
 
 Context must be at or below 20 percent, or within one assistant turn of an automatic
 compaction. Missing usage and unknown model windows do not count as zero.
-`context_window_tokens` wins over transcript window evidence. Otherwise, the latest
-main-chain assistant usage row's matching `requestedModel` takes precedence: `[1m]`
-selects 1,000,000 for known non-haiku models; an untagged request selects the base
-table window (200,000 for known models), even when `message.model` has `[1m]`.
+`context_window_tokens` wins over all session window evidence. Otherwise, `[1m]` on
+the client's `--model` option or the latest main-chain assistant usage row's
+`requestedModel` selects 1,000,000 when the answering model belongs to the same
+non-haiku family. This includes aliases such as `opus[1m]`. Without that evidence, a
+matching `requestedModel` without the tag selects the base table window (200,000
+for known models), even when `message.model` has `[1m]`.
 Provider prefixes through the last `anthropic.` and trailing Bedrock `-v<digits>:<digits>`
 versions are stripped when comparing bases and looking up windows. A malformed or
 mismatched request is ignored: fall back to a `[1m]` suffix on `message.model`
-(known non-haiku models only), then the model table. Unknown windows require an
-explicit override. The status line assumes 1,000,000 for the Claude 5 family, so
+(known non-haiku models only), then the model table. With no session or table
+evidence, set an explicit override. The status line assumes 1,000,000 for the Claude 5 family, so
 its percentage can differ from this gate's. A manual compaction passes only
 through the percentage gate.
 
@@ -672,10 +674,12 @@ complete TOML contract example is in
 [tests/fixtures/restart_mcp_servers.toml](https://github.com/sergeiware/flok/blob/main/tests/fixtures/restart_mcp_servers.toml);
 its empty-file stamps are placeholders to replace with installation measurements.
 
-Only a matching direct child born from 0 through 60 seconds after the agent is
-allowed as a server root; its own subtree is then allowed. Unknown, late or
-unreadable roots still refuse, as do unfinished transcript tasks. Installing this
-file does not relax registry, background task, turn, context or supervisor gates.
+A matching direct child must be born at or after the agent to qualify as a server
+root. Certified entries and configured commands with arguments can match at any
+age. Configured commands without arguments match only through 60 seconds after
+the agent starts. A matched root's subtree can pass the descendant check. Unknown
+or unreadable roots and unfinished transcript tasks still refuse. An unclassified
+live descendant refusal includes only the program name.
 
 The injection adapter submits `/exit` for `mechanism = "exit"` or unavailable
 signal access. It must preserve the session when background work is reported.
